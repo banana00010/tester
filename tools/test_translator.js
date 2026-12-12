@@ -24,6 +24,14 @@ const EN2R = [
   ['The dog will not run.', 'Hundo su nyuziran.'],
   ['Please eat.', 'Eda po.'],
   ['It will rain.', 'Regen su zifare.'],
+  ['The cat is not big.', 'Kato su nyuguroto.'],
+  ['The cat was big.', 'Kato su zoguroto.'],
+  ['This is not a cat.', 'Dito su nyukato.'],
+  ['The cat is wet.', 'Kato su nate.'],
+  ['I need help.', 'Herupu obu mi su nida.'],
+  ['I write a letter.', 'Burefu obu mi su shibo.'],
+  ['The child goes to school.', 'Kindu su shure go va.'],
+  ['All cats sleep.', 'Aro kato su doma.'],
 ];
 const R2EN = [
   ['Apo obu mi su eda.', 'I eat an apple.'],
@@ -33,6 +41,9 @@ const R2EN = [
   ['Wa nyuzikomen kue?', "Why won't you come?"],
   ['Dito su pusu dure dan dato.', 'This is more expensive than that.'],
   ['noma de kato', "The cat's name."],
+  ['Kato su nyuguroto.', 'The cat is not big.'],
+  ['Kato su nyuzonate.', 'The cat was not wet.'],
+  ['Herupu obu mi su nida.', 'I need help.'],
 ];
 let fail = 0;
 for (const [en, want] of EN2R) { const got = R.enToRinga(en).ringa; if (got !== want) { fail++; console.log(`FAIL en→ringa  ${en}\n  want ${want}\n  got  ${got}`); } }

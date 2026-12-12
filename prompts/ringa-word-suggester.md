@@ -29,7 +29,7 @@ Ringa is meant to be small. Before coining, try to build the meaning from words 
 
 If a clear phrase does the job, offer it as option 0 next to your coined words, and say which one you recommend.
 
-**Adjectives are a closed class** (§8 of the lexicon: 55 defined, cap 60). A new adjective takes one of the last open slots, so only suggest one when the meaning is basic and cannot be built from existing words. Otherwise make it a noun or a phrase.
+**Adjectives are a closed class** (§8 of the lexicon: all 60 slots are taken since 2026-12-12). Do not suggest a new adjective. Make a quality a describing verb ("be X", like *nate* be wet; 02-grammar §6.2), a noun, or a phrase.
 
 ## 2. Hard rules for the sound of a word
 
@@ -112,7 +112,7 @@ End with a short list of anything you were unsure of (a cognate you could not co
 
 Only when the user says so:
 
-1. Add each row to the right section of `ringa/03-lexicon.md`, keeping the table format.
+1. Add each row to the right section of `ringa/03-lexicon.md`, keeping the table format. New words go in Part 2 (§13 onward), with their etymology in the etymology-key style (En, De, Nl, Sv, Ru ...).
 2. Update the word count in the lexicon's title and statistics, and anywhere else the docs quote it (`ringa/README.md`), using the number `python3 tools/check_ringa.py` prints.
 3. Run `python3 tools/check_ringa.py` and make it pass.
 4. Do not change existing words unless the user asked. If you think one should change, say so instead.

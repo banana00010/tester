@@ -2174,6 +2174,51 @@ window.RINGA_LEXICON = [
   "posName": "adjective"
  },
  {
+  "word": "yungu",
+  "pos": "adj",
+  "meaning": "young",
+  "etym": "",
+  "section": "Qualities",
+  "group": "Added 2026-12-12",
+  "posName": "adjective"
+ },
+ {
+  "word": "hogu",
+  "pos": "adj",
+  "meaning": "high/tall",
+  "etym": "",
+  "section": "Qualities",
+  "group": "Added 2026-12-12",
+  "posName": "adjective"
+ },
+ {
+  "word": "vare",
+  "pos": "adj",
+  "meaning": "true/real",
+  "etym": "",
+  "section": "Qualities",
+  "group": "Added 2026-12-12",
+  "posName": "adjective"
+ },
+ {
+  "word": "harudo",
+  "pos": "adj",
+  "meaning": "hard",
+  "etym": "",
+  "section": "Qualities",
+  "group": "Added 2026-12-12",
+  "posName": "adjective"
+ },
+ {
+  "word": "vaiku",
+  "pos": "adj",
+  "meaning": "soft",
+  "etym": "",
+  "section": "Qualities",
+  "group": "Added 2026-12-12",
+  "posName": "adjective"
+ },
+ {
   "word": "veda",
   "pos": "v",
   "meaning": "see",
@@ -2901,6 +2946,5820 @@ window.RINGA_LEXICON = [
   "section": "Time & numbers",
   "related": [],
   "posName": "adverb"
+ },
+ {
+  "word": "kuzeno",
+  "pos": "n",
+  "meaning": "male cousin",
+  "etym": "Fr <i>cousin/cousine</i>, De <i>Cousin/Kusine</i>, Nl <i>kozijn</i>, Sv/No <i>kusin</i>, Ru <i>kuzen/kuzina</i>",
+  "section": "People, society & work",
+  "related": [
+   "kuzena",
+   "kuzenu"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "kuzena",
+  "pos": "n",
+  "meaning": "female cousin",
+  "etym": "Fr <i>cousin/cousine</i>, De <i>Cousin/Kusine</i>, Nl <i>kozijn</i>, Sv/No <i>kusin</i>, Ru <i>kuzen/kuzina</i>",
+  "section": "People, society & work",
+  "related": [
+   "kuzeno",
+   "kuzenu"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "kuzenu",
+  "pos": "n",
+  "meaning": "cousin (neutral)",
+  "etym": "Fr <i>cousin/cousine</i>, De <i>Cousin/Kusine</i>, Nl <i>kozijn</i>, Sv/No <i>kusin</i>, Ru <i>kuzen/kuzina</i>",
+  "section": "People, society & work",
+  "related": [
+   "kuzeno",
+   "kuzena"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "nevo",
+  "pos": "n",
+  "meaning": "nephew",
+  "etym": "La <i>nepos</i>, En <i>nephew</i>, Fr <i>neveu</i>, Nl <i>neef</i>, De <i>Neffe</i>",
+  "section": "People, society & work",
+  "related": [
+   "neva",
+   "nevu"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "neva",
+  "pos": "n",
+  "meaning": "niece",
+  "etym": "La <i>nepos</i>, En <i>nephew</i>, Fr <i>neveu</i>, Nl <i>neef</i>, De <i>Neffe</i>",
+  "section": "People, society & work",
+  "related": [
+   "nevo",
+   "nevu"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "nevu",
+  "pos": "n",
+  "meaning": "sibling's child (neutral)",
+  "etym": "La <i>nepos</i>, En <i>nephew</i>, Fr <i>neveu</i>, Nl <i>neef</i>, De <i>Neffe</i>",
+  "section": "People, society & work",
+  "related": [
+   "nevo",
+   "neva"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "enkero",
+  "pos": "n",
+  "meaning": "grandson",
+  "etym": "De <i>Enkel/Enkelin</i>, Old Norse <i>ankel</i> (German-only root, allowed)",
+  "section": "People, society & work",
+  "related": [
+   "enkera",
+   "enkeru"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "enkera",
+  "pos": "n",
+  "meaning": "granddaughter",
+  "etym": "De <i>Enkel/Enkelin</i>, Old Norse <i>ankel</i> (German-only root, allowed)",
+  "section": "People, society & work",
+  "related": [
+   "enkero",
+   "enkeru"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "enkeru",
+  "pos": "n",
+  "meaning": "grandchild (neutral)",
+  "etym": "De <i>Enkel/Enkelin</i>, Old Norse <i>ankel</i> (German-only root, allowed)",
+  "section": "People, society & work",
+  "related": [
+   "enkero",
+   "enkera"
+  ],
+  "posName": "noun"
+ },
+ {
+  "word": "tuvin",
+  "pos": "n",
+  "meaning": "twin",
+  "etym": "En <i>twin</i>, Nl <i>tweeling</i>, Sv <i>tvilling</i>, De <i>Zwilling</i> (cluster busted)",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rudu",
+  "pos": "n",
+  "meaning": "people, folk, the public",
+  "etym": "De <i>Leute</i>, Nl <i>lui</i>, Ru <i>lyudi</i>, Pl <i>ludzie</i>, Cs <i>lidé</i> (l→r)",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "human",
+  "pos": "n",
+  "meaning": "human being",
+  "etym": "En <i>human</i>, Fr <i>humain</i>, Es <i>humano</i>, De <i>human</i>, La <i>humanus</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gasuto",
+  "pos": "n",
+  "meaning": "guest, visitor",
+  "etym": "En <i>guest</i>, De/Nl <i>Gast/gast</i>, Sv <i>gäst</i>, Ru <i>gost'</i>, Pl <i>gość</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nabaru",
+  "pos": "n",
+  "meaning": "neighbour",
+  "etym": "En <i>neighbour</i>, De <i>Nachbar</i>, Nl <i>nabuur</i>, Old Norse <i>nábúi</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furemu",
+  "pos": "n",
+  "meaning": "stranger, foreigner",
+  "etym": "De <i>Fremde(r)</i>, Nl <i>vreemde</i>, Sv <i>främling</i>, Da <i>fremmed</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fainde",
+  "pos": "n",
+  "meaning": "enemy",
+  "etym": "De <i>Feind</i>, Nl <i>vijand</i>, Sv/No <i>fiende</i>, En <i>fiend</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "heroi",
+  "pos": "n",
+  "meaning": "hero (any gender)",
+  "etym": "Gr <i>hērōs</i>, Fr <i>héros</i>, Es <i>héroe</i>, Ru <i>geroy</i>, Nl <i>heroïsch</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuningu",
+  "pos": "n",
+  "meaning": "monarch, king or queen (one neutral word)",
+  "etym": "De <i>König</i>, Nl <i>koning</i>, Sv <i>kung</i>, No <i>konge</i>, Ru <i>knyaz'</i>, En <i>king</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "purezide",
+  "pos": "n",
+  "meaning": "president",
+  "etym": "international <i>president</i>: De <i>Präsident</i>, Ru <i>prezident</i>, Fr <i>président</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gurupe",
+  "pos": "n",
+  "meaning": "group",
+  "etym": "En <i>group</i>, De <i>Gruppe</i>, Nl <i>groep</i>, Sv <i>grupp</i>, Ru <i>gruppa</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "timu",
+  "pos": "n",
+  "meaning": "team",
+  "etym": "international <i>team</i>: De/Nl/Sv <i>Team/team</i>, Ru <i>tim</i> (slang), Fr <i>team</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurubu",
+  "pos": "n",
+  "meaning": "club, society",
+  "etym": "En <i>club</i>, De/Ru <i>Klub</i>, Nl <i>club</i>, Sv <i>klubb</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fesuta",
+  "pos": "n",
+  "meaning": "party, celebration, festival",
+  "etym": "De <i>Fest</i>, Nl <i>feest</i>, Sv/No <i>fest</i>, It <i>festa</i>, Es <i>fiesta</i>, En <i>feast</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "porisu",
+  "pos": "n",
+  "meaning": "police, police officer",
+  "etym": "De <i>Polizei</i>, Nl <i>politie</i>, Sv <i>polis</i>, Ru <i>politsiya</i>, En <i>police</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pirote",
+  "pos": "n",
+  "meaning": "pilot",
+  "etym": "international <i>pilot</i>: De <i>Pilot</i>, Nl <i>piloot</i>, Ru <i>pilot</i>, Fr <i>pilote</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shofe",
+  "pos": "n",
+  "meaning": "driver (of a car, bus, taxi)",
+  "etym": "Fr <i>chauffeur</i>, De <i>Chauffeur</i>, Nl <i>chauffeur</i>, Sv <i>chaufför</i>, Ru <i>shofyor</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shefu",
+  "pos": "n",
+  "meaning": "chef, cook; boss",
+  "etym": "Fr <i>chef</i>, De <i>Chef</i> \"boss\", Nl <i>chef</i>, Ru <i>shef</i>, En <i>chef</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "baueru",
+  "pos": "n",
+  "meaning": "farmer",
+  "etym": "De <i>Bauer</i>, Nl <i>boer</i>, Da <i>bonde</i>, En <i>neighbour</i> (the <i>-bour</i> part), all from <i>bauen/bouwen</i> \"build, farm\"",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "arutisu",
+  "pos": "n",
+  "meaning": "artist, performer",
+  "etym": "En <i>artist</i>, De <i>Artist</i>, Nl <i>artiest</i>, Sv <i>artist</i>, Ru <i>artist</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "muzikan",
+  "pos": "n",
+  "meaning": "musician",
+  "etym": "De <i>Musikant</i>, Nl <i>muzikant</i>, Pl <i>muzyk</i>, Ru <i>muzykant</i>, from <i>muzika</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "autoru",
+  "pos": "n",
+  "meaning": "author, writer",
+  "etym": "En <i>author</i>, De <i>Autor</i>, Nl <i>auteur</i>, Ru <i>avtor</i>, La <i>auctor</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sorudatu",
+  "pos": "n",
+  "meaning": "soldier",
+  "etym": "De/Nl/Sv/Ru <i>Soldat/soldaat/soldat/soldat</i>, Fr <i>soldat</i>, En <i>soldier</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "turisu",
+  "pos": "n",
+  "meaning": "tourist",
+  "etym": "international <i>tourist</i>: De <i>Tourist</i>, Nl <i>toerist</i>, Sv <i>turist</i>, Ru <i>turist</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kunde",
+  "pos": "n",
+  "meaning": "customer, client",
+  "etym": "De <i>Kunde</i>, Nl <i>klant</i>, Sv/No <i>kund/kunde</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kopuman",
+  "pos": "n",
+  "meaning": "merchant, trader",
+  "etym": "De <i>Kaufmann</i>, Nl <i>koopman</i>, Sv <i>köpman</i>, Old Ru <i>kupets</i> (same root as <i>kupa</i> \"buy\")",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "purofe",
+  "pos": "n",
+  "meaning": "professor",
+  "etym": "international <i>professor</i>: De <i>Professor</i>, Ru <i>professor</i>, Fr <i>professeur</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furisoru",
+  "pos": "n",
+  "meaning": "hairdresser",
+  "etym": "De <i>Friseur</i>, No/Da <i>frisør</i>, Sv <i>frisör</i>, Fr <i>friseur</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuraun",
+  "pos": "n",
+  "meaning": "clown",
+  "etym": "international <i>clown</i>: De/Nl/Sv <i>Clown/clown</i>, Ru <i>kloun</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "godu",
+  "pos": "n",
+  "meaning": "god, deity",
+  "etym": "En <i>god</i>, De <i>Gott</i>, Nl <i>god</i>, Sv/No <i>gud</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "engeru",
+  "pos": "n",
+  "meaning": "angel",
+  "etym": "De <i>Engel</i>, Nl <i>engel</i>, Sv <i>ängel</i>, En <i>angel</i>, Ru <i>angel</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "geisu",
+  "pos": "n",
+  "meaning": "spirit, mind, ghost",
+  "etym": "De <i>Geist</i>, Nl <i>geest</i>, En <i>ghost</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "himeru",
+  "pos": "n",
+  "meaning": "heaven",
+  "etym": "De <i>Himmel</i>, Nl <i>hemel</i>, Sv <i>himmel</i>, En <i>heaven</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "heru",
+  "pos": "n",
+  "meaning": "hell",
+  "etym": "En <i>hell</i>, De <i>Hölle</i>, Nl <i>hel</i>, Sv <i>helvete</i>, Is <i>hel</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shure",
+  "pos": "n",
+  "meaning": "school",
+  "etym": "De <i>Schule</i>, Nl <i>school</i>, Sv <i>skola</i>, Ru <i>shkola</i>, Pl <i>szkoła</i>, En <i>school</i>, La <i>schola</i> (sk→sh, as in <i>shibo</i>)",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ofisu",
+  "pos": "n",
+  "meaning": "office",
+  "etym": "En <i>office</i>, Ru <i>ofis</i>, De <i>Office</i>, Fr <i>office</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "firuma",
+  "pos": "n",
+  "meaning": "company, firm, business",
+  "etym": "De <i>Firma</i>, Nl <i>firma</i>, Sv <i>firma</i>, Ru <i>firma</i>, En <i>firm</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shopu",
+  "pos": "n",
+  "meaning": "shop, store",
+  "etym": "En <i>shop</i>, De <i>Shop</i>, Nl <i>shop</i>, Sv <i>shop</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "marukuto",
+  "pos": "n",
+  "meaning": "market",
+  "etym": "En <i>market</i>, De <i>Markt</i>, Nl <i>markt</i>, Sv <i>marknad</i>, La <i>mercatus</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pureisu",
+  "pos": "n",
+  "meaning": "price",
+  "etym": "De <i>Preis</i>, Nl <i>prijs</i>, Sv <i>pris</i>, En <i>price</i>, Fr <i>prix</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ragu",
+  "pos": "n",
+  "meaning": "law",
+  "etym": "Sv/No <i>lag</i>, En <i>law</i>, Da <i>lov</i>, Is <i>lög</i> (Old Norse <i>lǫg</i>)",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "voina",
+  "pos": "n",
+  "meaning": "war",
+  "etym": "Ru <i>voyna</i>, Pl <i>wojna</i>, Cs <i>vojna</i> (archaic), Uk <i>viyna</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furido",
+  "pos": "n",
+  "meaning": "peace",
+  "etym": "De <i>Frieden</i>, Nl <i>vrede</i>, Sv/No <i>fred</i>, En <i>frith</i> (Old English)",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furaihe",
+  "pos": "n",
+  "meaning": "freedom, liberty",
+  "etym": "De <i>Freiheit</i>, Nl <i>vrijheid</i>, Sv <i>frihet</i>, En <i>free</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gurenze",
+  "pos": "n",
+  "meaning": "border, frontier",
+  "etym": "De <i>Grenze</i>, Nl <i>grens</i>, Sv <i>gräns</i>, Ru <i>granitsa</i>, Pl <i>granica</i> (a Slavic word German borrowed)",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vafe",
+  "pos": "n",
+  "meaning": "weapon",
+  "etym": "De <i>Waffe</i>, Nl <i>wapen</i>, Sv <i>vapen</i>, En <i>weapon</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "suveru",
+  "pos": "n",
+  "meaning": "sword",
+  "etym": "De <i>Schwert</i>, Nl <i>zwaard</i>, Sv <i>svärd</i>, En <i>sword</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bonbu",
+  "pos": "n",
+  "meaning": "bomb",
+  "etym": "international <i>bomb</i>: De <i>Bombe</i>, Nl <i>bom</i>, Ru <i>bomba</i>, Fr <i>bombe</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sebi",
+  "pos": "pron",
+  "meaning": "self, oneself (reflexive: <i>sebi obu veda</i> \"see oneself\")",
+  "etym": "Ru <i>sebya</i>, Pl <i>siebie</i>, De <i>selbst</i>, Nl <i>zelf</i>, Sv <i>själv</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "pronoun"
+ },
+ {
+  "word": "eman",
+  "pos": "pron",
+  "meaning": "someone, somebody",
+  "etym": "De <i>jemand</i>, Nl <i>iemand</i> (both \"ever + man\"; j/i dropped because Ringa roots never start with the <i>j</i> row)",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "pronoun"
+ },
+ {
+  "word": "niman",
+  "pos": "pron",
+  "meaning": "nobody, no one",
+  "etym": "De <i>niemand</i>, Nl <i>niemand</i>, Ru <i>nikto</i>, En <i>no man</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "pronoun"
+ },
+ {
+  "word": "etova",
+  "pos": "pron",
+  "meaning": "something",
+  "etym": "De <i>etwas</i>, Nl <i>iets</i>, Ru <i>chto-to</i>, Sv <i>något</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "pronoun"
+ },
+ {
+  "word": "nihitsu",
+  "pos": "pron",
+  "meaning": "nothing",
+  "etym": "De <i>nichts</i>, Nl <i>niets</i>, Ru <i>nichego</i>, Pl <i>nic</i>",
+  "section": "People, society & work",
+  "related": [],
+  "posName": "pronoun"
+ },
+ {
+  "word": "mira",
+  "pos": "n",
+  "meaning": "ant",
+  "etym": "Nl <i>mier</i>, Sv <i>myra</i>, Da <i>myre</i>, Ru <i>muravey</i>, Fa <i>mur</i>, En <i>pismire</i> (old)",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "supin",
+  "pos": "n",
+  "meaning": "spider",
+  "etym": "De <i>Spinne</i>, Nl <i>spin</i>, Sv <i>spindel</i>, En <i>spin</i>(ner)",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furigu",
+  "pos": "n",
+  "meaning": "fly (insect)",
+  "etym": "De <i>Fliege</i>, Nl <i>vlieg</i>, Sv <i>fluga</i>, En <i>fly</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "mugu",
+  "pos": "n",
+  "meaning": "mosquito, gnat",
+  "etym": "De <i>Mücke</i>, Nl <i>mug</i>, Sv <i>mygga</i>, En <i>midge</i>, Ru <i>moshka</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "wurumu",
+  "pos": "n",
+  "meaning": "worm",
+  "etym": "En <i>worm</i>, De <i>Wurm</i>, Nl <i>worm</i>, Sv <i>orm</i>, La <i>vermis</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furosu",
+  "pos": "n",
+  "meaning": "frog",
+  "etym": "De <i>Frosch</i>, Nl <i>vors</i>, No <i>frosk</i>, En <i>frog</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ente",
+  "pos": "n",
+  "meaning": "duck",
+  "etym": "De <i>Ente</i>, Nl <i>eend</i>, Sv/No <i>and</i>, La <i>anas</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gansu",
+  "pos": "n",
+  "meaning": "goose",
+  "etym": "De <i>Gans</i>, Nl <i>gans</i>, Sv <i>gås</i>, Ru <i>gus'</i>, En <i>gander</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "henu",
+  "pos": "n",
+  "meaning": "chicken, hen",
+  "etym": "En <i>hen</i>, De <i>Henne/Huhn</i>, Nl <i>hen/hoen</i>, Sv <i>höna</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ovi",
+  "pos": "n",
+  "meaning": "sheep",
+  "etym": "La <i>ovis</i>, Ru <i>ovtsa</i>, Pl <i>owca</i>, En <i>ewe</i>, Nl <i>ooi</i>, Lithuanian <i>avis</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "geite",
+  "pos": "n",
+  "meaning": "goat",
+  "etym": "En <i>goat</i>, De <i>Geiß</i>, Nl <i>geit</i>, Sv <i>get</i>, No <i>geit</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "heruto",
+  "pos": "n",
+  "meaning": "deer",
+  "etym": "Nl <i>hert</i>, De <i>Hirsch</i>, Sv <i>hjort</i>, En <i>hart</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fokusu",
+  "pos": "n",
+  "meaning": "fox",
+  "etym": "En <i>fox</i>, De <i>Fuchs</i>, Nl <i>vos</i>, Ru <i>fuks</i> (slang)",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kanin",
+  "pos": "n",
+  "meaning": "rabbit",
+  "etym": "Sv/No/Da <i>kanin</i>, Nl <i>konijn</i>, De <i>Kaninchen</i>, En <i>cony</i> (old), La <i>cuniculus</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "varufi",
+  "pos": "n",
+  "meaning": "whale",
+  "etym": "De <i>Walfisch</i>, Nl <i>walvis</i>, Sv <i>valfisk</i>, En <i>whale</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "derufin",
+  "pos": "n",
+  "meaning": "dolphin",
+  "etym": "De/Sv/Ru <i>Delfin/delfin/del'fin</i>, Nl <i>dolfijn</i>, En <i>dolphin</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "girafu",
+  "pos": "n",
+  "meaning": "giraffe",
+  "etym": "international <i>giraffe</i>: De <i>Giraffe</i>, Nl <i>giraf</i>, Ru <i>zhiraf</i>, Ar <i>zarāfa</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "papage",
+  "pos": "n",
+  "meaning": "parrot",
+  "etym": "De <i>Papagei</i>, Nl <i>papegaai</i>, Sv <i>papegoja</i>, Ru <i>popugay</i>, Fr <i>papegai</i> (old)",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pingin",
+  "pos": "n",
+  "meaning": "penguin",
+  "etym": "international <i>penguin</i>: De <i>Pinguin</i>, Nl <i>pinguïn</i>, Ru <i>pingvin</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nesu",
+  "pos": "n",
+  "meaning": "nest",
+  "etym": "En/De/Nl <i>nest/Nest</i>, Sv <i>näste</i>, Ru <i>gnezdo</i>, La <i>nidus</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "eseru",
+  "pos": "n",
+  "meaning": "donkey",
+  "etym": "De <i>Esel</i>, Nl <i>ezel</i>, Ru <i>osel</i>, Pl <i>osioł</i>, La <i>asinus</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "okusu",
+  "pos": "n",
+  "meaning": "ox, bull",
+  "etym": "En <i>ox</i>, De <i>Ochse</i>, Nl <i>os</i>, Sv/No <i>oxe</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rakusu",
+  "pos": "n",
+  "meaning": "salmon",
+  "etym": "De <i>Lachs</i>, Sv <i>lax</i>, Nl <i>zalm</i>, Ru <i>losos'</i>, En <i>lox</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hamusuta",
+  "pos": "n",
+  "meaning": "hamster",
+  "etym": "De/Nl/Sv/En <i>Hamster/hamster</i>, Ru <i>khomyak</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "igeru",
+  "pos": "n",
+  "meaning": "hedgehog",
+  "etym": "De <i>Igel</i>, Nl <i>egel</i>, Sv <i>igelkott</i>, Ru <i>yozh</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "eruku",
+  "pos": "n",
+  "meaning": "elk, moose",
+  "etym": "De <i>Elch</i>, Sv <i>älg</i>, En <i>elk</i>, La <i>alces</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gorira",
+  "pos": "n",
+  "meaning": "gorilla",
+  "etym": "international <i>gorilla</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurahe",
+  "pos": "n",
+  "meaning": "crow, raven",
+  "etym": "De <i>Krähe</i>, Nl <i>kraai</i>, Sv <i>kråka</i>, En <i>crow</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "duve",
+  "pos": "n",
+  "meaning": "dove, pigeon",
+  "etym": "Nl <i>duif</i>, Sv <i>duva</i>, En <i>dove</i>, De <i>Taube</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "suwan",
+  "pos": "n",
+  "meaning": "swan",
+  "etym": "En <i>swan</i>, De <i>Schwan</i>, Nl <i>zwaan</i>, Sv <i>svan</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuku",
+  "pos": "n",
+  "meaning": "cuckoo",
+  "etym": "De <i>Kuckuck</i>, Nl <i>koekoek</i>, Ru <i>kukushka</i>, Fr <i>coucou</i> (sound word; an unrelated, obscure Japanese <i>kuku</i> \"times table\" exists)",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shuneke",
+  "pos": "n",
+  "meaning": "snail",
+  "etym": "De <i>Schnecke</i>, Nl <i>slak</i>, Sv <i>snigel</i>, En <i>snail</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "uiru",
+  "pos": "n",
+  "meaning": "owl",
+  "etym": "Nl <i>uil</i>, De <i>Eule</i>, Sv <i>uggla</i>, En <i>owl</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "koara",
+  "pos": "n",
+  "meaning": "koala",
+  "etym": "international <i>koala</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fugeru",
+  "pos": "n",
+  "meaning": "wing",
+  "etym": "De <i>Flügel</i>, Nl <i>vleugel</i>, Sv <i>flygel</i>, from <i>fliegen</i> \"fly\"",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "federe",
+  "pos": "n",
+  "meaning": "feather",
+  "etym": "De <i>Feder</i>, Nl <i>veer</i>, Sv <i>fjäder</i>, En <i>feather</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shuwantsu",
+  "pos": "n",
+  "meaning": "tail",
+  "etym": "De <i>Schwanz</i>, Nl <i>staart</i>, Sv <i>svans</i>",
+  "section": "More animals",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "puranta",
+  "pos": "n",
+  "meaning": "plant",
+  "etym": "En/Nl <i>plant</i>, De <i>Pflanze</i>, Sv <i>planta</i>, Ru <i>plantatsiya</i> \"plantation\", La <i>planta</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gurasu",
+  "pos": "n",
+  "meaning": "grass",
+  "etym": "En <i>grass</i>, De <i>Gras</i>, Nl <i>gras</i>, Sv <i>gräs</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "burata",
+  "pos": "n",
+  "meaning": "leaf",
+  "etym": "De <i>Blatt</i>, Nl <i>blad</i>, Sv <i>blad</i>, En <i>blade</i> (of grass)",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "worute",
+  "pos": "n",
+  "meaning": "root",
+  "etym": "Nl <i>wortel</i>, De <i>Wurzel</i>, En <i>wort</i>, Sv <i>rot</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "keren",
+  "pos": "n",
+  "meaning": "seed, kernel, core",
+  "etym": "De <i>Kern</i>, Nl <i>kern</i>, Sv <i>kärna</i>, En <i>kernel</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "houto",
+  "pos": "n",
+  "meaning": "wood (the material)",
+  "etym": "Nl <i>hout</i>, De <i>Holz</i>, Sv <i>holt</i> (grove), En <i>holt</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "roza",
+  "pos": "n",
+  "meaning": "rose",
+  "etym": "international <i>rose</i>: De/Nl/Sv <i>Rose/roos/ros</i>, Ru <i>roza</i>, La <i>rosa</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tomato",
+  "pos": "n",
+  "meaning": "tomato",
+  "etym": "international <i>tomato</i> (Nahuatl <i>tomatl</i>)",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "karutofu",
+  "pos": "n",
+  "meaning": "potato",
+  "etym": "De <i>Kartoffel</i>, Ru <i>kartofel'</i>, Pl <i>kartofel</i>, Sv <i>potatis</i> is the other branch",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "morotu",
+  "pos": "n",
+  "meaning": "carrot",
+  "etym": "Sv <i>morot</i>, Ru <i>morkov'</i>, Pl <i>marchew</i>, De <i>Möhre</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "maisu",
+  "pos": "n",
+  "meaning": "corn, maize",
+  "etym": "De <i>Mais</i>, Nl <i>maïs</i>, Sv <i>majs</i>, Ru <i>mais</i>, Taíno <i>mahiz</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bona",
+  "pos": "n",
+  "meaning": "bean",
+  "etym": "De <i>Bohne</i>, Nl <i>boon</i>, Sv <i>böna</i>, En <i>bean</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nusu",
+  "pos": "n",
+  "meaning": "nut",
+  "etym": "De <i>Nuss</i>, Nl <i>noot</i>, Sv <i>nöt</i>, En <i>nut</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "keresu",
+  "pos": "n",
+  "meaning": "cherry",
+  "etym": "De <i>Kirsche</i>, Nl <i>kers</i>, Sv <i>körsbär</i>, En <i>cherry</i>, Fr <i>cerise</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "birune",
+  "pos": "n",
+  "meaning": "pear",
+  "etym": "De <i>Birne</i>, Nl <i>peer</i>, Sv <i>päron</i>, En <i>pear</i>, La <i>pirum</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "meron",
+  "pos": "n",
+  "meaning": "melon",
+  "etym": "international <i>melon</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "mango",
+  "pos": "n",
+  "meaning": "mango",
+  "etym": "international <i>mango</i> (Tamil <i>mānkāy</i>)",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "purumu",
+  "pos": "n",
+  "meaning": "plum",
+  "etym": "En <i>plum</i>, De <i>Pflaume</i>, Nl <i>pruim</i>, Sv <i>plommon</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bereza",
+  "pos": "n",
+  "meaning": "birch",
+  "etym": "De <i>Birke</i>, Nl <i>berk</i>, Sv <i>björk</i>, Ru <i>beryoza</i>, En <i>birch</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "eike",
+  "pos": "n",
+  "meaning": "oak",
+  "etym": "De <i>Eiche</i>, Nl <i>eik</i>, Sv <i>ek</i>, En <i>oak</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "turupe",
+  "pos": "n",
+  "meaning": "tulip",
+  "etym": "De <i>Tulpe</i>, Nl <i>tulp</i>, Sv <i>tulpan</i>, Ru <i>tyul'pan</i>, Tr <i>tülbent</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "parume",
+  "pos": "n",
+  "meaning": "palm tree",
+  "etym": "De <i>Palme</i>, Nl <i>palm</i>, Sv <i>palm</i>, Ru <i>pal'ma</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "mosa",
+  "pos": "n",
+  "meaning": "moss",
+  "etym": "De <i>Moos</i>, Nl <i>mos</i>, Sv <i>mossa</i>, Ru <i>mokh</i>, En <i>moss</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bushu",
+  "pos": "n",
+  "meaning": "bush, shrub",
+  "etym": "De <i>Busch</i>, Nl <i>bos</i> (wood), Sv <i>buske</i>, En <i>bush</i>",
+  "section": "Plants",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "erude",
+  "pos": "n",
+  "meaning": "earth, ground, soil; the Earth",
+  "etym": "De <i>Erde</i>, Nl <i>aarde</i>, Sv <i>jord</i>, En <i>earth</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "akuru",
+  "pos": "n",
+  "meaning": "field (farmland)",
+  "etym": "De <i>Acker</i>, Nl <i>akker</i>, Sv <i>åker</i>, En <i>acre</i>, La <i>ager</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hugeru",
+  "pos": "n",
+  "meaning": "hill",
+  "etym": "De <i>Hügel</i>, Nl <i>heuvel</i>, En <i>hill</i>, Sv <i>hög</i> \"mound\"",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "taru",
+  "pos": "n",
+  "meaning": "valley",
+  "etym": "De <i>Tal</i>, Nl <i>dal</i>, Sv <i>dal</i>, En <i>dale</i>, Ru <i>dol</i> \"vale\" (an unrelated Japanese <i>taru</i> \"barrel\" exists)",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rako",
+  "pos": "n",
+  "meaning": "lake",
+  "etym": "La <i>lacus</i>, En <i>lake</i>, It/Es <i>lago</i>, Fr <i>lac</i>, Ru <i>ozero</i> is the other branch",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kusuto",
+  "pos": "n",
+  "meaning": "coast, shore, beach",
+  "etym": "De <i>Küste</i>, Nl <i>kust</i>, Sv <i>kust</i>, En <i>coast</i>, La <i>costa</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "eiran",
+  "pos": "n",
+  "meaning": "island",
+  "etym": "Nl <i>eiland</i>, En <i>island</i>, Is <i>eyland</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "okean",
+  "pos": "n",
+  "meaning": "ocean",
+  "etym": "international <i>ocean</i>: De <i>Ozean</i>, Nl <i>oceaan</i>, Ru <i>okean</i>, Pl <i>ocean</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "beke",
+  "pos": "n",
+  "meaning": "stream, brook",
+  "etym": "Nl <i>beek</i>, De <i>Bach</i>, Sv <i>bäck</i>, En <i>beck</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuvere",
+  "pos": "n",
+  "meaning": "spring (of water), source",
+  "etym": "De <i>Quelle</i>, Sv <i>källa</i>, Nl <i>wel</i>, En <i>well</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuripe",
+  "pos": "n",
+  "meaning": "cliff, rock face",
+  "etym": "De <i>Klippe</i>, Nl <i>klip</i>, Sv <i>klippa</i>, En <i>cliff</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "wusute",
+  "pos": "n",
+  "meaning": "desert",
+  "etym": "De <i>Wüste</i>, Nl <i>woestijn</i>, En <i>waste</i>, La <i>vastus</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sando",
+  "pos": "n",
+  "meaning": "sand",
+  "etym": "En/De/Nl/Sv <i>sand/Sand/zand</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rufuto",
+  "pos": "n",
+  "meaning": "air",
+  "etym": "De <i>Luft</i>, Nl <i>lucht</i>, Sv <i>luft</i>, En <i>loft</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "voruke",
+  "pos": "n",
+  "meaning": "cloud",
+  "etym": "De <i>Wolke</i>, Nl <i>wolk</i>, En <i>welkin</i> (old), Ru <i>oblako</i> is the other branch",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutorumu",
+  "pos": "n",
+  "meaning": "storm",
+  "etym": "En <i>storm</i>, De <i>Sturm</i>, Nl <i>storm</i>, Sv <i>storm</i>, Ru <i>shtorm</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "donaru",
+  "pos": "n",
+  "meaning": "thunder",
+  "etym": "De <i>Donner</i>, Nl <i>donder</i>, Sv <i>dunder</i>, En <i>thunder</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "buritsu",
+  "pos": "n",
+  "meaning": "lightning",
+  "etym": "De <i>Blitz</i>, Nl <i>bliksem</i>, Sv <i>blixt</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nebe",
+  "pos": "n",
+  "meaning": "fog, mist",
+  "etym": "De <i>Nebel</i>, Nl <i>nevel</i>, La <i>nebula</i>, Ru <i>nebo</i> \"sky\"",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "veteru",
+  "pos": "n",
+  "meaning": "weather",
+  "etym": "De <i>Wetter</i>, Nl <i>weer</i>, Sv <i>väder</i>, En <i>weather</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shaten",
+  "pos": "n",
+  "meaning": "shadow, shade",
+  "etym": "De <i>Schatten</i>, Nl <i>schaduw</i>, En <i>shadow</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hitse",
+  "pos": "n",
+  "meaning": "heat",
+  "etym": "De <i>Hitze</i>, Nl <i>hitte</i>, Sv <i>hetta</i>, En <i>heat</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "natura",
+  "pos": "n",
+  "meaning": "nature",
+  "etym": "international <i>nature</i>: De <i>Natur</i>, Nl <i>natuur</i>, Ru <i>natura</i>, La <i>natura</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "puraneto",
+  "pos": "n",
+  "meaning": "planet",
+  "etym": "international <i>planet</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kosumosu",
+  "pos": "n",
+  "meaning": "outer space, the cosmos",
+  "etym": "international <i>cosmos</i>: Ru <i>kosmos</i>, De <i>Kosmos</i>, Gr <i>kosmos</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "aisu",
+  "pos": "n",
+  "meaning": "ice; ice cream",
+  "etym": "De <i>Eis</i>, Nl <i>ijs</i>, Sv <i>is</i>, En <i>ice</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "metaru",
+  "pos": "n",
+  "meaning": "metal",
+  "etym": "international <i>metal</i>: De <i>Metall</i>, Nl <i>metaal</i>, Ru <i>metall</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "aizen",
+  "pos": "n",
+  "meaning": "iron",
+  "etym": "De <i>Eisen</i>, Nl <i>ijzer</i>, En <i>iron</i>, Sv <i>järn</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gorudo",
+  "pos": "n",
+  "meaning": "gold",
+  "etym": "En <i>gold</i>, De <i>Gold</i>, Nl <i>goud</i>, Sv <i>guld</i>, Ru <i>zoloto</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "siruba",
+  "pos": "n",
+  "meaning": "silver",
+  "etym": "En <i>silver</i>, De <i>Silber</i>, Nl <i>zilver</i>, Sv <i>silver</i>, Ru <i>serebro</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "guraze",
+  "pos": "n",
+  "meaning": "glass (material and drinking glass)",
+  "etym": "De <i>Glas</i>, Nl <i>glas</i>, Sv <i>glas</i>, En <i>glass</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "purasuti",
+  "pos": "n",
+  "meaning": "plastic",
+  "etym": "international <i>plastic</i>: De <i>Plastik</i>, Ru <i>plastik</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutofu",
+  "pos": "n",
+  "meaning": "material, fabric, stuff",
+  "etym": "De <i>Stoff</i>, Nl <i>stof</i>, Sv <i>stoff</i>, En <i>stuff</i>",
+  "section": "Land, sea & weather",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutashon",
+  "pos": "n",
+  "meaning": "station",
+  "etym": "international <i>station</i>: De <i>Station</i>, Nl <i>station</i>, Ru <i>stantsiya</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "birete",
+  "pos": "n",
+  "meaning": "ticket",
+  "etym": "Ru/Pl <i>bilet</i>, Fr <i>billet</i>, Nl <i>biljet</i>, Sv <i>biljett</i>, De <i>Billett</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "karuta",
+  "pos": "n",
+  "meaning": "map; card",
+  "etym": "Ru/Pl/Sv <i>karta</i>, De <i>Karte</i>, Nl <i>kaart</i>, La <i>charta</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "burike",
+  "pos": "n",
+  "meaning": "bridge",
+  "etym": "De <i>Brücke</i>, Nl <i>brug</i>, Sv <i>brygga</i>, En <i>bridge</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kiruke",
+  "pos": "n",
+  "meaning": "church",
+  "etym": "De <i>Kirche</i>, Nl <i>kerk</i>, Sv <i>kyrka</i>, En <i>church</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "turumu",
+  "pos": "n",
+  "meaning": "tower",
+  "etym": "De <i>Turm</i>, En <i>tower</i>, Nl <i>toren</i>, Sv <i>torn</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "puratsu",
+  "pos": "n",
+  "meaning": "place, square, spot",
+  "etym": "De <i>Platz</i>, Nl <i>plaats</i>, Sv <i>plats</i>, Pl <i>plac</i>, En <i>place</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "anguru",
+  "pos": "n",
+  "meaning": "corner, angle",
+  "etym": "En <i>angle</i>, De <i>Winkel/Angel</i>, Ru <i>ugol</i>, Pl <i>węgieł</i>, La <i>angulus</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fabureku",
+  "pos": "n",
+  "meaning": "factory",
+  "etym": "De <i>Fabrik</i>, Nl <i>fabriek</i>, Sv <i>fabrik</i>, Ru <i>fabrika</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "muzeumu",
+  "pos": "n",
+  "meaning": "museum",
+  "etym": "international <i>museum</i>: Ru <i>muzey</i>, De <i>Museum</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "teatoro",
+  "pos": "n",
+  "meaning": "theatre",
+  "etym": "international <i>theatre</i>: De <i>Theater</i>, Ru <i>teatr</i>, It <i>teatro</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kino",
+  "pos": "n",
+  "meaning": "cinema, movie theatre",
+  "etym": "De <i>Kino</i>, Ru <i>kino</i>, Pl <i>kino</i>, Cs <i>kino</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "apoteke",
+  "pos": "n",
+  "meaning": "pharmacy",
+  "etym": "De <i>Apotheke</i>, Nl <i>apotheek</i>, Sv <i>apotek</i>, Ru <i>apteka</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hosupi",
+  "pos": "n",
+  "meaning": "hospital",
+  "etym": "En <i>hospital</i>, De <i>Hospital/Spital</i>, Ru <i>gospital'</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hafen",
+  "pos": "n",
+  "meaning": "harbour, port",
+  "etym": "De <i>Hafen</i>, Nl <i>haven</i>, Sv <i>hamn</i>, En <i>haven</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "farumu",
+  "pos": "n",
+  "meaning": "farm",
+  "etym": "En <i>farm</i>, De <i>Farm</i>, Nl <i>farm</i>, Ru <i>ferma</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "garaje",
+  "pos": "n",
+  "meaning": "garage",
+  "etym": "international <i>garage</i>: De <i>Garage</i>, Ru <i>garazh</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kerura",
+  "pos": "n",
+  "meaning": "cellar, basement",
+  "etym": "De <i>Keller</i>, Nl <i>kelder</i>, Sv <i>källare</i>, En <i>cellar</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "korido",
+  "pos": "n",
+  "meaning": "hallway, corridor",
+  "etym": "international <i>corridor</i>: De <i>Korridor</i>, Ru <i>koridor</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "barukon",
+  "pos": "n",
+  "meaning": "balcony",
+  "etym": "international <i>balcony</i>: De <i>Balkon</i>, Ru <i>balkon</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "torepe",
+  "pos": "n",
+  "meaning": "stairs, staircase",
+  "etym": "De <i>Treppe</i>, Nl <i>trap</i>, Sv <i>trappa</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hofu",
+  "pos": "n",
+  "meaning": "yard, courtyard",
+  "etym": "De <i>Hof</i>, Nl <i>hof</i>, Sv <i>hov</i> (court)",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tsaun",
+  "pos": "n",
+  "meaning": "fence",
+  "etym": "De <i>Zaun</i>, Nl <i>tuin</i> (garden), En <i>town</i> (originally \"fenced place\")",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "garuten",
+  "pos": "n",
+  "meaning": "garden",
+  "etym": "De <i>Garten</i>, Nl <i>gaard</i>, Sv <i>gård</i>, En <i>garden</i>, Ru <i>gorod</i> (cognate)",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "raumu",
+  "pos": "n",
+  "meaning": "room",
+  "etym": "De <i>Raum</i>, Nl <i>ruimte</i>, Sv <i>rum</i>, En <i>room</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "muru",
+  "pos": "n",
+  "meaning": "wall",
+  "etym": "De <i>Mauer</i>, Nl <i>muur</i>, Sv <i>mur</i>, La <i>murus</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "boden",
+  "pos": "n",
+  "meaning": "floor",
+  "etym": "De <i>Boden</i>, Nl <i>bodem</i>, En <i>bottom</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "daha",
+  "pos": "n",
+  "meaning": "roof",
+  "etym": "De <i>Dach</i>, Nl <i>dak</i>, Sv <i>tak</i>, En <i>thatch</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "norudu",
+  "pos": "n",
+  "meaning": "north",
+  "etym": "En <i>north</i>, De <i>Nord</i>, Nl <i>noord</i>, Sv <i>nord</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sudo",
+  "pos": "n",
+  "meaning": "south",
+  "etym": "De <i>Süd</i>, Nl <i>zuid</i>, Sv <i>syd</i>, En <i>south</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "osuto",
+  "pos": "n",
+  "meaning": "east",
+  "etym": "De <i>Ost</i>, Nl <i>oost</i>, Sv <i>öst</i>, En <i>east</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "wesuto",
+  "pos": "n",
+  "meaning": "west",
+  "etym": "En <i>west</i>, De <i>West</i>, Nl <i>west</i>, Sv <i>väst</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rinku",
+  "pos": "adv",
+  "meaning": "left (side)",
+  "etym": "De <i>links</i>, Nl <i>links</i> (German/Dutch root, allowed)",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "rehitsu",
+  "pos": "adv",
+  "meaning": "right (side)",
+  "etym": "De <i>rechts</i>, Nl <i>rechts</i>, En <i>right</i>, Sv <i>rätt</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "forune",
+  "pos": "adv",
+  "meaning": "in front, ahead",
+  "etym": "De <i>vorne</i>, Nl <i>voren</i>, No/Da <i>foran</i>, En <i>fore</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "hinta",
+  "pos": "adv",
+  "meaning": "behind, at the back",
+  "etym": "De <i>hinter</i>, Nl <i>achter</i>, En <i>behind/hind</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "miden",
+  "pos": "n",
+  "meaning": "middle, centre",
+  "etym": "Nl <i>midden</i>, De <i>Mitte</i>, Sv <i>mitt</i>, En <i>middle</i>, Ru <i>mezhdu</i> \"between\"",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kante",
+  "pos": "n",
+  "meaning": "edge, side, border of a thing",
+  "etym": "De <i>Kante</i>, Nl <i>kant</i>, Sv <i>kant</i>, Ru <i>kant</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nahe",
+  "pos": "adv",
+  "meaning": "near, close by",
+  "etym": "De <i>nah(e)</i>, Nl <i>na</i>, Sv <i>nära</i>, En <i>near/nigh</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "feren",
+  "pos": "adv",
+  "meaning": "far, far away",
+  "etym": "De <i>fern</i>, Nl <i>ver</i>, Sv <i>fjärran</i>, En <i>far</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "upu",
+  "pos": "adv",
+  "meaning": "up, upward",
+  "etym": "En <i>up</i>, Nl <i>op</i>, Sv <i>upp</i>, De <i>auf</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "ausu",
+  "pos": "adv",
+  "meaning": "out, outside",
+  "etym": "De <i>aus</i>, Nl <i>uit</i>, Sv <i>ut</i>, En <i>out</i>",
+  "section": "Places & directions",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "supu",
+  "pos": "n",
+  "meaning": "soup",
+  "etym": "En <i>soup</i>, De <i>Suppe</i>, Nl <i>soep</i>, Sv <i>soppa</i>, Ru <i>sup</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kese",
+  "pos": "n",
+  "meaning": "cheese",
+  "etym": "De <i>Käse</i>, Nl <i>kaas</i>, En <i>cheese</i>, La <i>caseus</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "botere",
+  "pos": "n",
+  "meaning": "butter",
+  "etym": "De <i>Butter</i>, Nl <i>boter</i>, En <i>butter</i>, Gr <i>boutyron</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "orie",
+  "pos": "n",
+  "meaning": "oil",
+  "etym": "Nl <i>olie</i>, It <i>olio</i>, De <i>Öl</i>, Sv <i>olja</i>, En <i>oil</i> (l→r)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "honi",
+  "pos": "n",
+  "meaning": "honey",
+  "etym": "En <i>honey</i>, De <i>Honig</i>, Nl <i>honing</i>, Sv <i>honung</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "meru",
+  "pos": "n",
+  "meaning": "flour, meal",
+  "etym": "De <i>Mehl</i>, Nl <i>meel</i>, Sv <i>mjöl</i>, En <i>meal</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuken",
+  "pos": "n",
+  "meaning": "cake",
+  "etym": "De <i>Kuchen</i>, Nl <i>koek</i>, Sv <i>kaka</i>, En <i>cake</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pefa",
+  "pos": "n",
+  "meaning": "pepper",
+  "etym": "En <i>pepper</i>, De <i>Pfeffer</i>, Nl <i>peper</i>, Sv <i>peppar</i>, Ru <i>perets</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sose",
+  "pos": "n",
+  "meaning": "sauce",
+  "etym": "De <i>Soße</i>, Nl <i>saus</i>, Sv <i>sås</i>, Ru <i>sous</i>, Fr <i>sauce</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pasuta",
+  "pos": "n",
+  "meaning": "pasta, noodles (Italian style)",
+  "etym": "international <i>pasta</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nuduru",
+  "pos": "n",
+  "meaning": "noodle",
+  "etym": "De <i>Nudel</i>, Nl <i>noedel</i>, Sv <i>nudel</i>, En <i>noodle</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bire",
+  "pos": "n",
+  "meaning": "beer",
+  "etym": "De <i>Bier</i>, Nl <i>bier</i>, En <i>beer</i>, Pl <i>piwo</i>, Fr <i>bière</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "maruti",
+  "pos": "n",
+  "meaning": "meal",
+  "etym": "Nl <i>maaltijd</i>, Sv <i>måltid</i>, De <i>Mahlzeit</i>, En <i>meal</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hunga",
+  "pos": "v",
+  "meaning": "be hungry; hunger",
+  "etym": "En <i>hunger</i>, De <i>Hunger</i>, Nl <i>honger</i>, Sv <i>hunger</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "dorusu",
+  "pos": "v",
+  "meaning": "be thirsty; thirst",
+  "etym": "De <i>Durst</i>, Nl <i>dorst</i>, Sv <i>törst</i>, En <i>thirst</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kunifu",
+  "pos": "n",
+  "meaning": "knife",
+  "etym": "En <i>knife</i>, Sv/No <i>kniv</i>, Fr <i>canif</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "repe",
+  "pos": "n",
+  "meaning": "spoon",
+  "etym": "Nl <i>lepel</i>, De <i>Löffel</i>, En <i>lap</i> (to lap up; same root)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tareri",
+  "pos": "n",
+  "meaning": "plate, dish",
+  "etym": "De <i>Teller</i>, Sv <i>tallrik</i>, Pl <i>talerz</i>, Ru <i>tarelka</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tase",
+  "pos": "n",
+  "meaning": "cup, mug",
+  "etym": "De <i>Tasse</i>, Fr <i>tasse</i>, Nl <i>tas</i> (bag), Ar <i>ṭās</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furashe",
+  "pos": "n",
+  "meaning": "bottle, flask",
+  "etym": "De <i>Flasche</i>, Nl <i>fles</i>, Sv <i>flaska</i>, En <i>flask</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuhina",
+  "pos": "n",
+  "meaning": "kitchen",
+  "etym": "Pl <i>kuchnia</i>, Ru <i>kukhnya</i>, De <i>Küche</i>, Nl <i>keuken</i>, Sv <i>kök</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ofen",
+  "pos": "n",
+  "meaning": "oven, stove",
+  "etym": "De <i>Ofen</i>, Nl <i>oven</i>, En <i>oven</i>, Sv <i>ugn</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "keteru",
+  "pos": "n",
+  "meaning": "kettle, pot",
+  "etym": "De <i>Kessel</i>, Nl <i>ketel</i>, Sv <i>kittel</i>, En <i>kettle</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fane",
+  "pos": "n",
+  "meaning": "frying pan",
+  "etym": "De <i>Pfanne</i>, Nl <i>pan</i>, Sv <i>panna</i>, En <i>pan</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "topu",
+  "pos": "n",
+  "meaning": "pot, cooking pot",
+  "etym": "De <i>Topf</i>, Nl <i>pot</i>, En <i>pot</i>, Sv <i>potta</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sumaku",
+  "pos": "v",
+  "meaning": "taste (have a flavour; try a flavour)",
+  "etym": "Ru/Pl/Sv/No/Da <i>smak</i>, De <i>schmecken/Geschmack</i>, Nl <i>smaak</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "geruhu",
+  "pos": "v",
+  "meaning": "smell (give off or sense a smell); a smell",
+  "etym": "De <i>Geruch/riechen</i>, Nl <i>geur/ruiken</i>, Sv <i>lukt</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "gemuse",
+  "pos": "n",
+  "meaning": "vegetable(s)",
+  "etym": "De <i>Gemüse</i>, Nl <i>groente</i> is the other branch (German root, allowed)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bonbon",
+  "pos": "n",
+  "meaning": "sweet, candy",
+  "etym": "international <i>bonbon</i>: De/Nl/Sv/Ru <i>bonbon</i>, Fr <i>bonbon</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shinke",
+  "pos": "n",
+  "meaning": "ham",
+  "etym": "De <i>Schinken</i>, Sv <i>skinka</i>, Nl <i>schenkel</i> (shank)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "supeku",
+  "pos": "n",
+  "meaning": "bacon, fat",
+  "etym": "De <i>Speck</i>, Nl <i>spek</i>, Sv <i>späck</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "korubasa",
+  "pos": "n",
+  "meaning": "sausage",
+  "etym": "Ru <i>kolbasa</i>, Pl <i>kiełbasa</i>, Cs <i>klobása</i>, Hu <i>kolbász</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "senefu",
+  "pos": "n",
+  "meaning": "mustard",
+  "etym": "De <i>Senf</i>, Sv <i>senap</i>, No/Da <i>sennep</i>, Gr <i>sinapi</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "esige",
+  "pos": "n",
+  "meaning": "vinegar",
+  "etym": "De <i>Essig</i>, Nl <i>azijn</i>, Sv <i>ättika</i>, La <i>acetum</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vafuru",
+  "pos": "n",
+  "meaning": "waffle",
+  "etym": "De <i>Waffel</i>, Nl <i>wafel</i>, Sv <i>våffla</i>, En <i>waffle</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rimonade",
+  "pos": "n",
+  "meaning": "lemonade, soft drink",
+  "etym": "international <i>lemonade</i>: De <i>Limonade</i>, Ru <i>limonad</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "yoguruto",
+  "pos": "n",
+  "meaning": "yogurt",
+  "etym": "international <i>yogurt</i> (Tr <i>yoğurt</i>)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kakao",
+  "pos": "n",
+  "meaning": "cocoa",
+  "etym": "international <i>cacao/cocoa</i> (Nahuatl <i>cacahuatl</i>)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vanira",
+  "pos": "n",
+  "meaning": "vanilla",
+  "etym": "international <i>vanilla</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kaneru",
+  "pos": "n",
+  "meaning": "cinnamon",
+  "etym": "Nl <i>kaneel</i>, Sv/No/Da <i>kanel</i>, Fr <i>cannelle</i>",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "chiri",
+  "pos": "n",
+  "meaning": "chili pepper",
+  "etym": "international <i>chili</i> (Nahuatl <i>chīlli</i>)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kebabu",
+  "pos": "n",
+  "meaning": "kebab, grilled meat",
+  "etym": "international <i>kebab</i> (Ar/Tr <i>kebap</i>)",
+  "section": "More food & cooking",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ranpu",
+  "pos": "n",
+  "meaning": "lamp",
+  "etym": "En <i>lamp</i>, De <i>Lampe</i>, Nl <i>lamp</i>, Sv <i>lampa</i>, Ru <i>lampa</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "supige",
+  "pos": "n",
+  "meaning": "mirror",
+  "etym": "De <i>Spiegel</i>, Nl <i>spiegel</i>, Sv <i>spegel</i>, La <i>speculum</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "dushu",
+  "pos": "n",
+  "meaning": "shower",
+  "etym": "De <i>Dusche</i>, Nl <i>douche</i>, Sv <i>dusch</i>, Ru <i>dush</i>, Fr <i>douche</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "seife",
+  "pos": "n",
+  "meaning": "soap",
+  "etym": "De <i>Seife</i>, Nl <i>zeep</i>, Sv <i>såpa</i>, En <i>soap</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bokusu",
+  "pos": "n",
+  "meaning": "box",
+  "etym": "En <i>box</i>, De <i>Box/Büchse</i>, Nl <i>bus</i>, Ru <i>boks</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hamere",
+  "pos": "n",
+  "meaning": "hammer",
+  "etym": "De <i>Hammer</i>, Nl <i>hamer</i>, Sv <i>hammare</i>, En <i>hammer</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "mashin",
+  "pos": "n",
+  "meaning": "machine",
+  "etym": "international <i>machine</i>: De <i>Maschine</i>, Ru <i>mashina</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "biruto",
+  "pos": "n",
+  "meaning": "picture, image",
+  "etym": "De <i>Bild</i>, Nl <i>beeld</i>, Sv <i>bild</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "foto",
+  "pos": "n",
+  "meaning": "photo",
+  "etym": "international <i>photo</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "firumu",
+  "pos": "n",
+  "meaning": "film, movie",
+  "etym": "international <i>film</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kugeru",
+  "pos": "n",
+  "meaning": "ball, sphere",
+  "etym": "De <i>Kugel</i>, Nl <i>kogel</i>, Sv <i>kula</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gabe",
+  "pos": "n",
+  "meaning": "gift, present",
+  "etym": "De <i>Gabe</i>, Sv <i>gåva</i>, Nl <i>gave</i>, En <i>give</i> (same root as <i>gibu</i>)",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hatu",
+  "pos": "n",
+  "meaning": "hat",
+  "etym": "En <i>hat</i>, De <i>Hut</i>, Nl <i>hoed</i>, Sv <i>hatt</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "manteru",
+  "pos": "n",
+  "meaning": "coat",
+  "etym": "De <i>Mantel</i>, Nl <i>mantel</i>, Ru <i>mantel'</i>, En <i>mantle</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hoze",
+  "pos": "n",
+  "meaning": "trousers, pants",
+  "etym": "De <i>Hose</i>, Nl <i>hoos</i> (old), Sv <i>hosa</i> (stocking), En <i>hose</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "soku",
+  "pos": "n",
+  "meaning": "sock",
+  "etym": "En <i>sock</i>, De <i>Socke</i>, Nl <i>sok</i>, Sv <i>socka</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shirumu",
+  "pos": "n",
+  "meaning": "umbrella",
+  "etym": "De <i>(Regen)schirm</i>, Nl <i>scherm</i>, En <i>screen</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "handushu",
+  "pos": "n",
+  "meaning": "glove",
+  "etym": "De <i>Handschuh</i>, Nl <i>handschoen</i>, Sv <i>handske</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuraide",
+  "pos": "n",
+  "meaning": "dress",
+  "etym": "De <i>Kleid</i>, Nl <i>kleed</i>, Sv <i>kläder</i> (clothes), En <i>cloth</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "yupe",
+  "pos": "n",
+  "meaning": "skirt",
+  "etym": "Ru <i>yubka</i>, Fr <i>jupe</i>, Swiss De <i>Jupe</i>, Ar <i>jubba</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kisen",
+  "pos": "n",
+  "meaning": "pillow, cushion",
+  "etym": "De <i>Kissen</i>, Nl <i>kussen</i>, Sv <i>kudde</i> is the other branch",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "deke",
+  "pos": "n",
+  "meaning": "blanket, cover",
+  "etym": "De <i>Decke</i>, Nl <i>deken</i>, Sv <i>täcke</i>, En <i>deck</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sofa",
+  "pos": "n",
+  "meaning": "sofa, couch",
+  "etym": "international <i>sofa</i> (Ar <i>ṣuffa</i>)",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shuranku",
+  "pos": "n",
+  "meaning": "cupboard, wardrobe, cabinet",
+  "etym": "De <i>Schrank</i>, Nl <i>schrank</i> (old), Ru <i>shkaf</i>, Pl <i>szafa</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tepi",
+  "pos": "n",
+  "meaning": "carpet, rug",
+  "etym": "De <i>Teppich</i>, Nl <i>tapijt</i>, Sv <i>tapet</i> (wallpaper), Fr <i>tapis</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rauku",
+  "pos": "n",
+  "meaning": "smoke",
+  "etym": "De <i>Rauch</i>, Nl <i>rook</i>, Sv <i>rök</i>, En <i>reek</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "farube",
+  "pos": "n",
+  "meaning": "colour; paint",
+  "etym": "De <i>Farbe</i>, Nl <i>verf</i>, Sv <i>färg</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "dingu",
+  "pos": "n",
+  "meaning": "thing",
+  "etym": "En <i>thing</i>, De <i>Ding</i>, Nl <i>ding</i>, Sv <i>ting</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "teiru",
+  "pos": "n",
+  "meaning": "part, piece",
+  "etym": "De <i>Teil</i>, Nl <i>deel</i>, Sv <i>del</i>, En <i>deal</i> (share)",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "karenda",
+  "pos": "n",
+  "meaning": "calendar",
+  "etym": "international <i>calendar</i>: De/Nl/Sv <i>Kalender</i>, Ru <i>kalendar'</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "batari",
+  "pos": "n",
+  "meaning": "battery",
+  "etym": "international <i>battery</i>: De <i>Batterie</i>, Ru <i>batareya</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kaberu",
+  "pos": "n",
+  "meaning": "cable, wire",
+  "etym": "international <i>cable</i>: De <i>Kabel</i>, Nl <i>kabel</i>, Ru <i>kabel'</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "netse",
+  "pos": "n",
+  "meaning": "network, net; the web",
+  "etym": "De <i>Netz</i>, Nl <i>net</i>, Sv <i>nät</i>, En <i>net</i>, Ru <i>set'</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "robote",
+  "pos": "n",
+  "meaning": "robot",
+  "etym": "Cs <i>robot</i> (from <i>robota</i> \"work\", like <i>roba</i>), De <i>Roboter</i>, international",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "mobiru",
+  "pos": "n",
+  "meaning": "mobile phone",
+  "etym": "De <i>Mobil(telefon)</i>, Nl <i>mobiel</i>, Ru <i>mobil'nik</i>, En <i>mobile</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kode",
+  "pos": "n",
+  "meaning": "code, password",
+  "etym": "international <i>code</i>: De <i>Code</i>, Nl <i>code</i>, Sv <i>kod</i>, Ru <i>kod</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "video",
+  "pos": "n",
+  "meaning": "video",
+  "etym": "international <i>video</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nadere",
+  "pos": "n",
+  "meaning": "needle",
+  "etym": "De <i>Nadel</i>, Nl <i>naald</i>, Sv <i>nål</i>, En <i>needle</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "faden",
+  "pos": "n",
+  "meaning": "thread",
+  "etym": "De <i>Faden</i>, En <i>fathom</i>, Nl <i>draad</i> is the other branch",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kunopu",
+  "pos": "n",
+  "meaning": "button, knob",
+  "etym": "De <i>Knopf</i>, Nl <i>knoop</i>, Sv <i>knapp</i>, En <i>knob</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kisute",
+  "pos": "n",
+  "meaning": "crate, chest, box",
+  "etym": "De <i>Kiste</i>, Nl <i>kist</i>, Sv <i>kista</i>, En <i>chest</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "eima",
+  "pos": "n",
+  "meaning": "bucket",
+  "etym": "De <i>Eimer</i>, Nl <i>emmer</i>, Sv <i>ämbar</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shuroso",
+  "pos": "n",
+  "meaning": "lock; castle",
+  "etym": "De <i>Schloss</i>, Nl <i>slot</i>, Sv <i>slott</i> (castle), En <i>slot</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "munte",
+  "pos": "n",
+  "meaning": "coin",
+  "etym": "De <i>Münze</i>, Nl <i>munt</i>, Sv <i>mynt</i>, En <i>mint</i>, La <i>moneta</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutoku",
+  "pos": "n",
+  "meaning": "stick, cane",
+  "etym": "De <i>Stock</i>, Nl <i>stok</i>, Sv <i>stock</i>, En <i>stick/stock</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "viru",
+  "pos": "n",
+  "meaning": "wheel",
+  "etym": "En <i>wheel</i>, Nl <i>wiel</i>, Sv <i>hjul</i>, Is <i>hjól</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "motoru",
+  "pos": "n",
+  "meaning": "engine, motor",
+  "etym": "international <i>motor</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vero",
+  "pos": "n",
+  "meaning": "bicycle",
+  "etym": "Fr <i>vélo</i>, Ru <i>velosiped</i>, Swiss De <i>Velo</i>, Flemish <i>velo</i>",
+  "section": "More home & things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "arumu",
+  "pos": "n",
+  "meaning": "arm",
+  "etym": "En/De/Nl/Sv <i>arm/Arm</i>, La <i>armus</i> (shoulder)",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bein",
+  "pos": "n",
+  "meaning": "leg",
+  "etym": "De <i>Bein</i>, Nl <i>been</i>, Sv <i>ben</i>, En <i>bone</i> (same root)",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fingu",
+  "pos": "n",
+  "meaning": "finger",
+  "etym": "En/De/Nl/Sv <i>finger/Finger</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kunie",
+  "pos": "n",
+  "meaning": "knee",
+  "etym": "En <i>knee</i>, De <i>Knie</i>, Nl <i>knie</i>, Sv <i>knä</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rukun",
+  "pos": "n",
+  "meaning": "back (of the body)",
+  "etym": "De <i>Rücken</i>, Nl <i>rug</i>, Sv <i>rygg</i>, En <i>ridge</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bauku",
+  "pos": "n",
+  "meaning": "belly",
+  "etym": "De <i>Bauch</i>, Nl <i>buik</i>, Sv <i>buk</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "magen",
+  "pos": "n",
+  "meaning": "stomach",
+  "etym": "De <i>Magen</i>, Nl <i>maag</i>, Sv <i>mage</i>, En <i>maw</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "neke",
+  "pos": "n",
+  "meaning": "neck",
+  "etym": "En <i>neck</i>, Nl <i>nek</i>, Sv <i>nacke</i>, De <i>Nacken</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shurute",
+  "pos": "n",
+  "meaning": "shoulder",
+  "etym": "De <i>Schulter</i>, Nl <i>schouder</i>, Sv <i>skuldra</i>, En <i>shoulder</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gezi",
+  "pos": "n",
+  "meaning": "face",
+  "etym": "De <i>Gesicht</i>, Nl <i>gezicht</i> (from <i>sehen/zien</i> \"see\")",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hudu",
+  "pos": "n",
+  "meaning": "skin",
+  "etym": "Sv/No/Da <i>hud</i>, De <i>Haut</i>, Nl <i>huid</i>, En <i>hide</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurevu",
+  "pos": "n",
+  "meaning": "blood",
+  "etym": "Ru <i>krov'</i>, Pl <i>krew</i>, Cs <i>krev</i>, Sr <i>krv</i>, La <i>cruor</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kosuti",
+  "pos": "n",
+  "meaning": "bone",
+  "etym": "Ru <i>kost'</i>, Pl <i>kość</i>, Cs <i>kost</i>, La <i>costa</i> (rib)",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "burein",
+  "pos": "n",
+  "meaning": "brain",
+  "etym": "En <i>brain</i>, Nl <i>brein</i>, Frisian <i>brein</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tungu",
+  "pos": "n",
+  "meaning": "tongue",
+  "etym": "En <i>tongue</i>, De <i>Zunge</i>, Nl <i>tong</i>, Sv <i>tunga</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ripe",
+  "pos": "n",
+  "meaning": "lip",
+  "etym": "De <i>Lippe</i>, Nl <i>lip</i>, Sv <i>läpp</i>, En <i>lip</i>, La <i>labium</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "barute",
+  "pos": "n",
+  "meaning": "beard",
+  "etym": "De <i>Bart</i>, Nl <i>baard</i>, Ru <i>boroda</i>, La <i>barba</i>, En <i>beard</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "nagu",
+  "pos": "n",
+  "meaning": "nail (finger, toe)",
+  "etym": "De <i>Nagel</i>, Nl <i>nagel</i>, Sv <i>nagel</i>, Ru <i>nogot'</i>, En <i>nail</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "erubo",
+  "pos": "n",
+  "meaning": "elbow",
+  "etym": "De <i>Ellbogen</i>, Nl <i>elleboog</i>, Sv <i>armbåge</i>, En <i>elbow</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "musukeru",
+  "pos": "n",
+  "meaning": "muscle",
+  "etym": "international <i>muscle</i>: De <i>Muskel</i>, Sv <i>muskel</i>, Ru <i>muskul</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rebere",
+  "pos": "n",
+  "meaning": "liver",
+  "etym": "De <i>Leber</i>, Nl <i>lever</i>, Sv <i>lever</i>, En <i>liver</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "burusuto",
+  "pos": "n",
+  "meaning": "chest, breast",
+  "etym": "De <i>Brust</i>, Nl <i>borst</i>, Sv <i>bröst</i>, En <i>breast</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sumerutsu",
+  "pos": "n",
+  "meaning": "pain, ache",
+  "etym": "De <i>Schmerz</i>, Nl <i>smart</i>, Sv <i>smärta</i>, En <i>smart</i> (to sting)",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fiba",
+  "pos": "n",
+  "meaning": "fever",
+  "etym": "En <i>fever</i>, De <i>Fieber</i>, Sv <i>feber</i>, La <i>febris</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "taren",
+  "pos": "n",
+  "meaning": "tear (from the eye)",
+  "etym": "De <i>Träne</i>, Nl <i>traan</i>, Sv <i>tår</i>, En <i>tear</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "atemu",
+  "pos": "v",
+  "meaning": "breathe; breath",
+  "etym": "De <i>Atem/atmen</i>, Nl <i>adem</i>, Sv <i>anda</i>, Gr <i>atmos</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutemu",
+  "pos": "n",
+  "meaning": "voice",
+  "etym": "De <i>Stimme</i>, Nl <i>stem</i>, Sv <i>stämma</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "virusu",
+  "pos": "n",
+  "meaning": "virus",
+  "etym": "international <i>virus</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vitamin",
+  "pos": "n",
+  "meaning": "vitamin",
+  "etym": "international <i>vitamin</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurire",
+  "pos": "v",
+  "meaning": "heal, cure",
+  "etym": "De <i>kurieren</i>, Nl <i>kureren</i>, Sv <i>kurera</i>, En <i>cure</i>, La <i>curare</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "nate",
+  "pos": "v",
+  "meaning": "be wet",
+  "etym": "Nl <i>nat</i>, De <i>nass</i>, Sv <i>våt</i> (Dutch/German root)",
+  "section": "More body & health",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "toroke",
+  "pos": "v",
+  "meaning": "be dry",
+  "etym": "De <i>trocken</i>, Nl <i>droog</i>, Sv <i>torr</i>, En <i>dry</i>",
+  "section": "More body & health",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "burefu",
+  "pos": "n",
+  "meaning": "letter (mail)",
+  "etym": "De <i>Brief</i>, Nl <i>brief</i>, Sv/No/Da <i>brev</i>, from La <i>breve</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rita",
+  "pos": "n",
+  "meaning": "letter (of the alphabet), character",
+  "etym": "La <i>littera</i>, En <i>letter</i>, Fr <i>lettre</i>, Es <i>letra</i>, Ru <i>litera</i> (l→r)",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurase",
+  "pos": "n",
+  "meaning": "class (at school), grade",
+  "etym": "De <i>Klasse</i>, Nl <i>klas</i>, Sv <i>klass</i>, Ru <i>klass</i>, En <i>class</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "voruto",
+  "pos": "n",
+  "meaning": "word",
+  "etym": "De <i>Wort</i>, Nl <i>woord</i>, Sv <i>ord</i>, En <i>word</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "satse",
+  "pos": "n",
+  "meaning": "sentence",
+  "etym": "De <i>Satz</i>, Sv <i>sats</i>, Nl <i>zin</i> is the other branch",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ringa",
+  "pos": "n",
+  "meaning": "language, tongue (also the name of this language)",
+  "etym": "La <i>lingua</i>, It <i>lingua</i>, Fr <i>langue</i>, Es <i>lengua</i>, En <i>language/linguistics</i> (l→r)",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "anto",
+  "pos": "v",
+  "meaning": "answer; an answer",
+  "etym": "De <i>Antwort</i>, Nl <i>antwoord</i>, En <i>answer</i> (all \"against-word\")",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutori",
+  "pos": "n",
+  "meaning": "story, tale",
+  "etym": "En <i>story</i>, It <i>storia</i>, Ru <i>istoriya</i>, Gr <i>historia</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hisutori",
+  "pos": "n",
+  "meaning": "history",
+  "etym": "En <i>history</i>, De <i>Historie</i>, Ru <i>istoriya</i>, Gr <i>historia</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "neusu",
+  "pos": "n",
+  "meaning": "news",
+  "etym": "Nl <i>nieuws</i>, En <i>news</i>, De <i>Neues</i>, Ru <i>novosti</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sangu",
+  "pos": "n",
+  "meaning": "song",
+  "etym": "En <i>song</i>, De <i>Gesang</i>, Nl <i>zang</i>, Sv <i>sång</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kunsuto",
+  "pos": "n",
+  "meaning": "art",
+  "etym": "De <i>Kunst</i>, Nl <i>kunst</i>, Sv <i>konst</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "numeru",
+  "pos": "n",
+  "meaning": "number",
+  "etym": "De <i>Nummer</i>, Nl <i>nummer</i>, Sv <i>nummer</i>, Ru <i>nomer</i>, La <i>numerus</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tesuto",
+  "pos": "n",
+  "meaning": "test, exam",
+  "etym": "international <i>test</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "idea",
+  "pos": "n",
+  "meaning": "idea",
+  "etym": "international <i>idea</i>: De <i>Idee</i>, Ru <i>ideya</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "puran",
+  "pos": "n",
+  "meaning": "plan",
+  "etym": "international <i>plan</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "suporutu",
+  "pos": "n",
+  "meaning": "sport",
+  "etym": "international <i>sport</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gitara",
+  "pos": "n",
+  "meaning": "guitar",
+  "etym": "international <i>guitar</i>: De <i>Gitarre</i>, Ru <i>gitara</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "piano",
+  "pos": "n",
+  "meaning": "piano",
+  "etym": "international <i>piano</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "toromu",
+  "pos": "n",
+  "meaning": "drum",
+  "etym": "De <i>Trommel</i>, Nl <i>trom</i>, Sv <i>trumma</i>, En <i>drum</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furote",
+  "pos": "n",
+  "meaning": "flute",
+  "etym": "De <i>Flöte</i>, Nl <i>fluit</i>, Sv <i>flöjt</i>, Ru <i>fleyta</i>, En <i>flute</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "viorin",
+  "pos": "n",
+  "meaning": "violin",
+  "etym": "international <i>violin</i>: De <i>Violine</i>, Ru <i>violin</i> (archaic)",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tenisu",
+  "pos": "n",
+  "meaning": "tennis",
+  "etym": "international <i>tennis</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gorufu",
+  "pos": "n",
+  "meaning": "golf",
+  "etym": "international <i>golf</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tekun",
+  "pos": "n",
+  "meaning": "sign, symbol, token",
+  "etym": "Nl <i>teken</i>, Sv <i>tecken</i>, De <i>Zeichen</i>, En <i>token</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vise",
+  "pos": "v",
+  "meaning": "show",
+  "etym": "No/Da <i>vise</i>, Sv <i>visa</i>, De <i>weisen</i>, La <i>videre/visus</i>",
+  "section": "School, words & the arts",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "fureude",
+  "pos": "n",
+  "meaning": "joy",
+  "etym": "De <i>Freude</i>, Nl <i>vreugde</i>, Sv <i>fröjd</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "angusu",
+  "pos": "n",
+  "meaning": "fear, anxiety",
+  "etym": "De <i>Angst</i>, Nl <i>angst</i>, Sv <i>ångest</i>, En <i>anguish/angst</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shamu",
+  "pos": "n",
+  "meaning": "shame",
+  "etym": "En <i>shame</i>, De <i>Scham</i>, Nl <i>schaamte</i>, Sv <i>skam</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "muto",
+  "pos": "n",
+  "meaning": "courage",
+  "etym": "De <i>Mut</i>, Nl <i>moed</i>, Sv <i>mod</i>, En <i>mood</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ere",
+  "pos": "n",
+  "meaning": "honour",
+  "etym": "De <i>Ehre</i>, Nl <i>eer</i>, Sv <i>ära</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "guruku",
+  "pos": "n",
+  "meaning": "luck, good fortune",
+  "etym": "De <i>Glück</i>, Nl <i>geluk</i>, Sv <i>lycka</i>, En <i>luck</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gurunto",
+  "pos": "n",
+  "meaning": "reason, cause",
+  "etym": "De <i>Grund</i>, Nl <i>grond</i>, Sv <i>grund</i>, En <i>ground</i> (\"on the grounds that\")",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sinu",
+  "pos": "n",
+  "meaning": "sense, meaning",
+  "etym": "De <i>Sinn</i>, Nl <i>zin</i>, Sv <i>sinne</i>, En <i>sense</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurafu",
+  "pos": "n",
+  "meaning": "power, strength, force",
+  "etym": "De <i>Kraft</i>, Nl <i>kracht</i>, Sv <i>kraft</i>, En <i>craft</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gefaru",
+  "pos": "n",
+  "meaning": "danger",
+  "etym": "De <i>Gefahr</i>, Nl <i>gevaar</i>, Sv <i>fara</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fehuru",
+  "pos": "n",
+  "meaning": "mistake, error, fault",
+  "etym": "De <i>Fehler</i>, Sv <i>fel</i>, Nl <i>fout</i>, En <i>fail</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vegu",
+  "pos": "n",
+  "meaning": "way, path, method",
+  "etym": "De <i>Weg</i>, Nl <i>weg</i>, Sv <i>väg</i>, En <i>way</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tsiru",
+  "pos": "n",
+  "meaning": "goal, aim, target",
+  "etym": "De <i>Ziel</i>, Pl <i>cel</i>, Ru <i>tsel'</i>, Cs <i>cíl</i> (a German word Slavic borrowed)",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "endo",
+  "pos": "v",
+  "meaning": "end, finish; an end",
+  "etym": "En <i>end</i>, De <i>Ende/enden</i>, Nl <i>einde</i>, Sv <i>ände</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "begin",
+  "pos": "v",
+  "meaning": "begin, start",
+  "etym": "En <i>begin</i>, De <i>beginnen</i>, Nl <i>beginnen</i>, Sv <i>begynna</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "shansu",
+  "pos": "n",
+  "meaning": "chance",
+  "etym": "international <i>chance</i>: De <i>Chance</i>, Nl <i>kans</i>, Sv <i>chans</i>, Ru <i>shans</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "soruto",
+  "pos": "n",
+  "meaning": "kind, type, sort",
+  "etym": "De <i>Sorte</i>, Nl <i>soort</i>, Sv <i>sort</i>, Ru <i>sort</i>, En <i>sort</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurutura",
+  "pos": "n",
+  "meaning": "culture",
+  "etym": "international <i>culture</i>: De <i>Kultur</i>, Ru <i>kul'tura</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "magi",
+  "pos": "n",
+  "meaning": "magic",
+  "etym": "De <i>Magie</i>, Nl <i>magie</i>, Sv <i>magi</i>, Ru <i>magiya</i>, Gr <i>mageia</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "herupu",
+  "pos": "n",
+  "meaning": "help, aid (the verb <i>herupu</i> used as a noun)",
+  "etym": "cross-reference to §9: <i>help</i>, <i>Hilfe</i>, <i>hulp</i>, <i>hjälp</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hopu",
+  "pos": "v",
+  "meaning": "hope; hope",
+  "etym": "En <i>hope</i>, De <i>hoffen</i>, Nl <i>hopen</i>, Sv <i>hoppas</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "wunshu",
+  "pos": "v",
+  "meaning": "wish; a wish",
+  "etym": "De <i>Wunsch/wünschen</i>, Nl <i>wens</i>, Sv <i>önska</i>, En <i>wish</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "rugen",
+  "pos": "v",
+  "meaning": "lie, tell a lie; a lie",
+  "etym": "De <i>lügen/Lüge</i>, Nl <i>liegen/leugen</i>, Sv <i>ljuga/lögn</i>, En <i>lie</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sorugu",
+  "pos": "v",
+  "meaning": "worry, care (about); a worry",
+  "etym": "De <i>Sorge</i>, Nl <i>zorg</i>, Sv <i>sorg</i>, En <i>sorrow</i>",
+  "section": "Mind, feelings & ideas",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "buringe",
+  "pos": "v",
+  "meaning": "bring",
+  "etym": "En <i>bring</i>, De <i>bringen</i>, Nl <i>brengen</i>, Sv <i>bringa</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "senda",
+  "pos": "v",
+  "meaning": "send",
+  "etym": "En <i>send</i>, De <i>senden</i>, Nl <i>zenden</i>, Sv <i>sända</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "finde",
+  "pos": "v",
+  "meaning": "find",
+  "etym": "En <i>find</i>, De <i>finden</i>, Nl <i>vinden</i>, Sv <i>finna</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "soka",
+  "pos": "v",
+  "meaning": "search, look for",
+  "etym": "Sv <i>söka</i>, De <i>suchen</i>, Nl <i>zoeken</i>, En <i>seek</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "horude",
+  "pos": "v",
+  "meaning": "hold",
+  "etym": "En <i>hold</i>, De <i>halten</i>, Nl <i>houden</i>, Sv <i>hålla</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "setsu",
+  "pos": "v",
+  "meaning": "put, place, set",
+  "etym": "De <i>setzen</i>, Nl <i>zetten</i>, Sv <i>sätta</i>, En <i>set</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "rige",
+  "pos": "v",
+  "meaning": "lie (down), be lying",
+  "etym": "De <i>liegen</i>, Nl <i>liggen</i>, Sv <i>ligga</i>, En <i>lie</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "wurufu",
+  "pos": "v",
+  "meaning": "throw; a throw",
+  "etym": "De <i>werfen/Wurf</i>, Nl <i>werpen/worp</i>, En <i>warp</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "fange",
+  "pos": "v",
+  "meaning": "catch",
+  "etym": "De <i>fangen</i>, Nl <i>vangen</i>, Sv <i>fånga</i>, En <i>fang</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "surage",
+  "pos": "v",
+  "meaning": "hit, strike, beat",
+  "etym": "De <i>schlagen</i>, Nl <i>slaan</i>, Sv <i>slå</i>, En <i>slay</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sunite",
+  "pos": "v",
+  "meaning": "cut",
+  "etym": "De <i>schneiden</i>, Nl <i>snijden</i>, Sv <i>snida</i> (carve), En <i>snip</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "vashe",
+  "pos": "v",
+  "meaning": "wash",
+  "etym": "En <i>wash</i>, De <i>waschen</i>, Nl <i>wassen</i>, Sv <i>vaska</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "baue",
+  "pos": "v",
+  "meaning": "build",
+  "etym": "De <i>bauen</i>, Nl <i>bouwen</i>, Sv <i>bygga</i>, En <i>build</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "vakusu",
+  "pos": "v",
+  "meaning": "grow",
+  "etym": "De <i>wachsen</i>, Sv <i>växa</i>, Nl <i>wassen</i> (old), En <i>wax</i> (the moon waxes)",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "tode",
+  "pos": "v",
+  "meaning": "kill",
+  "etym": "De <i>töten</i>, Nl <i>doden</i>, Sv <i>döda</i>, En <i>death</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutere",
+  "pos": "v",
+  "meaning": "steal",
+  "etym": "En <i>steal</i>, De <i>stehlen</i>, Nl <i>stelen</i>, Sv <i>stjäla</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "berugu",
+  "pos": "v",
+  "meaning": "hide, conceal",
+  "etym": "De <i>(ver)bergen</i>, Nl <i>(ver)bergen</i>, Sv <i>bärga</i> (save), En <i>bury</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "foruge",
+  "pos": "v",
+  "meaning": "follow",
+  "etym": "De <i>folgen</i>, Nl <i>volgen</i>, Sv <i>följa</i>, En <i>follow</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "mota",
+  "pos": "v",
+  "meaning": "meet",
+  "etym": "Sv <i>möta</i>, No <i>møte</i>, En <i>meet</i>, Nl <i>ontmoeten</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "bezoke",
+  "pos": "v",
+  "meaning": "visit",
+  "etym": "De <i>besuchen</i>, Nl <i>bezoeken</i>, Sv <i>besöka</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "rope",
+  "pos": "v",
+  "meaning": "call (out), shout",
+  "etym": "Nl <i>roepen</i>, Sv <i>ropa</i>, De <i>rufen</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "tsere",
+  "pos": "v",
+  "meaning": "count",
+  "etym": "De <i>zählen</i>, Nl <i>tellen</i>, Sv <i>tälja</i>, En <i>tell</i> (as in <i>bank teller</i>)",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "nutse",
+  "pos": "v",
+  "meaning": "use",
+  "etym": "De <i>nutzen</i>, Nl <i>(be)nutten</i>, Sv <i>nyttja</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "purobe",
+  "pos": "v",
+  "meaning": "try, test",
+  "etym": "De <i>probieren</i>, Nl <i>proberen</i>, Sv <i>prova</i>, Ru <i>probovat'</i>, La <i>probare</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutopu",
+  "pos": "v",
+  "meaning": "stop",
+  "etym": "international <i>stop</i>: De <i>stoppen</i>, Nl <i>stoppen</i>, Ru <i>stop</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "vekuse",
+  "pos": "v",
+  "meaning": "change, exchange",
+  "etym": "De <i>wechseln</i>, Nl <i>wisselen</i>, Sv <i>växla</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "vende",
+  "pos": "v",
+  "meaning": "turn",
+  "etym": "De <i>wenden</i>, Nl <i>wenden</i>, Sv <i>vända</i>, En <i>wend</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "torage",
+  "pos": "v",
+  "meaning": "carry; wear (clothes)",
+  "etym": "De <i>tragen</i>, Nl <i>dragen</i>, Sv <i>draga</i>, En <i>drag</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "supurin",
+  "pos": "v",
+  "meaning": "jump",
+  "etym": "De <i>springen</i>, Nl <i>springen</i>, Sv <i>springa</i>, En <i>spring</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "ruhe",
+  "pos": "v",
+  "meaning": "rest, take a break; rest",
+  "etym": "De <i>ruhen/Ruhe</i>, Nl <i>rusten/rust</i>, Sv <i>ro</i>, En <i>rest</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "buribe",
+  "pos": "v",
+  "meaning": "stay, remain",
+  "etym": "De <i>bleiben</i>, Nl <i>blijven</i>, Sv <i>bli</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "ankomu",
+  "pos": "v",
+  "meaning": "arrive",
+  "etym": "De <i>ankommen</i>, Nl <i>aankomen</i>, Sv <i>ankomma</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "burene",
+  "pos": "v",
+  "meaning": "burn",
+  "etym": "De <i>brennen</i>, Nl <i>branden</i>, Sv <i>brinna</i>, En <i>burn</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "furize",
+  "pos": "v",
+  "meaning": "freeze",
+  "etym": "En <i>freeze</i>, De <i>frieren</i>, Nl <i>vriezen</i>, Sv <i>frysa</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "furusu",
+  "pos": "v",
+  "meaning": "flow",
+  "etym": "De <i>fließen/Fluss</i>, Nl <i>vloeien</i>, Sv <i>flyta</i>, En <i>flow</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "fuere",
+  "pos": "v",
+  "meaning": "feel",
+  "etym": "De <i>fühlen</i>, Nl <i>voelen</i>, No <i>føle</i>, En <i>feel</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "tasute",
+  "pos": "v",
+  "meaning": "touch, feel with the hand",
+  "etym": "De <i>tasten</i>, Nl <i>tasten</i>, En <i>taste</i> (old sense \"touch\"), It <i>tastare</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "guke",
+  "pos": "v",
+  "meaning": "look (at), watch",
+  "etym": "De <i>gucken/kucken</i>, Nl <i>kijken</i>, Sv <i>kika</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kusu",
+  "pos": "v",
+  "meaning": "kiss",
+  "etym": "En <i>kiss</i>, De <i>küssen</i>, Nl <i>kussen</i>, Sv <i>kyssa</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kanpu",
+  "pos": "v",
+  "meaning": "fight",
+  "etym": "De <i>kämpfen/Kampf</i>, Nl <i>kampen</i>, Sv <i>kämpa</i>, La <i>campus</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "maren",
+  "pos": "v",
+  "meaning": "paint, draw",
+  "etym": "De <i>malen</i>, Nl <i>malen</i> (old), Sv <i>måla</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutude",
+  "pos": "v",
+  "meaning": "study",
+  "etym": "De <i>studieren</i>, Nl <i>studeren</i>, Sv <i>studera</i>, Ru <i>studirovat'</i>, En <i>study</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "mene",
+  "pos": "v",
+  "meaning": "mean, intend; think (have an opinion)",
+  "etym": "De <i>meinen</i>, Nl <i>menen</i>, Sv <i>mena</i>, En <i>mean</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "erine",
+  "pos": "v",
+  "meaning": "remember",
+  "etym": "De <i>erinnern</i>, Nl <i>herinneren</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kize",
+  "pos": "v",
+  "meaning": "choose",
+  "etym": "Nl <i>kiezen</i>, En <i>choose</i>, De <i>kiesen</i> (old), Sv <i>kora</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "gurute",
+  "pos": "v",
+  "meaning": "greet",
+  "etym": "De <i>grüßen</i>, Nl <i>groeten</i>, En <i>greet</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "vone",
+  "pos": "v",
+  "meaning": "live (somewhere), reside",
+  "etym": "De <i>wohnen</i>, Nl <i>wonen</i>, Sv <i>våning</i> (flat), En <i>wont</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "teire",
+  "pos": "v",
+  "meaning": "share, divide",
+  "etym": "De <i>teilen</i>, Nl <i>delen</i>, Sv <i>dela</i>, En <i>deal</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "betara",
+  "pos": "v",
+  "meaning": "pay",
+  "etym": "De <i>bezahlen</i>, Nl <i>betalen</i>, Sv <i>betala</i>, No <i>betale</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kosute",
+  "pos": "v",
+  "meaning": "cost",
+  "etym": "De <i>kosten</i>, Nl <i>kosten</i>, Sv <i>kosta</i>, En <i>cost</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kurige",
+  "pos": "v",
+  "meaning": "get, receive",
+  "etym": "De <i>kriegen</i>, Nl <i>krijgen</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "yagu",
+  "pos": "v",
+  "meaning": "hunt",
+  "etym": "De <i>jagen</i>, Nl <i>jagen</i>, Sv <i>jaga</i>, Pl <i>jagd</i> (via German)",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "raite",
+  "pos": "v",
+  "meaning": "lead, guide",
+  "etym": "De <i>leiten</i>, Nl <i>leiden</i>, Sv <i>leda</i>, En <i>lead</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "rano",
+  "pos": "v",
+  "meaning": "lend, borrow",
+  "etym": "Sv <i>låna</i>, No <i>låne</i>, Da <i>låne</i>, En <i>loan/lend</i>, Nl <i>lenen</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "eraube",
+  "pos": "v",
+  "meaning": "let, allow, permit",
+  "etym": "De <i>erlauben</i>, Nl <i>oorlof</i> (old), En <i>leave</i> (permission; same root)",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sumerute",
+  "pos": "v",
+  "meaning": "melt",
+  "etym": "De <i>schmelzen</i>, Nl <i>smelten</i>, Sv <i>smälta</i>, En <i>smelt/melt</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "mishe",
+  "pos": "v",
+  "meaning": "mix",
+  "etym": "De <i>mischen</i>, Nl <i>mixen</i>, Sv <i>mixa</i>, En <i>mix</i>, La <i>miscere</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "bevege",
+  "pos": "v",
+  "meaning": "move",
+  "etym": "De <i>bewegen</i>, Nl <i>bewegen</i>, Sv <i>bevega</i> (old), No <i>bevege</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "pake",
+  "pos": "v",
+  "meaning": "pack",
+  "etym": "En <i>pack</i>, De <i>packen</i>, Nl <i>pakken</i>, Sv <i>packa</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "puruke",
+  "pos": "v",
+  "meaning": "pick, pluck",
+  "etym": "De <i>pflücken</i>, Nl <i>plukken</i>, Sv <i>plocka</i>, En <i>pluck</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "bede",
+  "pos": "v",
+  "meaning": "pray",
+  "etym": "Nl <i>bidden</i>, Sv <i>be</i>, De <i>beten</i>, En <i>bid</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "shirume",
+  "pos": "v",
+  "meaning": "protect, shield",
+  "etym": "De <i>(be)schirmen</i>, Nl <i>beschermen</i>, Sv <i>skärma</i>, En <i>screen</i> (same root as <i>shirumu</i> umbrella)",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "roren",
+  "pos": "v",
+  "meaning": "roll",
+  "etym": "En <i>roll</i>, De <i>rollen</i>, Nl <i>rollen</i>, Sv <i>rulla</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "retun",
+  "pos": "v",
+  "meaning": "save, rescue",
+  "etym": "De <i>retten/Rettung</i>, Nl <i>redden</i>, Sv <i>rädda</i>, En <i>rid</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "shute",
+  "pos": "v",
+  "meaning": "shake",
+  "etym": "De <i>schütteln</i>, Nl <i>schudden</i>, En <i>shudder</i>, Sv <i>skaka</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "shise",
+  "pos": "v",
+  "meaning": "shoot",
+  "etym": "De <i>schießen</i>, Nl <i>schieten</i>, Sv <i>skjuta</i>, En <i>shoot</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sinke",
+  "pos": "v",
+  "meaning": "sink",
+  "etym": "En <i>sink</i>, De <i>sinken</i>, Nl <i>zinken</i>, Sv <i>sjunka</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kunupe",
+  "pos": "v",
+  "meaning": "tie, knot, bind",
+  "etym": "De <i>knüpfen/Knoten</i>, Nl <i>knopen</i>, Sv <i>knyta</i>, En <i>knot</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "torau",
+  "pos": "v",
+  "meaning": "trust",
+  "etym": "De <i>trauen</i>, Nl <i>vertrouwen</i>, Sv <i>tro</i>, En <i>trust</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "varune",
+  "pos": "v",
+  "meaning": "warn",
+  "etym": "En <i>warn</i>, De <i>warnen</i>, Sv <i>varna</i>, Nl <i>waarschuwen</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutime",
+  "pos": "v",
+  "meaning": "agree; vote",
+  "etym": "De <i>stimmen</i> \"agree, vote\", Nl <i>stemmen</i>, Sv <i>stämma</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "supare",
+  "pos": "v",
+  "meaning": "save (money), spare",
+  "etym": "De <i>sparen</i>, Nl <i>sparen</i>, Sv <i>spara</i>, En <i>spare</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "hairate",
+  "pos": "v",
+  "meaning": "marry",
+  "etym": "De <i>heiraten</i>, Nl <i>huwen</i>, Sv <i>gifta</i> is the other branch",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "gebore",
+  "pos": "v",
+  "meaning": "be born",
+  "etym": "De <i>geboren</i>, Nl <i>geboren</i>, En <i>born</i>, Sv <i>född</i> is the other branch",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kuratse",
+  "pos": "v",
+  "meaning": "scratch",
+  "etym": "De <i>kratzen</i>, Nl <i>krabben</i>, Sv <i>kratsa</i>, En <i>scratch</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "burase",
+  "pos": "v",
+  "meaning": "blow",
+  "etym": "De <i>blasen</i>, Nl <i>blazen</i>, Sv <i>blåsa</i>, En <i>blow/blast</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kurebe",
+  "pos": "v",
+  "meaning": "stick, glue",
+  "etym": "De <i>kleben</i>, Nl <i>kleven</i>, Sv <i>klibba</i>, En <i>cleave</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "naie",
+  "pos": "v",
+  "meaning": "sew",
+  "etym": "Nl <i>naaien</i>, De <i>nähen</i>, Sv <i>sy</i> is the other branch",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "shenke",
+  "pos": "v",
+  "meaning": "give (as a gift)",
+  "etym": "De <i>schenken</i>, Nl <i>schenken</i>, Sv <i>skänka</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "metere",
+  "pos": "v",
+  "meaning": "measure",
+  "etym": "Nl <i>meten</i>, De <i>messen</i>, Sv <i>mäta</i>, En <i>mete/metre</i>, Gr <i>metron</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "hebun",
+  "pos": "v",
+  "meaning": "lift, raise",
+  "etym": "De <i>heben</i>, Nl <i>heffen</i>, Sv <i>häva</i>, En <i>heave</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "henge",
+  "pos": "v",
+  "meaning": "hang",
+  "etym": "En <i>hang</i>, De <i>hängen</i>, Nl <i>hangen</i>, Sv <i>hänga</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "reize",
+  "pos": "v",
+  "meaning": "travel; a journey",
+  "etym": "De <i>reisen/Reise</i>, Nl <i>reizen</i>, Sv <i>resa</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "baisu",
+  "pos": "v",
+  "meaning": "bite",
+  "etym": "De <i>beißen</i>, Nl <i>bijten</i>, Sv <i>bita</i>, En <i>bite</i>",
+  "section": "More verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "ime",
+  "pos": "adv",
+  "meaning": "always",
+  "etym": "De <i>immer</i>, Nl <i>immer</i> (old), Sv <i>immer</i> (old), Da <i>immer</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "nimere",
+  "pos": "adv",
+  "meaning": "never",
+  "etym": "De <i>nimmer</i>, Nl <i>nimmer</i>, En <i>never</i>, Ru <i>nikogda</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "ofute",
+  "pos": "adv",
+  "meaning": "often",
+  "etym": "De <i>oft</i>, Sv <i>ofta</i>, En <i>often</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "vide",
+  "pos": "adv",
+  "meaning": "again",
+  "etym": "De <i>wieder</i>, Nl <i>weder</i> (old)/<i>weer</i>, Sv <i>åter</i>, En <i>with-</i> (as in <i>withstand</i>)",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "shon",
+  "pos": "adv",
+  "meaning": "already",
+  "etym": "De <i>schon</i>, Nl <i>al</i>, Swiss <i>scho</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "noku",
+  "pos": "adv",
+  "meaning": "still, yet",
+  "etym": "De <i>noch</i>, Nl <i>nog</i>, Sv <i>ännu</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "barudu",
+  "pos": "adv",
+  "meaning": "soon",
+  "etym": "De <i>bald</i>, Nl <i>boud</i> (old), En <i>bold</i> (old sense \"quickly\")",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "supeto",
+  "pos": "adv",
+  "meaning": "late",
+  "etym": "De <i>spät</i>, Nl <i>spade</i> (old), Sv <i>sent</i> is the other branch",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "furoge",
+  "pos": "adv",
+  "meaning": "early",
+  "etym": "Nl <i>vroeg</i>, De <i>früh</i>, Da <i>fro</i> (old)",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "sere",
+  "pos": "adv",
+  "meaning": "very",
+  "etym": "De <i>sehr</i>, Nl <i>zeer</i>, En <i>sore</i> (old sense \"very\")",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "aren",
+  "pos": "adv",
+  "meaning": "only, alone",
+  "etym": "De <i>allein</i>, Nl <i>alleen</i>, En <i>alone</i>, Sv <i>allena</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "mogu",
+  "pos": "adv",
+  "meaning": "maybe, perhaps",
+  "etym": "Ru <i>mozhet</i>, Pl <i>może</i>, De <i>mag/möglich</i>, En <i>may</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "fasuto",
+  "pos": "adv",
+  "meaning": "almost, nearly",
+  "etym": "De <i>fast</i>, Nl <i>vast</i> (old), Sv <i>nästan</i> is the other branch",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "genu",
+  "pos": "adv",
+  "meaning": "enough",
+  "etym": "De <i>genug</i>, Nl <i>genoeg</i>, Sv <i>nog</i>, En <i>enough</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "aro",
+  "pos": "det",
+  "meaning": "all, every (before the noun, like a number)",
+  "etym": "De <i>all(e)</i>, Nl <i>al(le)</i>, Sv <i>all(a)</i>, En <i>all</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "determiner"
+ },
+ {
+  "word": "manige",
+  "pos": "det",
+  "meaning": "many, a lot of (before the noun)",
+  "etym": "En <i>many</i>, Sv/No/Da <i>mange/många</i>, Nl <i>menig</i>, De <i>manch</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "determiner"
+ },
+ {
+  "word": "venigu",
+  "pos": "det",
+  "meaning": "few, little (before the noun)",
+  "etym": "De <i>wenig</i>, Nl <i>weinig</i>, Old English <i>wēnig</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "determiner"
+ },
+ {
+  "word": "anda",
+  "pos": "det",
+  "meaning": "other, another",
+  "etym": "De <i>ander</i>, Nl <i>ander</i>, Sv <i>annan</i>, En <i>other</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "determiner"
+ },
+ {
+  "word": "harufu",
+  "pos": "num",
+  "meaning": "half",
+  "etym": "En <i>half</i>, De <i>halb</i>, Nl <i>half</i>, Sv <i>halv</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "number"
+ },
+ {
+  "word": "nuro",
+  "pos": "num",
+  "meaning": "zero",
+  "etym": "De <i>null</i>, Nl <i>nul</i>, Sv <i>noll</i>, Ru <i>nol'</i>, La <i>nullus</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "number"
+ },
+ {
+  "word": "miriyon",
+  "pos": "num",
+  "meaning": "million",
+  "etym": "international <i>million</i>: Ru <i>million</i>, De <i>Million</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "number"
+ },
+ {
+  "word": "gantsu",
+  "pos": "adv",
+  "meaning": "completely, quite, whole",
+  "etym": "De <i>ganz</i>, Nl <i>gans</i> (old), Sv <i>ganska</i> \"quite\"",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "darumu",
+  "pos": "conj",
+  "meaning": "so, therefore",
+  "etym": "De <i>darum</i>, Nl <i>daarom</i>, Sv <i>därför</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "connector"
+ },
+ {
+  "word": "danu",
+  "pos": "adv",
+  "meaning": "then, after that",
+  "etym": "De <i>dann</i>, Nl <i>dan</i>, Sv <i>då</i>, En <i>then</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "sekun",
+  "pos": "n",
+  "meaning": "second (of time)",
+  "etym": "international <i>second</i>: De <i>Sekunde</i>, Ru <i>sekunda</i>, Nl <i>seconde</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "minuta",
+  "pos": "n",
+  "meaning": "minute",
+  "etym": "international <i>minute</i>: Ru <i>minuta</i>, De <i>Minute</i>, Pl <i>minuta</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "momen",
+  "pos": "n",
+  "meaning": "moment",
+  "etym": "international <i>moment</i>: De <i>Moment</i>, Ru <i>moment</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ferie",
+  "pos": "n",
+  "meaning": "holiday, vacation",
+  "etym": "De <i>Ferien</i>, Sv/No/Da <i>ferie/ferier</i>, Es <i>feria</i>, La <i>feriae</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "midagu",
+  "pos": "n",
+  "meaning": "noon, midday",
+  "etym": "De <i>Mittag</i>, Nl <i>middag</i>, Sv <i>middag</i>, En <i>mid-day</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "fon",
+  "pos": "prep",
+  "meaning": "from (place, time, source)",
+  "etym": "De <i>von</i>, Nl <i>van</i>, Sv <i>från</i>, En <i>from</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "preposition"
+ },
+ {
+  "word": "bisu",
+  "pos": "prep",
+  "meaning": "until, up to",
+  "etym": "De <i>bis</i>, Nl <i>tot</i> is the other branch (German root, allowed)",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "preposition"
+ },
+ {
+  "word": "oke",
+  "pos": "interj",
+  "meaning": "okay, all right",
+  "etym": "international <i>OK/okay</i> (spelled <i>oke</i> in Indonesian and Dutch chat)",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "interjection"
+ },
+ {
+  "word": "buravo",
+  "pos": "interj",
+  "meaning": "bravo! well done!",
+  "etym": "international <i>bravo</i>",
+  "section": "Time, amount & how",
+  "related": [],
+  "posName": "interjection"
+ },
+ {
+  "word": "susa",
+  "pos": "v",
+  "meaning": "be sweet",
+  "etym": "De <i>süß</i>, Nl <i>zoet</i>, Sv <i>söt</i>, En <i>sweet</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "saure",
+  "pos": "v",
+  "meaning": "be sour",
+  "etym": "De <i>sauer</i>, Nl <i>zuur</i>, Sv <i>sur</i>, En <i>sour</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "bitere",
+  "pos": "v",
+  "meaning": "be bitter",
+  "etym": "En/De/Nl/Sv <i>bitter</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "tife",
+  "pos": "v",
+  "meaning": "be deep",
+  "etym": "De <i>tief</i>, Nl <i>diep</i>, Sv <i>djup</i>, En <i>deep</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "buraite",
+  "pos": "v",
+  "meaning": "be wide, be broad",
+  "etym": "De <i>breit</i>, Nl <i>breed</i>, Sv <i>bred</i>, En <i>broad</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "enge",
+  "pos": "v",
+  "meaning": "be narrow, be tight",
+  "etym": "De <i>eng</i>, Nl <i>eng</i> (scary), Ru <i>uzkiy</i> (same root), La <i>angustus</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "rihuti",
+  "pos": "v",
+  "meaning": "be right, be correct",
+  "etym": "De <i>richtig</i>, Sv <i>riktig</i>, Nl <i>recht</i>, En <i>right</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "faruse",
+  "pos": "v",
+  "meaning": "be false, be wrong",
+  "etym": "De <i>falsch</i>, Nl <i>vals</i>, Sv <i>falsk</i>, En <i>false</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kuroku",
+  "pos": "v",
+  "meaning": "be clever, be smart",
+  "etym": "Nl <i>klok</i> (old), Sv/No <i>klok</i>, De <i>klug</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "dumu",
+  "pos": "v",
+  "meaning": "be stupid, be silly",
+  "etym": "De <i>dumm</i>, Nl <i>dom</i>, Sv <i>dum</i>, En <i>dumb</i>",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "miri",
+  "pos": "v",
+  "meaning": "be kind, be nice, be dear",
+  "etym": "Ru <i>milyy</i>, Pl <i>miły</i>, Cs <i>milý</i>, Uk <i>mylyy</i>, Sr <i>mio</i> (a Slavic word, all branches)",
+  "section": "Describing verbs",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutorase",
+  "pos": "n",
+  "meaning": "street",
+  "etym": "De <i>Straße</i>, Nl <i>straat</i>, En <i>street</i>, Sv <i>stråt</i> (old), La <i>strata</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kanaru",
+  "pos": "n",
+  "meaning": "canal, channel",
+  "etym": "international <i>canal</i>: De <i>Kanal</i>, Nl <i>kanaal</i>, Ru <i>kanal</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tuneru",
+  "pos": "n",
+  "meaning": "tunnel",
+  "etym": "international <i>tunnel</i>: De <i>Tunnel</i>, Ru <i>tonnel'</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "punpu",
+  "pos": "n",
+  "meaning": "pump",
+  "etym": "En <i>pump</i>, De <i>Pumpe</i>, Nl <i>pomp</i>, Sv <i>pump</i>, Ru <i>pompa</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rakete",
+  "pos": "n",
+  "meaning": "rocket",
+  "etym": "De <i>Rakete</i>, Nl <i>raket</i>, Sv <i>raket</i>, Ru <i>raketa</i>, En <i>rocket</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kofa",
+  "pos": "n",
+  "meaning": "suitcase",
+  "etym": "De <i>Koffer</i>, Nl <i>koffer</i>, Sv <i>koffert</i>, Ru <i>kofr</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pakete",
+  "pos": "n",
+  "meaning": "parcel, package",
+  "etym": "De <i>Paket</i>, Nl <i>pakket</i>, Sv <i>paket</i>, Ru <i>paket</i>, En <i>packet</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "maruke",
+  "pos": "n",
+  "meaning": "stamp; brand",
+  "etym": "De <i>Marke</i>, Nl <i>merk</i>, Sv <i>märke</i>, En <i>mark</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rohun",
+  "pos": "n",
+  "meaning": "wage, pay",
+  "etym": "De <i>Lohn</i>, Nl <i>loon</i>, Sv <i>lön</i>, En <i>loan</i> (old sense \"reward\")",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "reken",
+  "pos": "v",
+  "meaning": "calculate, reckon; a bill, an invoice",
+  "etym": "De <i>rechnen/Rechnung</i>, Nl <i>rekenen/rekening</i>, Sv <i>räkna</i>, En <i>reckon</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "aruba",
+  "pos": "n",
+  "meaning": "job, task, labour",
+  "etym": "De <i>Arbeit</i>, Nl <i>arbeid</i>, Sv <i>arbete</i>, Ru <i>rabota</i> (same root as <i>roba</i>)",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kariera",
+  "pos": "n",
+  "meaning": "career",
+  "etym": "international <i>career</i>: De <i>Karriere</i>, Ru <i>kar'yera</i>, Pl <i>kariera</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "geshefu",
+  "pos": "n",
+  "meaning": "business, deal, trade",
+  "etym": "De <i>Geschäft</i>, Yiddish <i>gesheft</i>, Pl <i>geszeft</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "eruben",
+  "pos": "n",
+  "meaning": "inheritance",
+  "etym": "De <i>Erbe</i>, Nl <i>erfenis</i>, Sv <i>arv</i>, En <i>orphan</i> (same root)",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kamerado",
+  "pos": "n",
+  "meaning": "colleague, comrade (one neutral word; the -o is not gendered)",
+  "etym": "De <i>Kamerad</i>, Nl <i>kameraad</i>, Sv <i>kamrat</i>, Ru <i>kamrad</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "dibu",
+  "pos": "n",
+  "meaning": "thief",
+  "etym": "De <i>Dieb</i>, Nl <i>dief</i>, Sv <i>tjuv</i>, En <i>thief</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "riteru",
+  "pos": "n",
+  "meaning": "knight",
+  "etym": "De <i>Ritter</i>, Nl <i>ridder</i>, Sv <i>riddare</i>, Ru <i>rytsar'</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hekuse",
+  "pos": "n",
+  "meaning": "witch, sorcerer (any gender)",
+  "etym": "De <i>Hexe</i>, Nl <i>heks</i>, Sv <i>häxa</i>, En <i>hag</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "riese",
+  "pos": "n",
+  "meaning": "giant",
+  "etym": "De <i>Riese</i>, Nl <i>reus</i>, Sv <i>rese</i> (old), Is <i>risi</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "duverugu",
+  "pos": "n",
+  "meaning": "dwarf",
+  "etym": "De <i>Zwerg</i>, Nl <i>dwerg</i>, Sv <i>dvärg</i>, En <i>dwarf</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "dorake",
+  "pos": "n",
+  "meaning": "dragon",
+  "etym": "Nl <i>draak</i>, Sv <i>drake</i>, De <i>Drache</i>, Ru <i>drakon</i>, En <i>dragon</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pasutoru",
+  "pos": "n",
+  "meaning": "priest, pastor, minister (any gender)",
+  "etym": "De <i>Pastor</i>, Nl <i>pastoor</i>, Sv <i>pastor</i>, Ru <i>pastor</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "keisa",
+  "pos": "n",
+  "meaning": "emperor, empress (one neutral word)",
+  "etym": "De <i>Kaiser</i>, Nl <i>keizer</i>, Sv <i>kejsare</i>, Ru <i>tsar'</i>, La <i>Caesar</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "buruge",
+  "pos": "n",
+  "meaning": "citizen",
+  "etym": "De <i>Bürger</i>, Nl <i>burger</i>, Sv <i>borgare</i>, En <i>burgher</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vaise",
+  "pos": "n",
+  "meaning": "orphan",
+  "etym": "De <i>Waise</i>, Nl <i>wees</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurone",
+  "pos": "n",
+  "meaning": "crown",
+  "etym": "De <i>Krone</i>, Nl <i>kroon</i>, Sv <i>krona</i>, Ru <i>korona</i>, En <i>crown</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "parutei",
+  "pos": "n",
+  "meaning": "political party",
+  "etym": "De <i>Partei</i>, Nl <i>partij</i>, Sv <i>parti</i>, Ru <i>partiya</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "reguru",
+  "pos": "n",
+  "meaning": "rule",
+  "etym": "De <i>Regel</i>, Nl <i>regel</i>, Sv <i>regel</i>, En <i>rule</i>, La <i>regula</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "orudo",
+  "pos": "n",
+  "meaning": "order (tidiness; a command)",
+  "etym": "De <i>Ordnung/Order</i>, Nl <i>orde</i>, Sv <i>ordning</i>, En <i>order</i>",
+  "section": "Town, travel, work & society",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "seruvete",
+  "pos": "n",
+  "meaning": "napkin",
+  "etym": "De <i>Serviette</i>, Nl <i>servet</i>, Ru <i>salfetka</i>, Fr <i>serviette</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "seiru",
+  "pos": "n",
+  "meaning": "rope",
+  "etym": "De <i>Seil</i>, Nl <i>zeel</i>, Sv <i>sele</i> (harness)",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kete",
+  "pos": "n",
+  "meaning": "chain",
+  "etym": "De <i>Kette</i>, Nl <i>keten</i>, Sv <i>kedja</i>, En <i>chain</i>, La <i>catena</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sukeru",
+  "pos": "n",
+  "meaning": "bowl; shell",
+  "etym": "De <i>Schale</i>, Nl <i>schaal</i>, Sv <i>skål</i> \"bowl\", En <i>shell/scale</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "keruze",
+  "pos": "n",
+  "meaning": "candle",
+  "etym": "De <i>Kerze</i>, Nl <i>kaars</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sukatu",
+  "pos": "n",
+  "meaning": "treasure",
+  "etym": "De <i>Schatz</i>, Nl <i>schat</i>, Sv <i>skatt</i>, En <i>scot</i> (as in <i>scot-free</i>)",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tashe",
+  "pos": "n",
+  "meaning": "pocket; handbag",
+  "etym": "De <i>Tasche</i>, Nl <i>tas</i>, Pl <i>taszka</i> (via German)",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shuruse",
+  "pos": "n",
+  "meaning": "apron",
+  "etym": "De <i>Schürze</i>, Nl <i>schort</i>, En <i>shirt/skirt</i> (same root)",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "risute",
+  "pos": "n",
+  "meaning": "list",
+  "etym": "De <i>Liste</i>, Nl <i>lijst</i>, Sv <i>lista</i>, Ru <i>list</i> \"sheet\", En <i>list</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sida",
+  "pos": "n",
+  "meaning": "page; side",
+  "etym": "Sv <i>sida</i>, No/Da <i>side</i>, De <i>Seite</i>, Nl <i>zijde</i>, En <i>side</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tsifura",
+  "pos": "n",
+  "meaning": "digit, figure (written number)",
+  "etym": "De <i>Ziffer</i>, Nl <i>cijfer</i>, Sv <i>siffra</i>, Ru <i>tsifra</i>, Ar <i>ṣifr</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tafe",
+  "pos": "n",
+  "meaning": "board, blackboard",
+  "etym": "De <i>Tafel</i>, Nl <i>tafel</i>, Sv <i>tavla</i>, La <i>tabula</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hefuto",
+  "pos": "n",
+  "meaning": "notebook, exercise book",
+  "etym": "De <i>Heft</i>, Nl <i>schrift</i> is the other branch",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rinie",
+  "pos": "n",
+  "meaning": "line",
+  "etym": "De <i>Linie</i>, Nl <i>lijn</i>, Sv <i>linje</i>, Ru <i>liniya</i>, En <i>line</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "punkuto",
+  "pos": "n",
+  "meaning": "point, dot, full stop",
+  "etym": "De <i>Punkt</i>, Nl <i>punt</i>, Sv <i>punkt</i>, Ru <i>punkt</i>, En <i>point</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuraisu",
+  "pos": "n",
+  "meaning": "circle",
+  "etym": "De <i>Kreis</i>, Nl <i>kring</i>, Sv <i>krets</i>, Ru <i>krug</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "taburete",
+  "pos": "n",
+  "meaning": "pill, tablet",
+  "etym": "De <i>Tablette</i>, Nl <i>tablet</i>, Sv <i>tablett</i>, Ru <i>tabletka</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "husuten",
+  "pos": "v",
+  "meaning": "cough; a cough",
+  "etym": "De <i>husten/Husten</i>, Nl <i>hoesten</i>, Sv <i>hosta</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kehure",
+  "pos": "n",
+  "meaning": "throat",
+  "etym": "De <i>Kehle</i>, Nl <i>keel</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tsehe",
+  "pos": "n",
+  "meaning": "toe",
+  "etym": "De <i>Zeh(e)</i>, Nl <i>teen</i>, Sv <i>tå</i>, En <i>toe</i>",
+  "section": "Home life, writing & everyday things",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutoran",
+  "pos": "n",
+  "meaning": "beach",
+  "etym": "De <i>Strand</i>, Nl <i>strand</i>, Sv <i>strand</i>, En <i>strand</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "voge",
+  "pos": "n",
+  "meaning": "wave (of water)",
+  "etym": "De <i>Woge</i>, Sv <i>våg</i>, En <i>wave</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hagere",
+  "pos": "n",
+  "meaning": "hail",
+  "etym": "De <i>Hagel</i>, Nl <i>hagel</i>, Sv <i>hagel</i>, En <i>hail</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "komete",
+  "pos": "n",
+  "meaning": "comet",
+  "etym": "international <i>comet</i>: De <i>Komet</i>, Nl <i>komeet</i>, Ru <i>kometa</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vurukan",
+  "pos": "n",
+  "meaning": "volcano",
+  "etym": "De <i>Vulkan</i>, Nl <i>vulkaan</i>, Sv <i>vulkan</i>, Ru <i>vulkan</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutaubu",
+  "pos": "n",
+  "meaning": "dust",
+  "etym": "De <i>Staub</i>, Nl <i>stof</i>, Sv <i>stoft</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hohure",
+  "pos": "n",
+  "meaning": "cave",
+  "etym": "De <i>Höhle</i>, Nl <i>hol</i>, Sv <i>håla</i>, En <i>hollow/hole</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "faruke",
+  "pos": "n",
+  "meaning": "falcon, hawk",
+  "etym": "De <i>Falke</i>, Nl <i>valk</i>, Sv <i>falk</i>, En <i>falcon</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "adere",
+  "pos": "n",
+  "meaning": "eagle",
+  "etym": "De <i>Adler</i>, Nl <i>adelaar</i>, Old En <i>earn</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuraute",
+  "pos": "n",
+  "meaning": "herb",
+  "etym": "De <i>Kraut</i>, Nl <i>kruid</i>, Sv <i>krydda</i> (spice)",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pirogu",
+  "pos": "n",
+  "meaning": "pie, pastry",
+  "etym": "Ru <i>pirog</i>, Pl <i>pieróg</i>, Uk <i>pyrih</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "burin",
+  "pos": "n",
+  "meaning": "pancake",
+  "etym": "Ru <i>blin</i>, Pl <i>blin</i>, Uk <i>mlynets'</i> (l→r)",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kasha",
+  "pos": "n",
+  "meaning": "porridge, cooked grain",
+  "etym": "Ru <i>kasha</i>, Pl <i>kasza</i>, Cs <i>kaše</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "torute",
+  "pos": "n",
+  "meaning": "tart, layer cake",
+  "etym": "De <i>Torte</i>, Nl <i>taart</i>, Sv <i>tårta</i>, Ru <i>tort</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kiwi",
+  "pos": "n",
+  "meaning": "kiwi (fruit and bird)",
+  "etym": "international <i>kiwi</i> (Māori)",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "manderu",
+  "pos": "n",
+  "meaning": "almond",
+  "etym": "De <i>Mandel</i>, Nl <i>amandel</i>, Sv <i>mandel</i>, Ru <i>mindal'</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kapusuta",
+  "pos": "n",
+  "meaning": "cabbage",
+  "etym": "Ru <i>kapusta</i>, Pl <i>kapusta</i>, Cs <i>kapusta</i>, De <i>Kappes</i> (dial.)",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "guruke",
+  "pos": "n",
+  "meaning": "cucumber",
+  "etym": "De <i>Gurke</i>, Nl <i>augurk</i>, Sv <i>gurka</i>, Ru <i>ogurets</i>, Pl <i>ogórek</i>",
+  "section": "Nature & food, continued",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "furusute",
+  "pos": "v",
+  "meaning": "whisper",
+  "etym": "De <i>flüstern</i>, Nl <i>fluisteren</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "shurai",
+  "pos": "v",
+  "meaning": "scream, yell",
+  "etym": "De <i>schreien</i>, Nl <i>schreeuwen</i>, En <i>shriek</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "gape",
+  "pos": "v",
+  "meaning": "yawn",
+  "etym": "Nl <i>gapen</i>, De <i>gähnen</i>, Sv <i>gapa</i>, En <i>gape</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "niese",
+  "pos": "v",
+  "meaning": "sneeze",
+  "etym": "De <i>niesen</i>, Nl <i>niezen</i>, Sv <i>nysa</i>, En <i>sneeze</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "suvete",
+  "pos": "v",
+  "meaning": "sweat; sweat",
+  "etym": "De <i>schwitzen</i>, Nl <i>zweten</i>, Sv <i>svettas</i>, En <i>sweat</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "genise",
+  "pos": "v",
+  "meaning": "enjoy",
+  "etym": "De <i>genießen</i>, Nl <i>genieten</i>, Sv <i>njuta</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "erukare",
+  "pos": "v",
+  "meaning": "explain",
+  "etym": "De <i>erklären</i>, Nl <i>verklaren</i>, Sv <i>förklara</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "vete",
+  "pos": "v",
+  "meaning": "bet",
+  "etym": "De <i>wetten</i>, Nl <i>wedden</i>, En <i>wed</i> (pledge)",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "baden",
+  "pos": "v",
+  "meaning": "bathe, swim (for fun)",
+  "etym": "De <i>baden</i>, Nl <i>baden</i>, Sv <i>bada</i>, En <i>bathe</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "rasiru",
+  "pos": "v",
+  "meaning": "shave",
+  "etym": "De <i>rasieren</i>, Nl <i>raseren</i> (old), Fr <i>raser</i>, La <i>radere</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "furuhe",
+  "pos": "v",
+  "meaning": "curse, swear",
+  "etym": "De <i>fluchen</i>, Nl <i>vloeken</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "nike",
+  "pos": "v",
+  "meaning": "nod",
+  "etym": "De <i>nicken</i>, Nl <i>knikken</i>, Sv <i>nicka</i>, En <i>nick</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "tsitere",
+  "pos": "v",
+  "meaning": "tremble, shiver",
+  "etym": "De <i>zittern</i>, Nl <i>sidderen</i>, Sv <i>darra</i>",
+  "section": "Verbs, continued",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "seruten",
+  "pos": "adv",
+  "meaning": "rarely, seldom",
+  "etym": "De <i>selten</i>, Nl <i>zelden</i>, Sv <i>sällan</i>, En <i>seldom</i>",
+  "section": "How, continued",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "samen",
+  "pos": "adv",
+  "meaning": "together",
+  "etym": "Nl <i>samen</i>, De <i>zusammen</i>, Sv <i>tillsammans</i>, Is <i>saman</i>",
+  "section": "How, continued",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "gerade",
+  "pos": "adv",
+  "meaning": "just (now); straight",
+  "etym": "De <i>gerade</i> (German root, allowed)",
+  "section": "How, continued",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "virukin",
+  "pos": "adv",
+  "meaning": "really, truly",
+  "etym": "De <i>wirklich</i>, Nl <i>werkelijk</i>, Sv <i>verkligen</i>",
+  "section": "How, continued",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "geren",
+  "pos": "adv",
+  "meaning": "gladly, willingly",
+  "etym": "De <i>gern</i>, Nl <i>graag</i>, Sv <i>gärna</i>",
+  "section": "How, continued",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "ribe",
+  "pos": "adv",
+  "meaning": "rather, preferably",
+  "etym": "De <i>lieber</i>, Nl <i>liever</i>, En <i>lief</i> (old, \"I had as lief\")",
+  "section": "How, continued",
+  "related": [],
+  "posName": "adverb"
+ },
+ {
+  "word": "kefere",
+  "pos": "n",
+  "meaning": "beetle",
+  "etym": "De <i>Käfer</i>, Nl <i>kever</i>, En <i>chafer</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "humeru",
+  "pos": "n",
+  "meaning": "bumblebee",
+  "etym": "De <i>Hummel</i>, Nl <i>hommel</i>, Sv <i>humla</i>, En <i>humble-bee</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hiena",
+  "pos": "n",
+  "meaning": "hyena",
+  "etym": "international <i>hyena</i>: De <i>Hyäne</i>, Ru <i>giena</i>, Pl <i>hiena</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bibere",
+  "pos": "n",
+  "meaning": "beaver",
+  "etym": "De <i>Biber</i>, Nl <i>bever</i>, Sv <i>bäver</i>, Ru <i>bobr</i>, En <i>beaver</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "otere",
+  "pos": "n",
+  "meaning": "otter",
+  "etym": "De <i>Otter</i>, Nl <i>otter</i>, Sv <i>utter</i>, En <i>otter</i>, Ru <i>vydra</i> (same root)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pantera",
+  "pos": "n",
+  "meaning": "panther, leopard",
+  "etym": "international <i>panther</i>: De <i>Panther</i>, Ru <i>pantera</i>, Pl <i>pantera</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rama",
+  "pos": "n",
+  "meaning": "llama",
+  "etym": "international <i>llama</i> (Quechua; ll→r)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "runge",
+  "pos": "n",
+  "meaning": "lung",
+  "etym": "De <i>Lunge</i>, Nl <i>long</i>, Sv <i>lunga</i>, En <i>lung</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "niere",
+  "pos": "n",
+  "meaning": "kidney",
+  "etym": "De <i>Niere</i>, Nl <i>nier</i>, Sv <i>njure</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vunde",
+  "pos": "n",
+  "meaning": "wound, injury",
+  "etym": "De <i>Wunde</i>, Nl <i>wond</i>, En <i>wound</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shere",
+  "pos": "n",
+  "meaning": "scissors",
+  "etym": "De <i>Schere</i>, Nl <i>schaar</i>, En <i>shears</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tsange",
+  "pos": "n",
+  "meaning": "tongs, pliers",
+  "etym": "De <i>Zange</i>, Nl <i>tang</i>, Sv <i>tång</i>, En <i>tongs</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "beiru",
+  "pos": "n",
+  "meaning": "axe",
+  "etym": "De <i>Beil</i>, Nl <i>bijl</i>, Ru <i>bila</i> (old)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shaufe",
+  "pos": "n",
+  "meaning": "shovel, spade",
+  "etym": "De <i>Schaufel</i>, Nl <i>schoffel</i>, En <i>shovel</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "beze",
+  "pos": "n",
+  "meaning": "broom",
+  "etym": "De <i>Besen</i>, Nl <i>bezem</i>, En <i>besom</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "garudin",
+  "pos": "n",
+  "meaning": "curtain",
+  "etym": "De <i>Gardine</i>, Nl <i>gordijn</i>, Sv <i>gardin</i>, Fr <i>gardine</i> (old)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shirudo",
+  "pos": "n",
+  "meaning": "sign, signboard; shield",
+  "etym": "De <i>Schild</i>, Nl <i>schild</i>, Sv <i>skylt</i>, En <i>shield</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuroke",
+  "pos": "n",
+  "meaning": "bell",
+  "etym": "De <i>Glocke</i>, Nl <i>klok</i>, Sv <i>klocka</i>, En <i>clock</i> (same root as <i>kuro</i>)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuremu",
+  "pos": "n",
+  "meaning": "cream",
+  "etym": "international <i>cream</i>: De <i>Creme</i>, Sv <i>kräm</i>, Ru <i>krem</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sirupu",
+  "pos": "n",
+  "meaning": "syrup",
+  "etym": "De <i>Sirup</i>, Nl <i>siroop</i>, Sv <i>sirap</i>, Ru <i>sirop</i>, Ar <i>sharāb</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "feige",
+  "pos": "n",
+  "meaning": "fig",
+  "etym": "De <i>Feige</i>, Nl <i>vijg</i>, Sv <i>fikon</i>, En <i>fig</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "orive",
+  "pos": "n",
+  "meaning": "olive",
+  "etym": "De <i>Olive</i>, Nl <i>olijf</i>, Sv <i>oliv</i>, Ru <i>olivka</i>, La <i>oliva</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vaitse",
+  "pos": "n",
+  "meaning": "wheat",
+  "etym": "De <i>Weizen</i>, Nl <i>weit</i>, Sv <i>vete</i>, En <i>wheat</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ufe",
+  "pos": "n",
+  "meaning": "bank (of a river), shore",
+  "etym": "De <i>Ufer</i>, Nl <i>oever</i>, En <i>-over</i> (in place names)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kohure",
+  "pos": "n",
+  "meaning": "coal",
+  "etym": "De <i>Kohle</i>, Nl <i>kool</i>, Sv <i>kol</i>, En <i>coal</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "gasu",
+  "pos": "n",
+  "meaning": "gas",
+  "etym": "international <i>gas</i>: De <i>Gas</i>, Nl <i>gas</i>, Ru <i>gaz</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kurima",
+  "pos": "n",
+  "meaning": "climate",
+  "etym": "De <i>Klima</i>, Nl <i>klimaat</i>, Sv <i>klimat</i>, Ru <i>klimat</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "mahuto",
+  "pos": "n",
+  "meaning": "might, power (political)",
+  "etym": "De <i>Macht</i>, Nl <i>macht</i>, Sv <i>makt</i>, En <i>might</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "rehuto",
+  "pos": "n",
+  "meaning": "a right; justice",
+  "etym": "De <i>Recht</i>, Nl <i>recht</i>, Sv <i>rätt</i>, En <i>right</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shurudu",
+  "pos": "n",
+  "meaning": "guilt; debt; fault",
+  "etym": "De <i>Schuld</i>, Nl <i>schuld</i>, Sv <i>skuld</i>, En <i>should</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "eido",
+  "pos": "n",
+  "meaning": "oath, solemn promise",
+  "etym": "De <i>Eid</i>, Nl <i>eed</i>, Sv <i>ed</i>, En <i>oath</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "geheimu",
+  "pos": "n",
+  "meaning": "secret",
+  "etym": "De <i>Geheimnis/geheim</i>, Nl <i>geheim</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "ruhumu",
+  "pos": "n",
+  "meaning": "fame, glory",
+  "etym": "De <i>Ruhm</i>, Nl <i>roem</i>, Sv <i>berömmelse</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "vitsu",
+  "pos": "n",
+  "meaning": "joke, wit",
+  "etym": "De <i>Witz</i>, Sv <i>vits</i>, En <i>wit</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutorafu",
+  "pos": "n",
+  "meaning": "punishment, penalty, fine",
+  "etym": "De <i>Strafe</i>, Nl <i>straf</i>, Sv <i>straff</i>, Ru <i>shtraf</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "sutaune",
+  "pos": "v",
+  "meaning": "be amazed, marvel",
+  "etym": "De <i>staunen</i>, Nl <i>verstomd</i> (dumbstruck)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "sutoren",
+  "pos": "v",
+  "meaning": "disturb, bother",
+  "etym": "De <i>stören</i>, Nl <i>storen</i>, Sv <i>störa</i>, En <i>stir</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "suruke",
+  "pos": "v",
+  "meaning": "swallow",
+  "etym": "De <i>schlucken</i>, Nl <i>slikken</i>, Sv <i>sluka</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "kipe",
+  "pos": "v",
+  "meaning": "tip over, tilt",
+  "etym": "De <i>kippen</i>, Nl <i>kippen</i>, Sv <i>kippa</i>, En <i>tip</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "verb"
+ },
+ {
+  "word": "matorose",
+  "pos": "n",
+  "meaning": "sailor",
+  "etym": "De <i>Matrose</i>, Nl <i>matroos</i>, Sv <i>matros</i>, Ru <i>matros</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "hirute",
+  "pos": "n",
+  "meaning": "shepherd, herder",
+  "etym": "De <i>Hirte</i>, Nl <i>herder</i>, Sv <i>herde</i>, En <i>herd</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "metsuge",
+  "pos": "n",
+  "meaning": "butcher",
+  "etym": "De <i>Metzger</i> (German root, allowed)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "mareru",
+  "pos": "n",
+  "meaning": "painter",
+  "etym": "De <i>Maler</i>, Sv <i>målare</i>, Nl <i>maler</i> (old), from <i>maren</i> \"paint\"",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "anpere",
+  "pos": "n",
+  "meaning": "traffic light",
+  "etym": "De <i>Ampel</i> (German root, allowed; l→r)",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "benzin",
+  "pos": "n",
+  "meaning": "petrol, gasoline",
+  "etym": "De <i>Benzin</i>, Nl <i>benzine</i>, Sv <i>bensin</i>, Ru <i>benzin</i>, Pl <i>benzyna</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "bazaru",
+  "pos": "n",
+  "meaning": "bazaar, street market",
+  "etym": "international <i>bazaar</i> (Fa <i>bāzār</i>): Ru <i>bazar</i>, De <i>Basar</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kiosuku",
+  "pos": "n",
+  "meaning": "kiosk",
+  "etym": "international <i>kiosk</i>: De <i>Kiosk</i>, Ru <i>kiosk</i>, Tr <i>köşk</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "pokaru",
+  "pos": "n",
+  "meaning": "trophy, goblet",
+  "etym": "De <i>Pokal</i>, Sv <i>pokal</i>, Ru <i>bokal</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "arena",
+  "pos": "n",
+  "meaning": "arena, stadium",
+  "etym": "international <i>arena</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "konseru",
+  "pos": "n",
+  "meaning": "concert",
+  "etym": "De <i>Konzert</i>, Nl <i>concert</i>, Sv <i>konsert</i>, Ru <i>kontsert</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "opera",
+  "pos": "n",
+  "meaning": "opera",
+  "etym": "international <i>opera</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "roman",
+  "pos": "n",
+  "meaning": "novel (book)",
+  "etym": "De <i>Roman</i>, Nl <i>roman</i>, Sv <i>roman</i>, Ru <i>roman</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "poemu",
+  "pos": "n",
+  "meaning": "poem",
+  "etym": "De <i>Poem</i>, Ru <i>poema</i>, En <i>poem</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "shahu",
+  "pos": "n",
+  "meaning": "chess",
+  "etym": "De <i>Schach</i>, Nl <i>schaak</i>, Sv <i>schack</i>, Ru <i>shakhmaty</i>, Fa <i>shāh</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "tasutatu",
+  "pos": "n",
+  "meaning": "keyboard",
+  "etym": "De <i>Tastatur</i>, Nl <i>toetsenbord</i>, from <i>tasute</i> \"touch\"",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "torakuta",
+  "pos": "n",
+  "meaning": "tractor",
+  "etym": "international <i>tractor</i>: De <i>Traktor</i>, Ru <i>traktor</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "kuran",
+  "pos": "n",
+  "meaning": "crane (machine)",
+  "etym": "De <i>Kran</i>, Nl <i>kraan</i>, Sv <i>kran</i>, Ru <i>kran</i>, En <i>crane</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "toronpe",
+  "pos": "n",
+  "meaning": "trumpet",
+  "etym": "De <i>Trompete</i>, Nl <i>trompet</i>, Sv <i>trumpet</i>, Ru <i>truba</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
+ },
+ {
+  "word": "orugeru",
+  "pos": "n",
+  "meaning": "organ (instrument)",
+  "etym": "De <i>Orgel</i>, Nl <i>orgel</i>, Sv <i>orgel</i>, Ru <i>organ</i>, En <i>organ</i>",
+  "section": "More of everything",
+  "related": [],
+  "posName": "noun"
  },
  {
   "word": "su",

@@ -56,7 +56,7 @@ No copula, no aru/iru-style split (Japanese needs two existence verbs; Ringa nee
 
 - **Esuta** = exists / is (located): **In-hausu, kato su esuta.** — In the house, there's a cat.
 - **Identity by juxtaposition:** **Dito su kato.** — This is a cat.
-- **Quality by adjective:** **Kato su guroto.** — The cat is big.
+- **Quality by adjective:** **Kato su guroto.** — The cat is big. (Negate or put it in the past with the verb prefixes on the adjective: *Kato su nyuguroto.* "The cat is not big." See §5.1.)
 
 ---
 
@@ -129,6 +129,16 @@ Purpose chain: bare verb + **go** + motion verb: **Kafe obu dirinka go va.** —
 
 ---
 
+### 3.2 Verbs as nouns
+
+Any verb can be used as a noun for its act or its result, with no change at all. It takes particles like any noun:
+
+- **Herupu obu mi su furaga.** — I ask for help. (*herupu* "help" as a noun)
+- **Ruhe obu mi su nida.** — I need a rest.
+- **Anto obu onu su zogibu.** — They gave an answer.
+
+A verb-noun never takes *zo-* or *zi-*; those prefixes always mark a verb.
+
 ## 4. Nouns — plurality as a prefix
 
 - Singular is unmarked: *kato* — cat / a cat / the cat.
@@ -155,6 +165,23 @@ No root begins with a syllable from the *z, j* or *ny* rows, so a prefix can nev
 
 For "that's wrong/not so", use the verb **difera** (differ): **Dito su difera.** — "That's different / not so."
 
+### 5.1 Negating and tensing a description
+
+A sentence with no verb ("X su Y") describes or identifies its subject: **Kato su guroto.** "The cat is big." **Dito su kato.** "This is a cat." Such a sentence takes the same prefixes as a verb, in the same order (NEG-TENSE), on the **first word of the description**:
+
+| Ringa | Meaning |
+|---|---|
+| **Kato su nyuguroto.** | The cat is not big. |
+| **Kato su zoguroto.** | The cat was big. |
+| **Kato su ziguroto.** | The cat will be big. |
+| **Kato su nyuzoguroto.** | The cat was not big. |
+| **Dito su nyukato.** | This is not a cat. |
+| **Dito su nyupusu dure dan dato.** | This is not more expensive than that. |
+
+The prefixes do this only in the description slot, at the end of the sentence. Before a noun, an adjective never takes a prefix: *kato guroto* is always "big cat". So *nyuguroto* at the end of a sentence can only mean "is not big". To say "a cat that is not big", use a relative clause (§13): **nyuguroto dato kato**.
+
+*Verude* "become" still covers change: *guroto ziverude* "will become big" (a change), next to *ziguroto* "will be big" (a state).
+
 ## 6. Adjectives — after the noun
 
 **NOUN + ADJ**, always.
@@ -166,9 +193,18 @@ For "that's wrong/not so", use the verb **difera** (differ): **Dito su difera.**
 ### 6.1 Rules
 
 1. Adjectives never inflect. Invariable.
-2. There are exactly **55 adjective roots** (see lexicon §8), capped at 60. Anything else is a verb, or ADJ + **verude** = become ADJ: *guroto verude* — become big.
+2. There are exactly **60 adjective roots** (see lexicon §8), and the class is now full. Anything else is a describing verb (§6.2), or ADJ + **verude** = become ADJ: *guroto verude* — become big.
 3. Multiple adjectives: opinion → size → color → material (mnemonic **OSSCM**): *kato kuti suvato* — cute black cat.
 4. Particles attach after the **last element of the NP**, i.e. after the adjective: **Fisu obu kato suvato su zoeda.** — The black cat ate the fish. (NP = *kato suvato*; the particle trails the adjective; the verb is *zo- + eda → zoeda*.)
+
+### 6.2 Describing verbs
+
+Since the adjective class is full (60 roots), newer qualities are **describing verbs** that mean "be X": *nate* be wet, *toroke* be dry, *tife* be deep, *susa* be sweet, *kuroku* be clever (lexicon Part 2, §25). They sit at the end of the sentence like any verb and take the same prefixes:
+
+- **Kato su nate.** — The cat is wet.
+- **Kato su nyuzonate.** — The cat was not wet.
+
+Before a noun, use a relative clause: **nate dato kato** — the wet cat (the cat that is wet).
 
 ## 7. Prepositions (preposed adpositions)
 
@@ -186,8 +222,9 @@ Ringa has **prepositions**: they come *before* the noun phrase — a deliberate 
 | **subu** | *sub* | under | *subu tabu* — under the table |
 | **toran** | *trans* | through | *toran sutado* — through the city |
 | **intera** | *inter* | between | *intera jumonta* — between the mountains |
+| **fon** | *von / van / från / from* | from (place, time, source) | *fon sutado* — from the city |
 
-Ten internationally transparent prepositions, all **before** the noun, never after. A PP slots into the template **before the object**:
+Eleven internationally transparent prepositions (*fon* "from" was added on 2026-12-12), all **before** the noun, never after. A PP slots into the template **before the object**:
 
 ```
 [PP] – OBJECT – SUBJECT – VERB
@@ -303,7 +340,7 @@ Ringa is topic-prominent. The most natural speech pattern is:
 
 - 10 particles: **su obu tema de go bi kue anka e ya**
 - 3 tense prefixes: **zo-** (past), **∅** (present), **zi-** (future)
-- 1 negation prefix: **nyu-**
+- 1 negation prefix: **nyu-** (also on a description: *Kato su nyuguroto*, §5.1)
 - 1 plural prefix: **ju-**
 - 1 politeness word: **po**
 - 1 order: **O-S-V**
