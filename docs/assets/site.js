@@ -17,9 +17,8 @@
   header.innerHTML = `<div class="wrap">
     <a class="brand" href="index.html" aria-label="Ringa home"><span class="stamp sh" aria-hidden="true">${stamp}</span>Ringa</a>
     <nav class="nav" id="nav" aria-label="Main">${PAGES.map(([h, t]) =>
-      `<a href="${h}"${h === here ? ' aria-current="page"' : ''}${h === 'translator.html' ? ' class="soon"' : ''}>${t}</a>`).join('')}</nav>
+      `<a href="${h}"${h === here ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
     <button class="iconbtn" id="theme" aria-label="Switch light or dark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
-    <button class="iconbtn menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
   </div>`;
   document.body.prepend(header);
 
@@ -31,8 +30,6 @@
   </div>`;
   document.body.append(foot);
 
-  const nav = document.getElementById('nav'), menu = document.getElementById('menu');
-  menu.onclick = () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); };
 
   const root = document.documentElement;
   const saved = localStorage.getItem('ringa-theme');
@@ -67,9 +64,4 @@
   };
   renderGloss();
 
-  /* fade-in on scroll */
-  const io = 'IntersectionObserver' in window && new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
 })();
