@@ -35,7 +35,7 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 - *Apo tema mi su eda.* — As for that apple, I'll eat it.
 - *Mi tema, kafe obu dirinka.* — Me? I drink coffee.
 
-**Exercise 4.** Translate: "As for the taxi, I ride it." (ride = **rija**, from *ride/reiten*)
+**Exercise 4.** Translate: "As for the taxi, I ride it." (ride = **raida**, from *ride/reiten*)
 
 ## Lesson 4 — Tense Prefixes
 
@@ -71,7 +71,7 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 **Exercise 7.** Translate:
 1. big dog
 2. the red apple (as object of "I eat...")
-3. The cute baby sleeps. (baby = *babu*)
+3. The cute baby sleeps. (baby = *bebe*)
 
 ## Lesson 7 — Plural ju- and Genitive de
 
@@ -97,12 +97,12 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 1. In the house, the baby sleeps.
 2. After night, the sun shines. (shine = *radia*, sun = *soru*)
 
-## Lesson 9 — Questions, anka, e, ya
+## Lesson 9 — Questions, auku, e, ya
 
 **Learn:**
 - **kue** clause-final = yes/no question.
 - Wh-words sit where their answer would: *hu* who, *wea* where, *wato* what, *wen* when, *wa* why, *hau* how.
-- **anka** also: *mi anka* — me too. **e** and/with: *mama e papa*. **ya** "right?": *Gusuta ya?* — Tasty, right?
+- **auku** also: *mi auku* — me too. **e** and/with: *mama e papa*. **ya** "right?": *Gusuta ya?* — Tasty, right?
 - **po** politeness: *Gusuta po ya?* — Tasty, right? (polite)
 
 **Exercise 10.** Translate:
@@ -130,23 +130,23 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 
 **1.** *ta-ku-si · rin-ga (3 moras: *rin* counts 2) · ru-na · mu-zi-ka · a-vi-on · so-ri.*
 
-**2.** gracias → **gurashi** · teléfono → **terefon** · música → **muzika** · hotel → **hotere** · star → **suta**.
+**2.** gracias → **danku** · teléfono → **terefon** · música → **muzika** · hotel → **hotere** · star → **suta**.
 
 **3.** 1. **Kato obu hundo su veda.** 2. **Kafe obu mi su dirinka.** 3. **Pan obu kindu su eda.**
 
-**4.** **Takusi tema mi su rija.**
+**4.** **Takusi tema mi su raida.**
 
 **5.** 1. **Hundo obu mi su zoveda.** 2. **Kato su zidoma.** 3. **Piza obu tu su zoeda.** (zo- + eda = zoeda)
 
 **6.** 1. **Kafe obu mi su nyuzodirinka.** (nyu- + zo- + dirinka) 2. **Kato su nyuzikomen.** (nyu- + zi- + komen)
 
-**7.** 1. *hundo guroto* 2. **Apo roto obu mi su eda.** — I eat the red apple. 3. **Babu kuti su doma.**
+**7.** 1. *hundo guroto* 2. **Apo roto obu mi su eda.** — I eat the red apple. 3. **Bebe kuti su doma.**
 
 **8.** 1. *noma de jufuren* (plural optional: *noma de furen*) 2. **Jufogu obu jukato su zoveda.** (pl. cats saw pl. birds)
 
-**9.** 1. **In-hausu tema, babu su doma.** 2. **Posu nota, soru su radia.**
+**9.** 1. **In-hausu tema, bebe su doma.** 2. **Posu nota, soru su radia.**
 
-**10.** 1. **Cha obu hu su dirinka kue?** 2. **Tu su tumoro zikomen kue?** 3. **Mi anka!** 4. **Tu su tumoro zikomen ya?**
+**10.** 1. **Cha obu hu su dirinka kue?** 2. **Tu su tumoro zikomen kue?** 3. **Mi auku!** 4. **Tu su tumoro zikomen ya?**
 
 **11.** 1. **Dito su mi su zoveda dato kato.** — This is the cat that I saw. (clause *mi su (gap) zoveda* + *dato kato*) 2. **Kafe su pusu dure dan vata.** 3. **Takusi su masima dure.** 4. **Dito su cha po.**
 
@@ -154,6 +154,6 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 
 ## Graduation text (read it — you know all of it)
 
-> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Tumoro anka, kafe go mi su zikomen. Gurashi, chao!**
+> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Tumoro auku, kafe go mi su zikomen. Danku, chao!**
 
 *Translation: "Yesterday at the cafe I ate pizza and my friend drank tea. Tasty, right? Today the cats are at home. The black cat that ate the fish yesterday is crying, right? This is my friend's book. The black cat sleeps under the chair. Wait! Tomorrow too, I'll come to the cafe. Thanks — bye!"*

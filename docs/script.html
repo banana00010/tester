@@ -117,7 +117,7 @@
     } catch (e) { $('err').textContent = e; $('err').hidden = false; }
   }
   $('src').addEventListener('input', render);
-  const P = ['Hayo! Ringa shibo.', 'Pan obu kindu su eda!', 'Apo obu mi su eda.', 'Kafe o cha?', 'Gurashi, chao!'];
+  const P = ['Hayo! Ringa shibo.', 'Pan obu kindu su eda!', 'Apo obu mi su eda.', 'Kafe o cha?', 'Danku, chao!'];
   $('presets').insertAdjacentHTML('beforeend', P.map((p, i) => `<button data-i="${i}">${esc(p)}</button>`).join(''));
   $('presets').onclick = e => { const b = e.target.closest('button'); if (b) { $('src').value = P[b.dataset.i]; render(); } };
   $('copy').onclick = async () => { try { await navigator.clipboard.writeText(last); $('copied').textContent = 'Copied.'; } catch (e) { $('copied').textContent = 'Copying is blocked here.'; } };

@@ -4,7 +4,7 @@ window.RINGA_LEXICON = [
   "word": "mama",
   "pos": "n",
   "meaning": "mother, mom",
-  "etym": "universal nursery word (Jakobson)",
+  "etym": "universal nursery word: German <i>Mama</i>, French <i>maman</i>, Russian <i>mama</i>, Mandarin <i>māma</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -13,7 +13,7 @@ window.RINGA_LEXICON = [
   "word": "papa",
   "pos": "n",
   "meaning": "father, dad",
-  "etym": "universal nursery word",
+  "etym": "universal nursery word: German <i>Papa</i>, French <i>papa</i>, Russian <i>papa</i>, Mandarin <i>bàba</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -22,7 +22,7 @@ window.RINGA_LEXICON = [
   "word": "paren",
   "pos": "n",
   "meaning": "parent (neutral)",
-  "etym": "<i>parent/pariente</i>",
+  "etym": "French <i>parent</i>, Latin <i>parens</i>; cf. Spanish <i>pariente</i>, Italian <i>parente</i> \"relative\"",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -31,7 +31,7 @@ window.RINGA_LEXICON = [
   "word": "kindo",
   "pos": "n",
   "meaning": "son",
-  "etym": "German/Dutch <i>Kind</i>, international via <i>kindergarten</i>",
+  "etym": "German <i>Kind</i>, Dutch <i>kind</i>, Yiddish <i>kind</i>; international via <i>kindergarten</i>",
   "section": "People & family",
   "related": [
    "kinda",
@@ -43,7 +43,7 @@ window.RINGA_LEXICON = [
   "word": "kinda",
   "pos": "n",
   "meaning": "daughter",
-  "etym": "German/Dutch <i>Kind</i>, international via <i>kindergarten</i>",
+  "etym": "German <i>Kind</i>, Dutch <i>kind</i>, Yiddish <i>kind</i>; international via <i>kindergarten</i>",
   "section": "People & family",
   "related": [
    "kindo",
@@ -55,7 +55,7 @@ window.RINGA_LEXICON = [
   "word": "kindu",
   "pos": "n",
   "meaning": "child (someone's offspring, or any young child; neutral)",
-  "etym": "German/Dutch <i>Kind</i>, international via <i>kindergarten</i>",
+  "etym": "German <i>Kind</i>, Dutch <i>kind</i>, Yiddish <i>kind</i>; international via <i>kindergarten</i>",
   "section": "People & family",
   "related": [
    "kindo",
@@ -67,7 +67,7 @@ window.RINGA_LEXICON = [
   "word": "burudo",
   "pos": "n",
   "meaning": "brother",
-  "etym": "<i>brother</i>, <i>Bruder</i>, <i>broeder</i>, <i>bror</i>, Slavic <i>brat</i>",
+  "etym": "German <i>Bruder</i>, Dutch <i>broer/broeder</i>, Swedish <i>bror</i>, Russian <i>brat</i>, English <i>brother</i>",
   "section": "People & family",
   "related": [
    "buruda",
@@ -79,7 +79,7 @@ window.RINGA_LEXICON = [
   "word": "buruda",
   "pos": "n",
   "meaning": "sister",
-  "etym": "<i>brother</i>, <i>Bruder</i>, <i>broeder</i>, <i>bror</i>, Slavic <i>brat</i>",
+  "etym": "German <i>Bruder</i>, Dutch <i>broer/broeder</i>, Swedish <i>bror</i>, Russian <i>brat</i>, English <i>brother</i>",
   "section": "People & family",
   "related": [
    "burudo",
@@ -91,7 +91,7 @@ window.RINGA_LEXICON = [
   "word": "burudu",
   "pos": "n",
   "meaning": "sibling (neutral)",
-  "etym": "<i>brother</i>, <i>Bruder</i>, <i>broeder</i>, <i>bror</i>, Slavic <i>brat</i>",
+  "etym": "German <i>Bruder</i>, Dutch <i>broer/broeder</i>, Swedish <i>bror</i>, Russian <i>brat</i>, English <i>brother</i>",
   "section": "People & family",
   "related": [
    "burudo",
@@ -103,7 +103,7 @@ window.RINGA_LEXICON = [
   "word": "gurando",
   "pos": "n",
   "meaning": "grandfather",
-  "etym": "<i>grand-</i>, <i>grandpa</i>",
+  "etym": "French <i>grand-père / grand-mère</i>, English <i>grandfather</i>; cf. Dutch <i>grootvader</i>, German <i>Großvater</i> (calques, different root)",
   "section": "People & family",
   "related": [
    "guranda",
@@ -115,7 +115,7 @@ window.RINGA_LEXICON = [
   "word": "guranda",
   "pos": "n",
   "meaning": "grandmother",
-  "etym": "<i>grand-</i>, <i>grandpa</i>",
+  "etym": "French <i>grand-père / grand-mère</i>, English <i>grandfather</i>; cf. Dutch <i>grootvader</i>, German <i>Großvater</i> (calques, different root)",
   "section": "People & family",
   "related": [
    "gurando",
@@ -127,7 +127,7 @@ window.RINGA_LEXICON = [
   "word": "gurandu",
   "pos": "n",
   "meaning": "grandparent (neutral)",
-  "etym": "<i>grand-</i>, <i>grandpa</i>",
+  "etym": "French <i>grand-père / grand-mère</i>, English <i>grandfather</i>; cf. Dutch <i>grootvader</i>, German <i>Großvater</i> (calques, different root)",
   "section": "People & family",
   "related": [
    "gurando",
@@ -139,7 +139,7 @@ window.RINGA_LEXICON = [
   "word": "opa",
   "pos": "n",
   "meaning": "grandpa (informal nursery word; breaks the -o/-a pattern, like <i>papa</i>)",
-  "etym": "German/Dutch/Scandinavian <i>Opa</i>",
+  "etym": "German <i>Opa</i>, Dutch <i>opa</i>, Afrikaans <i>oupa</i> (not Scandinavian: Swedish <i>morfar/farfar</i>)",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -148,7 +148,7 @@ window.RINGA_LEXICON = [
   "word": "oma",
   "pos": "n",
   "meaning": "grandma (informal nursery word)",
-  "etym": "German/Dutch/Scandinavian <i>Oma</i>",
+  "etym": "German <i>Oma</i>, Dutch <i>oma</i>, Afrikaans <i>ouma</i> (not Scandinavian: Swedish <i>mormor/farmor</i>)",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -157,7 +157,7 @@ window.RINGA_LEXICON = [
   "word": "onko",
   "pos": "n",
   "meaning": "uncle",
-  "etym": "<i>uncle</i>, <i>Onkel</i>, <i>oncle</i>, <i>onkel</i>",
+  "etym": "German <i>Onkel</i>, French <i>oncle</i>, Danish/Norwegian/Swedish <i>onkel</i>, English <i>uncle</i> (Dutch is <i>oom</i>)",
   "section": "People & family",
   "related": [
    "onka",
@@ -169,7 +169,7 @@ window.RINGA_LEXICON = [
   "word": "onka",
   "pos": "n",
   "meaning": "aunt",
-  "etym": "<i>uncle</i>, <i>Onkel</i>, <i>oncle</i>, <i>onkel</i>",
+  "etym": "German <i>Onkel</i>, French <i>oncle</i>, Danish/Norwegian/Swedish <i>onkel</i>, English <i>uncle</i> (Dutch is <i>oom</i>)",
   "section": "People & family",
   "related": [
    "onko",
@@ -181,7 +181,7 @@ window.RINGA_LEXICON = [
   "word": "onku",
   "pos": "n",
   "meaning": "aunt-or-uncle (neutral)",
-  "etym": "<i>uncle</i>, <i>Onkel</i>, <i>oncle</i>, <i>onkel</i>",
+  "etym": "German <i>Onkel</i>, French <i>oncle</i>, Danish/Norwegian/Swedish <i>onkel</i>, English <i>uncle</i> (Dutch is <i>oom</i>)",
   "section": "People & family",
   "related": [
    "onko",
@@ -193,16 +193,16 @@ window.RINGA_LEXICON = [
   "word": "patonu",
   "pos": "n",
   "meaning": "partner, spouse (any gender; boyfriend, girlfriend, husband, wife)",
-  "etym": "<i>partner</i> (same in English, German, Dutch, Scandinavian, Russian <i>partnyor</i>)",
+  "etym": "German <i>Partner</i>, Dutch <i>partner</i>, Swedish <i>partner</i>, Russian <i>partnyor</i>, English <i>partner</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "babu",
+  "word": "bebe",
   "pos": "n",
   "meaning": "baby",
-  "etym": "English <i>baby</i>",
+  "etym": "French <i>bébé</i>, Spanish <i>bebé</i>, Italian <i>bebè</i>, Turkish <i>bebek</i>, English <i>baby</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -211,7 +211,7 @@ window.RINGA_LEXICON = [
   "word": "peson",
   "pos": "n",
   "meaning": "person",
-  "etym": "<i>person</i>, <i>Person</i>, <i>persoon</i>, <i>persona</i>",
+  "etym": "German <i>Person</i>, Dutch <i>persoon</i>, Swedish <i>person</i>, Spanish <i>persona</i>, English <i>person</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -220,16 +220,16 @@ window.RINGA_LEXICON = [
   "word": "man",
   "pos": "n",
   "meaning": "man",
-  "etym": "<i>man</i>, <i>Mann</i>, <i>man</i>",
+  "etym": "German <i>Mann</i>, Dutch <i>man</i>, Swedish/Danish <i>man/mand</i>, English <i>man</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "wuman",
+  "word": "dama",
   "pos": "n",
   "meaning": "woman",
-  "etym": "<i>woman</i>",
+  "etym": "French <i>dame</i>, German <i>Dame</i>, Dutch <i>dame</i>, Spanish/Italian <i>dama</i>, Russian <i>dama</i> \"lady\"",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -238,7 +238,7 @@ window.RINGA_LEXICON = [
   "word": "mi",
   "pos": "pron",
   "meaning": "I, me",
-  "etym": "<i>mi/moi/me</i>",
+  "etym": "Italian <i>mi</i>, Spanish <i>mí</i>, French <i>moi</i>, Polish <i>mi</i> \"(to) me\"",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -247,7 +247,7 @@ window.RINGA_LEXICON = [
   "word": "tu",
   "pos": "pron",
   "meaning": "you (sg)",
-  "etym": "<i>tu/tú</i>",
+  "etym": "French <i>tu</i>, Spanish <i>tú</i>, Italian <i>tu</i>, Portuguese <i>tu</i>; Russian <i>ty</i>",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -256,7 +256,7 @@ window.RINGA_LEXICON = [
   "word": "onu",
   "pos": "pron",
   "meaning": "they (one person, neutral; the default)",
-  "etym": "Slavic <i>on/ona/ono</i>, with the neutral -u (see 02-grammar §8.1)",
+  "etym": "Russian/Polish <i>on/ona/ono</i> \"he/she/it\" stem + invented neutral -u",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -265,7 +265,7 @@ window.RINGA_LEXICON = [
   "word": "ono",
   "pos": "pron",
   "meaning": "he",
-  "etym": "Slavic <i>on</i>",
+  "etym": "Russian/Polish <i>on</i> \"he\" + gender -o (note: Slavic <i>ono</i> itself means \"it\")",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -274,7 +274,7 @@ window.RINGA_LEXICON = [
   "word": "ona",
   "pos": "pron",
   "meaning": "she",
-  "etym": "Slavic <i>ona</i>",
+  "etym": "Russian/Polish/Czech <i>ona</i> \"she\"",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -283,7 +283,7 @@ window.RINGA_LEXICON = [
   "word": "eto",
   "pos": "pron",
   "meaning": "it",
-  "etym": "Russian <i>eto</i> \"it, this\"",
+  "etym": "Russian <i>eto</i> \"this, it (is)\"",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -292,7 +292,7 @@ window.RINGA_LEXICON = [
   "word": "jumi",
   "pos": "pron",
   "meaning": "we",
-  "etym": "ju- + mi",
+  "etym": "invented ju- (plural) + <i>mi</i>",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -301,7 +301,7 @@ window.RINGA_LEXICON = [
   "word": "jutu",
   "pos": "pron",
   "meaning": "you (pl)",
-  "etym": "ju- + tu",
+  "etym": "invented ju- (plural) + <i>tu</i>",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -310,7 +310,7 @@ window.RINGA_LEXICON = [
   "word": "juonu",
   "pos": "pron",
   "meaning": "they (pl, neutral; the default)",
-  "etym": "ju- + onu",
+  "etym": "invented ju- (plural) + <i>onu</i>",
   "section": "People & family",
   "related": [],
   "posName": "pronoun"
@@ -319,7 +319,7 @@ window.RINGA_LEXICON = [
   "word": "juono",
   "pos": "pron",
   "meaning": "they (all male",
-  "etym": "ju- + ono / ona",
+  "etym": "invented ju- (plural) + <i>ono / ona</i>",
   "section": "People & family",
   "related": [
    "juona"
@@ -330,7 +330,7 @@ window.RINGA_LEXICON = [
   "word": "juona",
   "pos": "pron",
   "meaning": "all female)",
-  "etym": "ju- + ono / ona",
+  "etym": "invented ju- (plural) + <i>ono / ona</i>",
   "section": "People & family",
   "related": [
    "juono"
@@ -341,16 +341,16 @@ window.RINGA_LEXICON = [
   "word": "furen",
   "pos": "n",
   "meaning": "friend",
-  "etym": "<i>friend</i>, <i>Freund</i>, <i>vriend</i>, <i>frende</i>",
+  "etym": "German <i>Freund</i>, Dutch <i>vriend</i>, Danish/Norwegian <i>frænde/frende</i> \"kinsman\", English <i>friend</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "famiya",
+  "word": "famiri",
   "pos": "n",
   "meaning": "family",
-  "etym": "<i>familia</i>",
+  "etym": "German <i>Familie</i>, Dutch <i>familie</i>, French <i>famille</i>, Spanish <i>familia</i>, Swedish <i>familj</i> (l→r)",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -359,7 +359,7 @@ window.RINGA_LEXICON = [
   "word": "mesutoro",
   "pos": "n",
   "meaning": "teacher",
-  "etym": "<i>maestro</i>",
+  "etym": "Spanish/Italian <i>maestro</i>, Dutch <i>meester</i> \"schoolteacher\", German <i>Meister</i> \"master\"",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -368,7 +368,7 @@ window.RINGA_LEXICON = [
   "word": "sutuden",
   "pos": "n",
   "meaning": "student",
-  "etym": "<i>student</i> (identical in English, German, Dutch, Scandinavian, Russian)",
+  "etym": "German <i>Student</i>, Dutch <i>student</i>, Swedish <i>student</i>, Russian <i>student</i>, English <i>student</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -377,7 +377,7 @@ window.RINGA_LEXICON = [
   "word": "dokuta",
   "pos": "n",
   "meaning": "doctor",
-  "etym": "<i>doctor</i>, <i>Doktor</i>, <i>doktor</i>",
+  "etym": "German <i>Doktor</i>, Dutch <i>dokter</i>, Swedish <i>doktor</i>, Russian <i>doktor</i>, English <i>doctor</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -386,7 +386,7 @@ window.RINGA_LEXICON = [
   "word": "noma",
   "pos": "n",
   "meaning": "name",
-  "etym": "<i>nomen/nome</i>",
+  "etym": "Latin <i>nomen</i>, Italian <i>nome</i>, French <i>nom</i>, German <i>Name</i>, Dutch <i>naam</i>, Swedish <i>namn</i>",
   "section": "People & family",
   "related": [],
   "posName": "noun"
@@ -395,7 +395,7 @@ window.RINGA_LEXICON = [
   "word": "hu",
   "pos": "int",
   "meaning": "who",
-  "etym": "<i>who</i>, <i>wie</i>, <i>hvem</i>",
+  "etym": "Dutch <i>wie</i>, German <i>wer</i>, Swedish <i>vem</i>, English <i>who</i> (German <i>wie</i> means \"how\")",
   "section": "People & family",
   "related": [],
   "posName": "question word"
@@ -404,7 +404,7 @@ window.RINGA_LEXICON = [
   "word": "kato",
   "pos": "n",
   "meaning": "cat",
-  "etym": "English <i>cat</i>, Spanish <i>gato</i>, Latin <i>cattus</i>",
+  "etym": "Spanish <i>gato</i>, Italian <i>gatto</i>, German <i>Katze</i>, Dutch <i>kat</i>, Swedish <i>katt</i>, Russian <i>kot</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -413,7 +413,7 @@ window.RINGA_LEXICON = [
   "word": "hundo",
   "pos": "n",
   "meaning": "dog",
-  "etym": "<i>Hund</i>, <i>hond</i>, <i>hund</i>, English <i>hound</i>",
+  "etym": "German <i>Hund</i>, Dutch <i>hond</i>, Swedish/Danish <i>hund</i>, English <i>hound</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -422,7 +422,7 @@ window.RINGA_LEXICON = [
   "word": "fogu",
   "pos": "n",
   "meaning": "bird",
-  "etym": "<i>Vogel</i>, <i>vogel</i>, <i>fugl</i>, English <i>fowl</i>",
+  "etym": "German <i>Vogel</i>, Dutch <i>vogel</i>, Danish/Norwegian <i>fugl</i>, Swedish <i>fågel</i>, English <i>fowl</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -431,7 +431,7 @@ window.RINGA_LEXICON = [
   "word": "fisu",
   "pos": "n",
   "meaning": "fish",
-  "etym": "<i>fish</i>, <i>Fisch</i>, <i>vis</i>, <i>fisk</i>",
+  "etym": "German <i>Fisch</i>, Dutch <i>vis</i>, Swedish/Danish <i>fisk</i>, English <i>fish</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -440,7 +440,7 @@ window.RINGA_LEXICON = [
   "word": "kava",
   "pos": "n",
   "meaning": "horse",
-  "etym": "<i>caballo/cavallo</i>",
+  "etym": "Spanish <i>caballo</i>, Italian <i>cavallo</i>, Portuguese <i>cavalo</i>, French <i>cheval</i>, Latin <i>caballus</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -449,7 +449,7 @@ window.RINGA_LEXICON = [
   "word": "vaka",
   "pos": "n",
   "meaning": "cow",
-  "etym": "Spanish <i>vaca</i>",
+  "etym": "Spanish/Portuguese <i>vaca</i>, Italian <i>vacca</i>, French <i>vache</i>, Latin <i>vacca</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -458,7 +458,7 @@ window.RINGA_LEXICON = [
   "word": "poka",
   "pos": "n",
   "meaning": "pig",
-  "etym": "<i>porc/porco</i>",
+  "etym": "Italian/Portuguese <i>porco</i>, French <i>porc</i>, Spanish <i>puerco</i>, Latin <i>porcus</i>, English <i>pork</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -467,16 +467,16 @@ window.RINGA_LEXICON = [
   "word": "baru",
   "pos": "n",
   "meaning": "bear",
-  "etym": "<i>bear</i>, <i>Bär</i>, <i>beer</i>, <i>björn</i>",
+  "etym": "German <i>Bär</i>, Dutch <i>beer</i>, Swedish <i>björn</i>, English <i>bear</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "monki",
+  "word": "afe",
   "pos": "n",
   "meaning": "monkey",
-  "etym": "<i>monkey</i>",
+  "etym": "German <i>Affe</i>, Dutch <i>aap</i>, Swedish <i>apa</i>, Danish <i>abe</i>, English <i>ape</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -484,17 +484,17 @@ window.RINGA_LEXICON = [
  {
   "word": "ratu",
   "pos": "n",
-  "meaning": "mouse",
-  "etym": "<i>rat/ratto</i>",
+  "meaning": "rat, mouse (any small rodent)",
+  "etym": "German <i>Ratte</i>, Dutch <i>rat</i>, French <i>rat</i>, Spanish <i>rata</i>, Italian <i>ratto</i>, Swedish <i>råtta</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "sepe",
+  "word": "serupen",
   "pos": "n",
   "meaning": "snake",
-  "etym": "<i>serpens</i>",
+  "etym": "Latin <i>serpens</i>, French <i>serpent</i>, Italian <i>serpente</i>, German <i>Serpentine</i>, English <i>serpent</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -503,16 +503,16 @@ window.RINGA_LEXICON = [
   "word": "totu",
   "pos": "n",
   "meaning": "turtle",
-  "etym": "<i>tortuga</i>",
+  "etym": "French <i>tortue</i>, Spanish <i>tortuga</i>, Italian/Portuguese <i>tartaruga</i> (r dropped)",
   "section": "Animals",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "fara",
+  "word": "papiyon",
   "pos": "n",
   "meaning": "butterfly",
-  "etym": "Italian <i>farfalla</i>",
+  "etym": "French <i>papillon</i>, Catalan <i>papallona</i>, Latin <i>papilio</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -521,7 +521,7 @@ window.RINGA_LEXICON = [
   "word": "bine",
   "pos": "n",
   "meaning": "bee",
-  "etym": "<i>Biene</i>, <i>bij</i>, <i>bee</i>, <i>bi</i>",
+  "etym": "German <i>Biene</i>, Dutch <i>bij</i>, Swedish/Danish <i>bi</i>, English <i>bee</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -530,7 +530,7 @@ window.RINGA_LEXICON = [
   "word": "woru",
   "pos": "n",
   "meaning": "wolf",
-  "etym": "<i>wolf</i>, <i>Wolf</i>, <i>ulv</i>, Slavic <i>volk</i>",
+  "etym": "German <i>Wolf</i>, Dutch <i>wolf</i>, Danish/Norwegian <i>ulv</i>, Russian <i>volk</i>, Polish <i>wilk</i> (l→r)",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -539,7 +539,7 @@ window.RINGA_LEXICON = [
   "word": "rion",
   "pos": "n",
   "meaning": "lion",
-  "etym": "<i>lion/leone</i> (l→r)",
+  "etym": "French <i>lion</i>, Italian <i>leone</i>, Spanish <i>león</i>, Dutch <i>leeuw</i>, Russian <i>lev</i> (l→r)",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -548,7 +548,7 @@ window.RINGA_LEXICON = [
   "word": "tiga",
   "pos": "n",
   "meaning": "tiger",
-  "etym": "<i>tigre</i>",
+  "etym": "French/Spanish <i>tigre</i>, German <i>Tiger</i>, Dutch <i>tijger</i>, Russian <i>tigr</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -557,7 +557,7 @@ window.RINGA_LEXICON = [
   "word": "hipo",
   "pos": "n",
   "meaning": "hippopotamus",
-  "etym": "<i>hippopotamo</i>, truncated",
+  "etym": "French <i>hippopotame</i>, Spanish <i>hipopótamo</i>, Italian <i>ippopotamo</i>, Russian <i>gippopotam</i>, truncated",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -566,7 +566,7 @@ window.RINGA_LEXICON = [
   "word": "kanga",
   "pos": "n",
   "meaning": "kangaroo",
-  "etym": "<i>kangaroo</i>, truncated",
+  "etym": "German <i>Känguru</i>, Dutch <i>kangoeroe</i>, French <i>kangourou</i>, Russian <i>kenguru</i>, truncated",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -575,7 +575,7 @@ window.RINGA_LEXICON = [
   "word": "zebura",
   "pos": "n",
   "meaning": "zebra",
-  "etym": "international <i>zebra</i>",
+  "etym": "German/Dutch/Russian <i>zebra</i>, Spanish <i>cebra</i>, French <i>zèbre</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -584,7 +584,7 @@ window.RINGA_LEXICON = [
   "word": "panda",
   "pos": "n",
   "meaning": "panda",
-  "etym": "international <i>panda</i>",
+  "etym": "international <i>panda</i>: German, Dutch, French, Russian, Spanish <i>panda</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -593,16 +593,16 @@ window.RINGA_LEXICON = [
   "word": "erefa",
   "pos": "n",
   "meaning": "elephant",
-  "etym": "<i>elefante</i>",
+  "etym": "German <i>Elefant</i>, Dutch <i>olifant</i>, Spanish <i>elefante</i>, French <i>éléphant</i>, Swedish <i>elefant</i> (l→r)",
   "section": "Animals",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "kodi",
+  "word": "kurokodi",
   "pos": "n",
   "meaning": "crocodile",
-  "etym": "<i>krokodilo</i>, truncated",
+  "etym": "German <i>Krokodil</i>, Dutch/Russian/Polish <i>krokodil</i>, French <i>crocodile</i>, Spanish <i>cocodrilo</i>",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -611,7 +611,7 @@ window.RINGA_LEXICON = [
   "word": "besha",
   "pos": "n",
   "meaning": "animal, beast",
-  "etym": "<i>bestia</i> (cluster busted)",
+  "etym": "Latin/Italian/Spanish <i>bestia</i>, French <i>bête</i>, German <i>Bestie</i>, Dutch <i>beest</i> \"animal\"",
   "section": "Animals",
   "related": [],
   "posName": "noun"
@@ -620,7 +620,7 @@ window.RINGA_LEXICON = [
   "word": "vata",
   "pos": "n",
   "meaning": "water",
-  "etym": "<i>water</i>, <i>Wasser</i>, Swedish <i>vatten</i>, Slavic <i>voda</i>",
+  "etym": "German <i>Wasser</i>, Dutch <i>water</i>, Swedish <i>vatten</i>, Russian <i>voda</i>, English <i>water</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -629,7 +629,7 @@ window.RINGA_LEXICON = [
   "word": "soru",
   "pos": "n",
   "meaning": "sun",
-  "etym": "<i>sol</i> (l→r)",
+  "etym": "Spanish/Portuguese <i>sol</i>, Italian <i>sole</i>, Swedish/Danish/Norwegian <i>sol</i>, Latin <i>sol</i> (l→r)",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -638,7 +638,7 @@ window.RINGA_LEXICON = [
   "word": "runa",
   "pos": "n",
   "meaning": "moon, month",
-  "etym": "<i>luna</i> (l→r!)",
+  "etym": "Latin/Italian/Spanish <i>luna</i>, Russian <i>luna</i> \"moon\" (l→r)",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -647,16 +647,16 @@ window.RINGA_LEXICON = [
   "word": "suta",
   "pos": "n",
   "meaning": "star",
-  "etym": "<i>star/Stern/ster/stjerne</i>",
+  "etym": "German <i>Stern</i>, Dutch <i>ster</i>, Danish/Norwegian <i>stjerne</i>, Swedish <i>stjärna</i>, English <i>star</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "sukai",
+  "word": "hemeru",
   "pos": "n",
   "meaning": "sky",
-  "etym": "<i>sky</i> (worldwide loanword)",
+  "etym": "German <i>Himmel</i>, Dutch <i>hemel</i>, Swedish/Danish <i>himmel</i> \"sky, heaven\" (l→r)",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -665,7 +665,7 @@ window.RINGA_LEXICON = [
   "word": "monta",
   "pos": "n",
   "meaning": "mountain",
-  "etym": "<i>monte/montaña</i>",
+  "etym": "Spanish/Italian <i>monte</i>, French <i>mont/montagne</i>, Italian <i>montagna</i>, Latin <i>mons</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -674,7 +674,7 @@ window.RINGA_LEXICON = [
   "word": "riva",
   "pos": "n",
   "meaning": "river",
-  "etym": "<i>riva/river</i>",
+  "etym": "French <i>rivière</i> \"river\"; Spanish <i>ribera</i>, Italian <i>riva</i> mean \"bank, shore\"",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -683,7 +683,7 @@ window.RINGA_LEXICON = [
   "word": "mare",
   "pos": "n",
   "meaning": "sea",
-  "etym": "<i>mare/mar</i>",
+  "etym": "Italian/Latin <i>mare</i>, Spanish/Portuguese <i>mar</i>, French <i>mer</i>, Russian <i>more</i>, German <i>Meer</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -692,7 +692,7 @@ window.RINGA_LEXICON = [
   "word": "tere",
   "pos": "n",
   "meaning": "tree",
-  "etym": "<i>tree</i>, <i>tre</i>, <i>trä</i>, Slavic <i>derevo</i>",
+  "etym": "Danish/Norwegian <i>træ/tre</i>, Swedish <i>träd</i>, Russian <i>derevo</i>, English <i>tree</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -701,7 +701,7 @@ window.RINGA_LEXICON = [
   "word": "furi",
   "pos": "n",
   "meaning": "flower",
-  "etym": "<i>flor/fiore</i>",
+  "etym": "French <i>fleur</i>, Italian <i>fiore</i>, Spanish/Portuguese <i>flor</i>, Latin <i>flos</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -710,7 +710,7 @@ window.RINGA_LEXICON = [
   "word": "fore",
   "pos": "n",
   "meaning": "forest",
-  "etym": "<i>forest/forêt/foresta</i>",
+  "etym": "French <i>forêt</i>, Italian <i>foresta</i>, German <i>Forst</i>, English <i>forest</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -719,7 +719,7 @@ window.RINGA_LEXICON = [
   "word": "suten",
   "pos": "n",
   "meaning": "stone",
-  "etym": "<i>stone</i>, <i>Stein</i>, <i>steen</i>, <i>sten</i>",
+  "etym": "German <i>Stein</i>, Dutch <i>steen</i>, Swedish/Danish <i>sten</i>, English <i>stone</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -728,7 +728,7 @@ window.RINGA_LEXICON = [
   "word": "fuya",
   "pos": "n",
   "meaning": "fire",
-  "etym": "<i>fire</i>, <i>Feuer</i>, <i>vuur</i>",
+  "etym": "German <i>Feuer</i>, Dutch <i>vuur</i>, English <i>fire</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -737,7 +737,7 @@ window.RINGA_LEXICON = [
   "word": "dia",
   "pos": "n",
   "meaning": "day",
-  "etym": "<i>día/diés</i>",
+  "etym": "Spanish <i>día</i>, Portuguese <i>dia</i>, Latin <i>dies</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -746,7 +746,7 @@ window.RINGA_LEXICON = [
   "word": "nota",
   "pos": "n",
   "meaning": "night",
-  "etym": "<i>night/Nacht/natt</i>, Slavic <i>noch'</i>, Spanish <i>noche</i>",
+  "etym": "German/Dutch <i>Nacht</i>, Swedish <i>natt</i>, Russian <i>noch'</i>, Italian <i>notte</i>, Spanish <i>noche</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -755,7 +755,7 @@ window.RINGA_LEXICON = [
   "word": "mogen",
   "pos": "n",
   "meaning": "morning",
-  "etym": "<i>morning</i>, <i>Morgen</i>, <i>morgen</i>",
+  "etym": "German <i>Morgen</i>, Dutch <i>morgen</i>, Danish <i>morgen</i>, Swedish <i>morgon</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -764,7 +764,7 @@ window.RINGA_LEXICON = [
   "word": "aben",
   "pos": "n",
   "meaning": "evening",
-  "etym": "<i>Abend</i>, <i>avond</i>, <i>aften</i>",
+  "etym": "German <i>Abend</i>, Dutch <i>avond</i>, Danish <i>aften</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -773,7 +773,7 @@ window.RINGA_LEXICON = [
   "word": "regen",
   "pos": "n",
   "meaning": "rain",
-  "etym": "<i>Regen</i>, <i>regen</i>, <i>regn</i>, <i>rain</i>",
+  "etym": "German <i>Regen</i>, Dutch <i>regen</i>, Swedish <i>regn</i>, English <i>rain</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -782,7 +782,7 @@ window.RINGA_LEXICON = [
   "word": "sunegu",
   "pos": "n",
   "meaning": "snow",
-  "etym": "<i>snow</i>, <i>Schnee</i>, <i>sneeuw</i>, <i>snø</i>, Slavic <i>sneg</i>",
+  "etym": "German <i>Schnee</i>, Dutch <i>sneeuw</i>, Swedish <i>snö</i>, Russian <i>sneg</i>, English <i>snow</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -791,7 +791,7 @@ window.RINGA_LEXICON = [
   "word": "vindo",
   "pos": "n",
   "meaning": "wind",
-  "etym": "<i>wind</i>, <i>Wind</i>, <i>vind</i>",
+  "etym": "German/Dutch <i>Wind</i>, Swedish/Danish/Norwegian <i>vind</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -800,7 +800,7 @@ window.RINGA_LEXICON = [
   "word": "vesuna",
   "pos": "n",
   "meaning": "spring (season)",
-  "etym": "Slavic <i>vesna</i> (same root as Latin <i>ver</i>)",
+  "etym": "Russian/Ukrainian <i>vesna</i>, Polish <i>wiosna</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -809,7 +809,7 @@ window.RINGA_LEXICON = [
   "word": "soma",
   "pos": "n",
   "meaning": "summer",
-  "etym": "<i>summer</i>, <i>Sommer</i>, <i>zomer</i>, <i>sommar</i>",
+  "etym": "German <i>Sommer</i>, Dutch <i>zomer</i>, Swedish <i>sommar</i>, English <i>summer</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -818,7 +818,7 @@ window.RINGA_LEXICON = [
   "word": "oton",
   "pos": "n",
   "meaning": "autumn",
-  "etym": "<i>otoño</i>",
+  "etym": "French <i>automne</i> (said \"oton\"), Spanish <i>otoño</i>, Portuguese <i>outono</i>, Italian <i>autunno</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -827,7 +827,7 @@ window.RINGA_LEXICON = [
   "word": "vinta",
   "pos": "n",
   "meaning": "winter",
-  "etym": "<i>winter</i>, <i>Winter</i>, <i>vinter</i>",
+  "etym": "German/Dutch <i>Winter</i>, Swedish/Danish <i>vinter</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -836,7 +836,7 @@ window.RINGA_LEXICON = [
   "word": "weruto",
   "pos": "n",
   "meaning": "world",
-  "etym": "<i>world</i>, <i>Welt</i>, <i>wereld</i>",
+  "etym": "German <i>Welt</i>, Dutch <i>wereld</i>, Swedish <i>värld</i>, English <i>world</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -845,7 +845,7 @@ window.RINGA_LEXICON = [
   "word": "nashon",
   "pos": "n",
   "meaning": "country",
-  "etym": "<i>nation/nación</i>",
+  "etym": "French <i>nation</i>, German <i>Nation</i>, Spanish <i>nación</i>, Russian <i>natsiya</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -854,7 +854,7 @@ window.RINGA_LEXICON = [
   "word": "sutado",
   "pos": "n",
   "meaning": "city",
-  "etym": "<i>Stadt</i>, <i>stad</i>, <i>stad</i>",
+  "etym": "German <i>Stadt</i>, Dutch/Swedish/Danish <i>stad</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -863,7 +863,7 @@ window.RINGA_LEXICON = [
   "word": "dorupu",
   "pos": "n",
   "meaning": "town, village",
-  "etym": "<i>Dorf</i>, <i>dorp</i>, English <i>-thorpe</i>",
+  "etym": "German <i>Dorf</i>, Dutch <i>dorp</i>, Swedish <i>torp</i> \"croft\"",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -872,7 +872,7 @@ window.RINGA_LEXICON = [
   "word": "ruta",
   "pos": "n",
   "meaning": "road",
-  "etym": "<i>ruta/route</i>",
+  "etym": "Spanish <i>ruta</i>, French/German/Dutch <i>route</i>, Russian <i>marshrut</i>",
   "section": "Nature",
   "related": [],
   "posName": "noun"
@@ -881,7 +881,7 @@ window.RINGA_LEXICON = [
   "word": "wea",
   "pos": "int",
   "meaning": "where",
-  "etym": "<i>where</i>, <i>waar</i>, <i>wo</i>, <i>hvor</i>",
+  "etym": "Dutch <i>waar</i>, German <i>wo</i>, Swedish <i>var</i>, Danish <i>hvor</i>, English <i>where</i>",
   "section": "Nature",
   "related": [],
   "posName": "question word"
@@ -890,7 +890,7 @@ window.RINGA_LEXICON = [
   "word": "hau",
   "pos": "int",
   "meaning": "how",
-  "etym": "<i>how</i>, <i>hoe</i>, <i>hur</i>",
+  "etym": "Dutch <i>hoe</i>, German <i>wie</i>, Swedish <i>hur</i>, English <i>how</i>",
   "section": "Nature",
   "related": [],
   "posName": "question word"
@@ -899,7 +899,7 @@ window.RINGA_LEXICON = [
   "word": "wato",
   "pos": "int",
   "meaning": "what, which",
-  "etym": "<i>what</i>, <i>was</i>, <i>wat</i>, <i>hvad</i>",
+  "etym": "Dutch <i>wat</i>, German <i>was</i>, Danish <i>hvad</i>, Swedish <i>vad</i>, English <i>what</i>",
   "section": "Nature",
   "related": [],
   "posName": "question word"
@@ -908,7 +908,7 @@ window.RINGA_LEXICON = [
   "word": "pan",
   "pos": "n",
   "meaning": "bread",
-  "etym": "<i>pan/pane/pão</i> (pan-European; cf. Japanese <i>pan</i> — which borrowed it from the same source)",
+  "etym": "Spanish <i>pan</i>, French <i>pain</i>, Italian <i>pane</i>, Portuguese <i>pão</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -917,7 +917,7 @@ window.RINGA_LEXICON = [
   "word": "rizu",
   "pos": "n",
   "meaning": "rice",
-  "etym": "<i>riso/rice</i>",
+  "etym": "Italian <i>riso</i>, French <i>riz</i>, German <i>Reis</i>, Russian <i>ris</i>, English <i>rice</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -926,7 +926,7 @@ window.RINGA_LEXICON = [
   "word": "kafe",
   "pos": "n",
   "meaning": "coffee; cafe",
-  "etym": "international <i>cafe/kahve</i>",
+  "etym": "German <i>Kaffee</i>, Swedish <i>kaffe</i>, French <i>café</i>, Russian <i>kofe</i>, Turkish <i>kahve</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -935,7 +935,7 @@ window.RINGA_LEXICON = [
   "word": "cha",
   "pos": "n",
   "meaning": "tea",
-  "etym": "international <i>cha/chai</i> (the cha side of the world tea split)",
+  "etym": "Hindi <i>chai</i>, Russian <i>chai</i>, Turkish <i>çay</i>, Portuguese <i>chá</i>, Mandarin <i>chá</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -944,16 +944,16 @@ window.RINGA_LEXICON = [
   "word": "meruku",
   "pos": "n",
   "meaning": "milk",
-  "etym": "<i>milk</i>, <i>Milch</i>, <i>melk</i>, <i>mjölk</i>, Slavic <i>moloko</i>",
+  "etym": "German <i>Milch</i>, Dutch <i>melk</i>, Swedish <i>mjölk</i>, Russian <i>moloko</i>, English <i>milk</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "jusu",
+  "word": "safuto",
   "pos": "n",
   "meaning": "juice",
-  "etym": "<i>jus/juice</i>",
+  "etym": "German <i>Saft</i>, Swedish/Danish <i>saft</i>, Dutch <i>sap</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -962,16 +962,16 @@ window.RINGA_LEXICON = [
   "word": "egu",
   "pos": "n",
   "meaning": "egg",
-  "etym": "<i>egg</i>, <i>Ei</i>, <i>ei</i>, <i>ägg</i>",
+  "etym": "German/Dutch <i>Ei</i>, Swedish <i>ägg</i>, Danish <i>æg</i>, Norwegian <i>egg</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "mito",
+  "word": "furesu",
   "pos": "n",
   "meaning": "meat",
-  "etym": "<i>meat</i>, Slavic <i>myaso</i>",
+  "etym": "German <i>Fleisch</i>, Dutch <i>vlees</i>; Swedish <i>fläsk</i> \"pork\"",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -980,7 +980,7 @@ window.RINGA_LEXICON = [
   "word": "furuto",
   "pos": "n",
   "meaning": "fruit",
-  "etym": "<i>fruit</i>, <i>Frucht</i>, <i>vrucht</i>, <i>frukt</i>, Russian <i>frukt</i>",
+  "etym": "German <i>Frucht</i>, Dutch <i>vrucht</i>, Swedish <i>frukt</i>, Russian <i>frukt</i>, French <i>fruit</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -989,7 +989,7 @@ window.RINGA_LEXICON = [
   "word": "apo",
   "pos": "n",
   "meaning": "apple",
-  "etym": "<i>apple/apfel</i>",
+  "etym": "German <i>Apfel</i>, Dutch <i>appel</i>, Swedish <i>äpple</i>, English <i>apple</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -998,7 +998,7 @@ window.RINGA_LEXICON = [
   "word": "banana",
   "pos": "n",
   "meaning": "banana",
-  "etym": "international <i>banana</i>",
+  "etym": "international: German <i>Banane</i>, Spanish/Italian <i>banana</i>, Russian <i>banan</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1007,7 +1007,7 @@ window.RINGA_LEXICON = [
   "word": "anana",
   "pos": "n",
   "meaning": "pineapple",
-  "etym": "international <i>ananas</i> (final s dropped)",
+  "etym": "German/Dutch/French/Swedish/Russian <i>ananas</i> (final s dropped)",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1016,16 +1016,16 @@ window.RINGA_LEXICON = [
   "word": "orani",
   "pos": "n",
   "meaning": "orange",
-  "etym": "<i>orange</i>",
+  "etym": "German <i>Orange</i>, French <i>orange</i>, Dutch <i>oranje</i> (colour); English <i>orange</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "gurepu",
+  "word": "vinberi",
   "pos": "n",
   "meaning": "grape",
-  "etym": "<i>grape</i>",
+  "etym": "German <i>Weinbeere</i>, Icelandic <i>vínber</i> \"grape\"; built from Ringa <i>vina</i> + <i>beri</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1034,7 +1034,7 @@ window.RINGA_LEXICON = [
   "word": "beri",
   "pos": "n",
   "meaning": "berry, strawberry",
-  "etym": "<i>berry</i>, <i>Beere</i>, <i>bes</i>, <i>bær</i>",
+  "etym": "German <i>Beere</i>, Dutch <i>bes</i>, Swedish <i>bär</i>, Danish <i>bær</i>, English <i>berry</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1043,7 +1043,7 @@ window.RINGA_LEXICON = [
   "word": "remon",
   "pos": "n",
   "meaning": "lemon",
-  "etym": "<i>limone</i> (l→r!)",
+  "etym": "Italian <i>limone</i>, Spanish <i>limón</i>, Russian/Turkish <i>limon</i>, German <i>Limone</i> (l→r)",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1052,7 +1052,7 @@ window.RINGA_LEXICON = [
   "word": "choko",
   "pos": "n",
   "meaning": "chocolate",
-  "etym": "international <i>chocolate</i>",
+  "etym": "German <i>Schokolade</i>, Dutch <i>chocola</i>, Spanish <i>chocolate</i>, Russian <i>shokolad</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1061,7 +1061,7 @@ window.RINGA_LEXICON = [
   "word": "piza",
   "pos": "n",
   "meaning": "pizza",
-  "etym": "international <i>pizza</i>",
+  "etym": "international <i>pizza</i>: Italian, German, Russian <i>pitstsa</i>, Spanish",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1070,16 +1070,16 @@ window.RINGA_LEXICON = [
   "word": "sarata",
   "pos": "n",
   "meaning": "salad",
-  "etym": "<i>salata/salad</i>",
+  "etym": "Russian/German <i>salat</i>, Greek <i>saláta</i>, Dutch <i>salade</i>, Italian <i>insalata</i> (l→r)",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "suka",
+  "word": "sakaru",
   "pos": "n",
   "meaning": "sugar",
-  "etym": "<i>sucre/zucker</i>",
+  "etym": "German <i>Zucker</i>, Swedish <i>socker</i>, Russian <i>sakhar</i>, Arabic <i>sukkar</i>, Hindi <i>shakkar</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1088,7 +1088,7 @@ window.RINGA_LEXICON = [
   "word": "sara",
   "pos": "n",
   "meaning": "salt",
-  "etym": "<i>sal/sale</i>",
+  "etym": "Spanish/Portuguese <i>sal</i>, Italian <i>sale</i>, French <i>sel</i>, Latin <i>sal</i> (l→r)",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1097,7 +1097,7 @@ window.RINGA_LEXICON = [
   "word": "vina",
   "pos": "n",
   "meaning": "wine, alcohol",
-  "etym": "<i>vino/vin/wine</i>",
+  "etym": "German <i>Wein</i>, Dutch <i>wijn</i>, Swedish <i>vin</i>, Russian/Italian/Spanish <i>vino</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "noun"
@@ -1106,7 +1106,7 @@ window.RINGA_LEXICON = [
   "word": "eda",
   "pos": "v",
   "meaning": "eat",
-  "etym": "Russian <i>eda</i> \"food\", <i>eat/essen/eten</i>",
+  "etym": "Russian <i>eda</i> \"food\"; German <i>essen</i>, Dutch <i>eten</i>, Swedish <i>äta</i> \"eat\"",
   "section": "Food & drink",
   "related": [],
   "posName": "verb"
@@ -1115,7 +1115,7 @@ window.RINGA_LEXICON = [
   "word": "dirinka",
   "pos": "v",
   "meaning": "drink",
-  "etym": "<i>drink</i>, <i>trinken</i>, <i>drinken</i>, <i>dricka</i>",
+  "etym": "German <i>trinken</i>, Dutch <i>drinken</i>, Swedish <i>dricka</i>, English <i>drink</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "verb"
@@ -1124,7 +1124,7 @@ window.RINGA_LEXICON = [
   "word": "koke",
   "pos": "v",
   "meaning": "cook",
-  "etym": "<i>cook</i>, <i>kochen</i>, <i>koken</i>, <i>koka</i>",
+  "etym": "German <i>kochen</i>, Dutch <i>koken</i>, Swedish <i>koka</i>, English <i>cook</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "verb"
@@ -1133,7 +1133,7 @@ window.RINGA_LEXICON = [
   "word": "gusuta",
   "pos": "adj",
   "meaning": "delicious",
-  "etym": "<i>gusto/gustoso</i>",
+  "etym": "Spanish/Italian <i>gusto</i>, Italian <i>gustoso</i>, Portuguese <i>gostoso</i> \"tasty\", French <i>goût</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "adjective"
@@ -1142,7 +1142,7 @@ window.RINGA_LEXICON = [
   "word": "yaka",
   "pos": "adj",
   "meaning": "gross, bad-tasting",
-  "etym": "English <i>yuck</i>",
+  "etym": "Dutch <i>jakkes</i> \"yuck!\", English <i>yuck</i>",
   "section": "Food & drink",
   "related": [],
   "posName": "adjective"
@@ -1151,16 +1151,16 @@ window.RINGA_LEXICON = [
   "word": "oko",
   "pos": "n",
   "meaning": "eye",
-  "etym": "Slavic <i>oko</i>, <i>Auge</i>, <i>oog</i>, <i>øye</i>",
+  "etym": "Russian/Polish <i>oko</i>, Latin <i>oculus</i>, German <i>Auge</i>, Dutch <i>oog</i>, Norwegian <i>øye</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "ore",
+  "word": "oren",
   "pos": "n",
   "meaning": "ear",
-  "etym": "<i>ear/Ohr/oor/øre</i>",
+  "etym": "German <i>Ohr</i> (pl. <i>Ohren</i>), Dutch <i>oor</i> (pl. <i>oren</i>), Swedish <i>öra</i>, Latin <i>auris</i>, English <i>ear</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1169,7 +1169,7 @@ window.RINGA_LEXICON = [
   "word": "naso",
   "pos": "n",
   "meaning": "nose",
-  "etym": "<i>nose/Nase/neus</i>, Slavic <i>nos</i>",
+  "etym": "Latin <i>nasus</i>, Italian <i>naso</i>, German <i>Nase</i>, Dutch <i>neus</i>, Russian <i>nos</i>, English <i>nose</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1178,7 +1178,7 @@ window.RINGA_LEXICON = [
   "word": "mun",
   "pos": "n",
   "meaning": "mouth",
-  "etym": "<i>Mund</i>, <i>mond</i>, <i>munn</i>, <i>mouth</i>",
+  "etym": "Swedish <i>mun</i>, Norwegian <i>munn</i>, German <i>Mund</i>, Dutch <i>mond</i>, English <i>mouth</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1187,7 +1187,7 @@ window.RINGA_LEXICON = [
   "word": "hando",
   "pos": "n",
   "meaning": "hand",
-  "etym": "<i>hand</i>, <i>Hand</i>, <i>hand</i>, <i>hånd</i>",
+  "etym": "German <i>Hand</i>, Dutch <i>hand</i>, Swedish <i>hand</i>, Norwegian <i>hånd</i>, English <i>hand</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1196,7 +1196,7 @@ window.RINGA_LEXICON = [
   "word": "futo",
   "pos": "n",
   "meaning": "foot",
-  "etym": "<i>foot</i>, <i>Fuß</i>, <i>voet</i>, <i>fot</i>",
+  "etym": "German <i>Fuß</i>, Dutch <i>voet</i>, Swedish <i>fot</i>, English <i>foot</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1205,7 +1205,7 @@ window.RINGA_LEXICON = [
   "word": "kapo",
   "pos": "n",
   "meaning": "head",
-  "etym": "<i>Kopf/kop</i>, Latin <i>caput</i>",
+  "etym": "Latin <i>caput</i>, Italian <i>capo</i>, German <i>Kopf</i>, Dutch <i>kop</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1214,7 +1214,7 @@ window.RINGA_LEXICON = [
   "word": "harutsu",
   "pos": "n",
   "meaning": "heart",
-  "etym": "<i>heart</i>, <i>Herz</i>, <i>hart</i>, <i>hjärta</i>",
+  "etym": "German <i>Herz</i>, Dutch <i>hart</i>, Swedish <i>hjärta</i>, English <i>heart</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1223,7 +1223,7 @@ window.RINGA_LEXICON = [
   "word": "hea",
   "pos": "n",
   "meaning": "hair",
-  "etym": "<i>hair</i>, <i>Haar</i>, <i>haar</i>, <i>hår</i>",
+  "etym": "German <i>Haar</i>, Dutch <i>haar</i>, Swedish <i>hår</i>, English <i>hair</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1232,7 +1232,7 @@ window.RINGA_LEXICON = [
   "word": "denta",
   "pos": "n",
   "meaning": "tooth",
-  "etym": "<i>dente</i>",
+  "etym": "Latin <i>dens, dentis</i>, French <i>dent</i>, Italian <i>dente</i>, Portuguese <i>dente</i>, English <i>dental</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1241,7 +1241,7 @@ window.RINGA_LEXICON = [
   "word": "koropu",
   "pos": "n",
   "meaning": "body",
-  "etym": "<i>Körper</i>, Swedish <i>kropp</i>, Latin <i>corpus</i>",
+  "etym": "German <i>Körper</i>, Swedish <i>kropp</i>, Latin <i>corpus</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1250,25 +1250,25 @@ window.RINGA_LEXICON = [
   "word": "sunda",
   "pos": "adj",
   "meaning": "healthy",
-  "etym": "<i>gesund</i>, <i>gezond</i>, <i>sund</i>, English <i>sound</i>",
+  "etym": "German <i>gesund</i>, Dutch <i>gezond</i>, Swedish <i>sund</i>, English <i>sound</i> (of body)",
   "section": "Body & health",
   "related": [],
   "posName": "adjective"
  },
  {
   "word": "siku",
-  "pos": "adj/v",
-  "meaning": "sick, hurt",
-  "etym": "<i>sick</i>, <i>ziek</i>, <i>syk</i>, <i>siech</i>",
+  "pos": "n/v",
+  "meaning": "illness; be sick, be ill",
+  "etym": "Dutch <i>ziek</i>, Norwegian <i>syk</i>, Swedish <i>sjuk</i>, German <i>siech</i> (archaic), English <i>sick</i>",
   "section": "Body & health",
   "related": [],
-  "posName": "adj/v"
+  "posName": "n/v"
  },
  {
   "word": "faruma",
   "pos": "n",
   "meaning": "medicine",
-  "etym": "<i>pharma/pharmacie</i>",
+  "etym": "Greek <i>phármakon</i>, French <i>pharmacie</i>, German <i>Pharmazie</i>, Spanish <i>farmacia</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1277,7 +1277,7 @@ window.RINGA_LEXICON = [
   "word": "doma",
   "pos": "v",
   "meaning": "sleep",
-  "etym": "<i>dormir/dormire</i>",
+  "etym": "Latin <i>dormire</i>, French <i>dormir</i>, Spanish <i>dormir</i>, Italian <i>dormire</i>, English <i>dormitory</i> (r dropped)",
   "section": "Body & health",
   "related": [],
   "posName": "verb"
@@ -1286,7 +1286,7 @@ window.RINGA_LEXICON = [
   "word": "veka",
   "pos": "v",
   "meaning": "wake up",
-  "etym": "<i>wake/wecken/wekken/vekke</i>",
+  "etym": "Swedish <i>väcka</i>, Norwegian <i>vekke</i>, Dutch <i>wekken</i>, German <i>wecken</i>, English <i>wake</i>",
   "section": "Body & health",
   "related": [],
   "posName": "verb"
@@ -1295,7 +1295,7 @@ window.RINGA_LEXICON = [
   "word": "doromu",
   "pos": "n",
   "meaning": "dream",
-  "etym": "<i>dream</i>, <i>Traum</i>, <i>droom</i>, <i>drøm</i>",
+  "etym": "German <i>Traum</i>, Dutch <i>droom</i>, Norwegian <i>drøm</i>, English <i>dream</i>",
   "section": "Body & health",
   "related": [],
   "posName": "noun"
@@ -1304,16 +1304,16 @@ window.RINGA_LEXICON = [
   "word": "fati",
   "pos": "adj",
   "meaning": "tired",
-  "etym": "<i>fatigue/fático</i>",
+  "etym": "French <i>fatigué</i>, Italian <i>fatica</i>, Spanish <i>fatigado</i>, English <i>fatigue</i>",
   "section": "Body & health",
   "related": [],
   "posName": "adjective"
  },
  {
-  "word": "mori",
+  "word": "morutu",
   "pos": "v",
   "meaning": "die",
-  "etym": "<i>mori/mourir</i>",
+  "etym": "Latin <i>mortuus</i> \"dead\", French <i>mort</i>, <i>mourir</i>, Russian <i>mertvyy</i>, Polish <i>martwy</i>",
   "section": "Body & health",
   "related": [],
   "posName": "verb"
@@ -1322,7 +1322,7 @@ window.RINGA_LEXICON = [
   "word": "viva",
   "pos": "v",
   "meaning": "live",
-  "etym": "<i>vivere</i>",
+  "etym": "Latin <i>vivere</i>, Italian <i>vivere</i>, French <i>vivre</i>, Spanish <i>vivir</i>",
   "section": "Body & health",
   "related": [],
   "posName": "verb"
@@ -1331,7 +1331,7 @@ window.RINGA_LEXICON = [
   "word": "hausu",
   "pos": "n",
   "meaning": "house, home",
-  "etym": "<i>house</i>, <i>Haus</i>, <i>huis</i>, <i>hus</i>",
+  "etym": "German <i>Haus</i>, Dutch <i>huis</i>, Swedish <i>hus</i>, English <i>house</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1340,7 +1340,7 @@ window.RINGA_LEXICON = [
   "word": "doa",
   "pos": "n",
   "meaning": "door",
-  "etym": "<i>door</i>, <i>Tür</i>, <i>deur</i>, <i>dør</i>, Slavic <i>dver'</i>",
+  "etym": "German <i>Tür</i>, Dutch <i>deur</i>, Norwegian <i>dør</i>, Russian <i>dver'</i>, English <i>door</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1349,7 +1349,7 @@ window.RINGA_LEXICON = [
   "word": "fene",
   "pos": "n",
   "meaning": "window",
-  "etym": "<i>fenestra/fenêtre</i>",
+  "etym": "Latin <i>fenestra</i>, French <i>fenêtre</i>, German <i>Fenster</i>, Dutch <i>venster</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1358,7 +1358,7 @@ window.RINGA_LEXICON = [
   "word": "tabu",
   "pos": "n",
   "meaning": "table",
-  "etym": "<i>tabula/table</i>",
+  "etym": "Latin <i>tabula</i>, French <i>table</i>, Italian <i>tavola</i>, German <i>Tafel</i> \"board, table\"",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1367,7 +1367,7 @@ window.RINGA_LEXICON = [
   "word": "foruka",
   "pos": "n",
   "meaning": "fork",
-  "etym": "<i>fork/forchetta</i> (l→r)",
+  "etym": "Latin <i>furca</i>, Dutch <i>vork</i>, Italian <i>forchetta</i>, German <i>Forke</i> \"pitchfork\", English <i>fork</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1376,7 +1376,7 @@ window.RINGA_LEXICON = [
   "word": "sutoru",
   "pos": "n",
   "meaning": "chair",
-  "etym": "<i>Stuhl</i>, <i>stoel</i>, <i>stol</i>, Slavic <i>stul</i>, English <i>stool</i>",
+  "etym": "German <i>Stuhl</i>, Dutch <i>stoel</i>, Swedish <i>stol</i>, Russian <i>stul</i>, English <i>stool</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1385,16 +1385,16 @@ window.RINGA_LEXICON = [
   "word": "beto",
   "pos": "n",
   "meaning": "bed",
-  "etym": "<i>bed</i>, <i>Bett</i>, <i>bed</i>, <i>bädd</i>",
+  "etym": "German <i>Bett</i>, Dutch <i>bed</i>, Swedish <i>bädd</i>, English <i>bed</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "kave",
+  "word": "kuravi",
   "pos": "n",
   "meaning": "key",
-  "etym": "<i>chave/clave</i>",
+  "etym": "Latin <i>clavis</i>, Italian <i>chiave</i>, Portuguese <i>chave</i>, Polish <i>klucz</i>, Russian <i>klyuch</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1403,7 +1403,7 @@ window.RINGA_LEXICON = [
   "word": "rumo",
   "pos": "n",
   "meaning": "light (noun)",
-  "etym": "<i>lume/lumen</i> (l→r!)",
+  "etym": "Latin <i>lumen</i>, Italian <i>lume</i>, French <i>lumière</i>, Spanish <i>lumbre</i> (l→r)",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1412,25 +1412,25 @@ window.RINGA_LEXICON = [
   "word": "eretiri",
   "pos": "n",
   "meaning": "electricity",
-  "etym": "<i>electric</i> (l→r, clusters split with i)",
+  "etym": "German <i>Elektrizität</i>, Russian <i>elektrichestvo</i>, French <i>électricité</i> (l→r, k dropped)",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "kuro",
+  "word": "kuroka",
   "pos": "n",
   "meaning": "clock, watch",
-  "etym": "<i>clock</i>",
+  "etym": "Swedish <i>klocka</i>, Norwegian <i>klokke</i>, Dutch <i>klok</i>, German <i>Glocke</i> \"bell\", English <i>clock</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "bagu",
+  "word": "sako",
   "pos": "n",
   "meaning": "bag",
-  "etym": "<i>bag</i>",
+  "etym": "Dutch <i>zak</i>, German <i>Sack</i>, Swedish <i>säck</i>, French <i>sac</i>, Spanish <i>saco</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1439,7 +1439,7 @@ window.RINGA_LEXICON = [
   "word": "buku",
   "pos": "n",
   "meaning": "book",
-  "etym": "<i>book</i>, <i>Buch</i>, <i>boek</i>, <i>bok</i>, Malay/Indonesian <i>buku</i>",
+  "etym": "German <i>Buch</i>, Dutch <i>boek</i>, Swedish <i>bok</i>, Indonesian/Malay <i>buku</i>, English <i>book</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1448,7 +1448,7 @@ window.RINGA_LEXICON = [
   "word": "pape",
   "pos": "n",
   "meaning": "paper",
-  "etym": "<i>papel/papier</i>",
+  "etym": "German <i>Papier</i>, Dutch <i>papier</i>, French <i>papier</i>, Spanish <i>papel</i>, English <i>paper</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1457,7 +1457,7 @@ window.RINGA_LEXICON = [
   "word": "pen",
   "pos": "n",
   "meaning": "pen",
-  "etym": "<i>pen/penna</i>",
+  "etym": "Latin <i>penna</i>, Italian <i>penna</i>, Swedish <i>penna</i>, Dutch <i>pen</i>, Norwegian <i>penn</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1466,7 +1466,7 @@ window.RINGA_LEXICON = [
   "word": "mone",
   "pos": "n",
   "meaning": "money",
-  "etym": "<i>moneta</i>",
+  "etym": "Latin <i>moneta</i>, Russian/Polish <i>moneta</i> \"coin\", Italian <i>moneta</i>, French <i>monnaie</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1475,7 +1475,7 @@ window.RINGA_LEXICON = [
   "word": "vesuti",
   "pos": "n",
   "meaning": "clothes",
-  "etym": "<i>vestido/vestir</i>",
+  "etym": "Latin <i>vestis</i>, Italian <i>vestiti</i> \"clothes\", Spanish <i>vestido</i>, French <i>vêtement</i>, English <i>vest</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1484,7 +1484,7 @@ window.RINGA_LEXICON = [
   "word": "shato",
   "pos": "n",
   "meaning": "shirt",
-  "etym": "<i>shirt</i>, <i>skjorte</i>",
+  "etym": "Norwegian/Danish <i>skjorte</i>, Swedish <i>skjorta</i>, German/Dutch <i>Shirt</i> (loan), English <i>shirt</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1493,16 +1493,16 @@ window.RINGA_LEXICON = [
   "word": "shu",
   "pos": "n",
   "meaning": "shoes",
-  "etym": "<i>shoe</i>, <i>Schuh</i>, <i>schoen</i>, <i>sko</i>",
+  "etym": "German <i>Schuh</i>, Dutch <i>schoen</i>, Swedish <i>sko</i>, English <i>shoe</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "gogu",
+  "word": "buriru",
   "pos": "n",
   "meaning": "glasses",
-  "etym": "<i>goggles</i>",
+  "etym": "German <i>Brille</i>, Dutch <i>bril</i>, Norwegian/Danish <i>briller</i>",
   "section": "Home & things",
   "related": [],
   "posName": "noun"
@@ -1511,7 +1511,7 @@ window.RINGA_LEXICON = [
   "word": "takusi",
   "pos": "n",
   "meaning": "taxi",
-  "etym": "international <i>taxi</i> (grid-adapted)",
+  "etym": "international: German/Dutch/French <i>Taxi</i>, Russian <i>taksi</i>, Turkish <i>taksi</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1520,7 +1520,7 @@ window.RINGA_LEXICON = [
   "word": "hotere",
   "pos": "n",
   "meaning": "hotel",
-  "etym": "<i>hotel</i> (l→r, final vowel added)",
+  "etym": "international: German/Dutch/French <i>Hotel</i>, Russian <i>otel'</i>, Turkish <i>otel</i> (l→r)",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1529,7 +1529,7 @@ window.RINGA_LEXICON = [
   "word": "otobu",
   "pos": "n",
   "meaning": "bus",
-  "etym": "<i>bus</i> (+u)",
+  "etym": "Turkish <i>otobüs</i>, French <i>autobus</i>, Polish <i>autobus</i>, Russian <i>avtobus</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1537,8 +1537,8 @@ window.RINGA_LEXICON = [
  {
   "word": "vagon",
   "pos": "n",
-  "meaning": "train",
-  "etym": "<i>vagón/wagon</i>",
+  "meaning": "train, railway carriage",
+  "etym": "Russian/Polish <i>vagon/wagon</i>, Dutch <i>wagon</i>, Spanish <i>vagón</i> (all \"rail car\"; Ringa widens to \"train\")",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1547,7 +1547,7 @@ window.RINGA_LEXICON = [
   "word": "avion",
   "pos": "n",
   "meaning": "airplane",
-  "etym": "<i>avión</i>",
+  "etym": "French <i>avion</i>, Spanish <i>avión</i>, Portuguese <i>avião</i>, Romanian <i>avion</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1556,7 +1556,7 @@ window.RINGA_LEXICON = [
   "word": "boto",
   "pos": "n",
   "meaning": "boat, ship",
-  "etym": "<i>boat</i>, <i>Boot</i>, <i>boot</i>, <i>båt</i>",
+  "etym": "German <i>Boot</i>, Dutch <i>boot</i>, Swedish <i>båt</i>, English <i>boat</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1565,7 +1565,7 @@ window.RINGA_LEXICON = [
   "word": "auto",
   "pos": "n",
   "meaning": "car",
-  "etym": "<i>auto/carro</i>",
+  "etym": "German <i>Auto</i>, Dutch <i>auto</i>, Finnish <i>auto</i>, Italian/Spanish <i>auto</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1574,16 +1574,16 @@ window.RINGA_LEXICON = [
   "word": "pasupo",
   "pos": "n",
   "meaning": "passport",
-  "etym": "<i>passport</i>, truncated",
+  "etym": "German <i>Pass</i>, French <i>passeport</i>, Russian <i>pasport</i>, Spanish <i>pasaporte</i>, truncated",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "banka",
+  "word": "banku",
   "pos": "n",
   "meaning": "bank",
-  "etym": "<i>banca</i>",
+  "etym": "German <i>Bank</i>, Dutch <i>bank</i>, Russian <i>bank</i>, Italian <i>banca</i>, Swahili <i>benki</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1592,7 +1592,7 @@ window.RINGA_LEXICON = [
   "word": "posuto",
   "pos": "n",
   "meaning": "post office, mail",
-  "etym": "<i>post</i>",
+  "etym": "German <i>Post</i>, Dutch/Swedish <i>post</i>, Italian <i>posta</i>, Polish <i>poczta</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1601,7 +1601,7 @@ window.RINGA_LEXICON = [
   "word": "terefon",
   "pos": "n",
   "meaning": "telephone",
-  "etym": "<i>telefon</i> (l→r)",
+  "etym": "international: German <i>Telefon</i>, Russian <i>telefon</i>, Turkish <i>telefon</i> (l→r)",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1610,7 +1610,7 @@ window.RINGA_LEXICON = [
   "word": "intane",
   "pos": "n",
   "meaning": "internet",
-  "etym": "<i>internet</i> (final t dropped)",
+  "etym": "international <i>internet</i> (German, Russian <i>internet</i>, Spanish), final t dropped",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1619,7 +1619,7 @@ window.RINGA_LEXICON = [
   "word": "wifi",
   "pos": "n",
   "meaning": "wifi",
-  "etym": "international <i>wifi</i>",
+  "etym": "international <i>wifi</i> (German, French, Spanish, Indonesian)",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1628,7 +1628,7 @@ window.RINGA_LEXICON = [
   "word": "kamera",
   "pos": "n",
   "meaning": "camera",
-  "etym": "<i>camera</i>",
+  "etym": "German <i>Kamera</i>, Russian/Polish <i>kamera</i>, Turkish <i>kamera</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1637,7 +1637,7 @@ window.RINGA_LEXICON = [
   "word": "tivi",
   "pos": "n",
   "meaning": "television",
-  "etym": "<i>TV</i>",
+  "etym": "Vietnamese <i>ti vi</i>, Indonesian <i>tivi</i> (informal), English <i>TV</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1646,7 +1646,7 @@ window.RINGA_LEXICON = [
   "word": "radio",
   "pos": "n",
   "meaning": "radio",
-  "etym": "<i>radio</i>",
+  "etym": "international: German <i>Radio</i>, Russian <i>radio</i>, Spanish <i>radio</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1655,7 +1655,7 @@ window.RINGA_LEXICON = [
   "word": "konpi",
   "pos": "n",
   "meaning": "computer",
-  "etym": "<i>computer</i> (truncated)",
+  "etym": "German/Dutch <i>Computer</i>, Russian <i>kompyuter</i>, Polish <i>komputer</i>, truncated",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1664,7 +1664,7 @@ window.RINGA_LEXICON = [
   "word": "gazeta",
   "pos": "n",
   "meaning": "newspaper",
-  "etym": "Italian/Greek <i>gazeta</i>",
+  "etym": "Russian/Polish <i>gazeta</i> \"newspaper\", Portuguese <i>gazeta</i>, Italian <i>gazzetta</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1673,7 +1673,7 @@ window.RINGA_LEXICON = [
   "word": "metoro",
   "pos": "n",
   "meaning": "subway",
-  "etym": "<i>metro</i> (cluster split with o)",
+  "etym": "international: French <i>métro</i>, Russian <i>metro</i>, Spanish <i>metro</i> (cluster split with o)",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1682,7 +1682,7 @@ window.RINGA_LEXICON = [
   "word": "paruku",
   "pos": "n",
   "meaning": "park",
-  "etym": "<i>park</i>",
+  "etym": "German <i>Park</i>, Dutch <i>park</i>, Russian <i>park</i>, English <i>park</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
@@ -1691,16 +1691,16 @@ window.RINGA_LEXICON = [
   "word": "muzika",
   "pos": "n",
   "meaning": "music",
-  "etym": "<i>música</i> (the sc→sh filter!)",
+  "etym": "Russian <i>muzyka</i>, Polish <i>muzyka</i>, Serbian <i>muzika</i>, German <i>Musik</i>, Spanish <i>música</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "noun"
  },
  {
-  "word": "gurashi",
+  "word": "danku",
   "pos": "interj",
   "meaning": "thanks",
-  "etym": "Spanish <i>gracias</i> (grid-adapted)",
+  "etym": "Dutch <i>dank u</i>, German <i>danke</i>, Swedish <i>tack</i>, Danish/Norwegian <i>tak</i>, English <i>thank</i>",
   "section": "Travel & modern world",
   "related": [],
   "posName": "interjection"
@@ -1709,484 +1709,484 @@ window.RINGA_LEXICON = [
   "word": "roto",
   "pos": "adj",
   "meaning": "red",
-  "etym": "",
+  "etym": "German <i>rot</i>, Dutch <i>rood</i>, Swedish <i>röd</i>, English <i>red</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "vaito",
   "pos": "adj",
   "meaning": "white",
-  "etym": "",
+  "etym": "German <i>weiß</i>, Dutch <i>wit</i>, Swedish <i>vit</i>, English <i>white</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "suvato",
   "pos": "adj",
   "meaning": "black",
-  "etym": "",
+  "etym": "German <i>schwarz</i>, Dutch <i>zwart</i>, Swedish <i>svart</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "burau",
   "pos": "adj",
   "meaning": "blue",
-  "etym": "",
+  "etym": "German <i>blau</i>, Dutch <i>blauw</i>, French <i>bleu</i>, English <i>blue</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "gurun",
   "pos": "adj",
   "meaning": "green",
-  "etym": "",
+  "etym": "German <i>grün</i>, Dutch <i>groen</i>, Swedish <i>grön</i>, English <i>green</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "yero",
+  "word": "geru",
   "pos": "adj",
   "meaning": "yellow",
-  "etym": "",
+  "etym": "German <i>gelb</i>, Dutch <i>geel</i>, Swedish <i>gul</i>, English <i>yellow</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "buran",
+  "word": "buron",
   "pos": "adj",
   "meaning": "brown",
-  "etym": "",
+  "etym": "German <i>braun</i>, Dutch <i>bruin</i>, Swedish <i>brun</i>, French <i>brun</i>, English <i>brown</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "viora",
   "pos": "adj",
   "meaning": "purple",
-  "etym": "",
+  "etym": "Latin <i>viola</i>, Italian <i>viola</i> \"purple\", French <i>violet</i>, German <i>violett</i> (l→r)",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "donka",
   "pos": "adj",
   "meaning": "dark",
-  "etym": "",
+  "etym": "German <i>dunkel</i>, Dutch <i>donker</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "kura",
   "pos": "adj",
   "meaning": "bright/clear",
-  "etym": "",
+  "etym": "German/Swedish <i>klar</i>, Dutch <i>klaar</i>, French <i>clair</i>, Latin <i>clarus</i>",
   "section": "Qualities",
-  "group": "Colors",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "guroto",
   "pos": "adj",
   "meaning": "big",
-  "etym": "",
+  "etym": "German <i>groß</i>, Dutch <i>groot</i>, English <i>great</i>",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "piti",
   "pos": "adj",
   "meaning": "small",
-  "etym": "",
+  "etym": "French <i>petit</i>, Catalan <i>petit</i>, English <i>petite</i>",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "rongo",
   "pos": "adj",
   "meaning": "long",
-  "etym": "",
+  "etym": "German/Dutch <i>lang</i>, Swedish <i>lång</i>, French <i>long</i>, Italian <i>lungo</i> (l→r)",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "kuta",
   "pos": "adj",
   "meaning": "short",
-  "etym": "",
+  "etym": "German <i>kurz</i>, Dutch/Swedish <i>kort</i>, Latin <i>curtus</i>, Italian <i>corto</i>",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "peza",
   "pos": "adj",
   "meaning": "heavy",
-  "etym": "",
+  "etym": "Spanish/Portuguese <i>pesado</i>, Italian <i>pesante</i>, French <i>pesant</i>",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "reti",
   "pos": "adj",
   "meaning": "light-weight",
-  "etym": "",
+  "etym": "Swedish <i>lätt</i>, Norwegian <i>lett</i>, German <i>leicht</i>, Dutch <i>licht</i> (l→r)",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "heisu",
   "pos": "adj",
   "meaning": "hot",
-  "etym": "",
+  "etym": "German <i>heiß</i>, Dutch <i>heet</i>, Swedish <i>het</i>, English <i>hot</i>",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "korudo",
   "pos": "adj",
   "meaning": "cold",
-  "etym": "",
+  "etym": "Danish <i>kold</i>, Norwegian <i>kald</i>, German <i>kalt</i>, Dutch <i>koud</i>, English <i>cold</i>",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "varumu",
   "pos": "adj",
   "meaning": "warm",
-  "etym": "",
+  "etym": "German/Dutch <i>warm</i>, Swedish <i>varm</i>, English <i>warm</i>",
   "section": "Qualities",
-  "group": "Size & weight & temperature",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "gudo",
   "pos": "adj",
   "meaning": "good",
-  "etym": "",
+  "etym": "German <i>gut</i>, Dutch <i>goed</i>, Swedish <i>god</i>, English <i>good</i>",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "bado",
   "pos": "adj",
   "meaning": "bad",
-  "etym": "",
+  "etym": "English <i>bad</i>; Persian <i>bad</i> \"bad\" (unrelated, Urdu/Hindi <i>bad-</i> as in <i>badnaam</i>)",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "yaka",
   "pos": "adj",
   "meaning": "gross",
-  "etym": "",
+  "etym": "Dutch <i>jakkes</i> \"yuck!\", English <i>yuck</i>",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "bera",
   "pos": "adj",
   "meaning": "beautiful",
-  "etym": "",
+  "etym": "Italian <i>bella</i>, French <i>belle</i>, Spanish <i>bello</i>, Portuguese <i>bela</i> (l→r)",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "aguri",
+  "word": "hesuri",
   "pos": "adj",
   "meaning": "ugly",
-  "etym": "",
+  "etym": "German <i>hässlich</i>",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "rein",
   "pos": "adj",
   "meaning": "clean",
-  "etym": "",
+  "etym": "German <i>rein</i>, Dutch <i>rein</i> \"pure, clean\", Swedish/Norwegian <i>ren</i>",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "muka",
   "pos": "adj",
   "meaning": "dirty",
-  "etym": "",
+  "etym": "English <i>muck</i>, Norwegian <i>møkk</i>, Danish <i>møg</i> \"muck, dung\"",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "izi",
   "pos": "adj",
   "meaning": "easy",
-  "etym": "",
+  "etym": "English <i>easy</i>; global slang loan (Russian/Spanish/Polish gamer slang <i>izi</i>)",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "difi",
   "pos": "adj",
   "meaning": "difficult",
-  "etym": "",
+  "etym": "French/Italian <i>difficile</i>, Spanish <i>difícil</i>, English <i>difficult</i>",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "sinpe",
   "pos": "adj",
   "meaning": "simple/plain",
-  "etym": "",
+  "etym": "German/Dutch/Swedish <i>simpel</i>, French <i>simple</i>, Spanish <i>simple</i>",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "dure",
   "pos": "adj",
   "meaning": "expensive",
-  "etym": "",
+  "etym": "Dutch <i>duur</i>, German <i>teuer</i>, Swedish/Norwegian/Danish <i>dyr</i>",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "chipu",
+  "word": "birigu",
   "pos": "adj",
   "meaning": "cheap",
-  "etym": "",
+  "etym": "German <i>billig</i>, Swedish/Norwegian/Danish <i>billig</i> (l→r)",
   "section": "Qualities",
-  "group": "Evaluation & price",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "rapa",
   "pos": "adj",
   "meaning": "fast",
-  "etym": "",
+  "etym": "Latin <i>rapidus</i>, French <i>rapide</i>, Italian/Spanish <i>rapido/rápido</i>, English <i>rapid</i>",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "suro",
+  "word": "rangusa",
   "pos": "adj",
   "meaning": "slow",
-  "etym": "",
+  "etym": "German <i>langsam</i>, Dutch <i>langzaam</i> (l→r)",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "sutaku",
   "pos": "adj",
   "meaning": "strong",
-  "etym": "",
+  "etym": "German/Swedish <i>stark</i>, Dutch <i>sterk</i>",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "debi",
   "pos": "adj",
   "meaning": "weak",
-  "etym": "",
+  "etym": "Latin <i>debilis</i>, Spanish <i>débil</i>, Italian <i>debole</i>, French <i>débile</i>",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "nova",
   "pos": "adj",
   "meaning": "new",
-  "etym": "",
+  "etym": "Latin <i>novus/nova</i>, Russian <i>novaya</i>, Polish <i>nowa</i>, Portuguese <i>nova</i>",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "aruto",
   "pos": "adj",
   "meaning": "old",
-  "etym": "",
+  "etym": "German <i>alt</i>, Dutch <i>oud</i> (older <i>alt</i>), Scots <i>auld</i>, English <i>old</i> (l→r)",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "samu",
   "pos": "adj",
   "meaning": "same",
-  "etym": "",
+  "etym": "Swedish <i>samma</i>, Norwegian/Danish <i>samme</i>, English <i>same</i>",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "varia",
   "pos": "adj",
   "meaning": "different",
-  "etym": "",
+  "etym": "Latin <i>varius</i>, Italian/Spanish <i>vario</i>, French <i>varié</i>, English <i>various</i>",
   "section": "Qualities",
-  "group": "Speed, strength, age & sameness",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "hapi",
+  "word": "gurado",
   "pos": "adj",
-  "meaning": "happy",
-  "etym": "",
+  "meaning": "happy, glad",
+  "etym": "Swedish/Danish/Norwegian <i>glad</i>, English <i>glad</i>; German <i>glatt</i>, Dutch <i>glad</i> share the root (\"smooth\")",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "sadu",
+  "word": "torisu",
   "pos": "adj",
   "meaning": "sad",
-  "etym": "",
+  "etym": "French/Spanish/Italian <i>triste</i>, Norwegian/Swedish <i>trist</i>, German <i>trist</i>",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "amusa",
   "pos": "adj",
   "meaning": "fun",
-  "etym": "",
+  "etym": "French <i>amusant</i>, German <i>amüsant</i>, Dutch <i>amusant</i>, English <i>amusing</i>",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
-  "word": "tima",
+  "word": "angusu",
   "pos": "adj",
   "meaning": "scared",
-  "etym": "",
+  "etym": "German/Dutch/Danish <i>Angst/angst</i>, Swedish <i>ångest</i>",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "ira",
   "pos": "adj",
   "meaning": "angry",
-  "etym": "",
+  "etym": "Latin <i>ira</i>, Spanish/Italian/Portuguese <i>ira</i> \"anger\", English <i>ire</i>",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "sira",
   "pos": "adj",
   "meaning": "quiet",
-  "etym": "",
+  "etym": "Latin <i>silere</i>, Spanish <i>silencio</i>, French <i>silence</i> (l→r, truncated)",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "rauto",
   "pos": "adj",
   "meaning": "noisy",
-  "etym": "",
+  "etym": "German <i>laut</i>, Dutch <i>luid</i>, English <i>loud</i> (l→r)",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "kuti",
   "pos": "adj",
   "meaning": "cute",
-  "etym": "",
+  "etym": "English <i>cute</i>; Tagalog <i>kyut</i> (loan)",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "rika",
   "pos": "adj",
   "meaning": "rich",
-  "etym": "",
+  "etym": "German <i>reich</i>, Dutch <i>rijk</i>, Swedish <i>rik</i>, Spanish <i>rico</i>, French <i>riche</i>",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "pora",
   "pos": "adj",
   "meaning": "poor",
-  "etym": "",
+  "etym": "English <i>poor</i>; French <i>pauvre</i>, Spanish <i>pobre</i> share only p-",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "foru",
   "pos": "adj",
   "meaning": "full",
-  "etym": "",
+  "etym": "German <i>voll</i>, Dutch <i>vol</i>, Swedish/Norwegian <i>full</i> (l→r)",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "vaki",
   "pos": "adj",
   "meaning": "empty",
-  "etym": "",
+  "etym": "Spanish <i>vacío</i>, Portuguese <i>vazio</i>, Latin <i>vacuus</i>, English <i>vacant</i>",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "subera",
   "pos": "adj",
   "meaning": "wonderful",
-  "etym": "",
+  "etym": "French <i>superbe</i>, Italian <i>superbo</i>, Latin <i>superbus</i> (p→b)",
   "section": "Qualities",
-  "group": "Emotion & manner",
+  "related": [],
   "posName": "adjective"
  },
  {
   "word": "veda",
   "pos": "v",
   "meaning": "see",
-  "etym": "<i>ver/videre</i>",
+  "etym": "Latin <i>videre</i>, Italian <i>vedere</i>, Russian <i>videt'</i>, Polish <i>widzieć</i>, Spanish <i>ver</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
  },
  {
-  "word": "hore",
+  "word": "audi",
   "pos": "v",
   "meaning": "hear, listen",
-  "etym": "<i>hören</i>, <i>horen</i>, <i>høre</i>, <i>hear</i>",
+  "etym": "Latin <i>audire</i> \"hear\", Italian <i>udire</i>, international <i>audio</i> (German/French/Dutch <i>audio</i>)",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2195,7 +2195,7 @@ window.RINGA_LEXICON = [
   "word": "taruku",
   "pos": "v",
   "meaning": "speak",
-  "etym": "<i>talk</i>, Swedish <i>tala</i>, Dutch <i>taal</i>",
+  "etym": "Swedish <i>tala</i>, Norwegian/Danish <i>tale</i> \"speak\", Dutch <i>taal</i> \"language\", English <i>talk</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2204,7 +2204,7 @@ window.RINGA_LEXICON = [
   "word": "sage",
   "pos": "v",
   "meaning": "say",
-  "etym": "<i>sagen</i>, <i>zeggen</i>, <i>say</i>, <i>sige</i>",
+  "etym": "German <i>sagen</i>, Dutch <i>zeggen</i>, Swedish <i>säga</i>, Danish <i>sige</i>, English <i>say</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2213,7 +2213,7 @@ window.RINGA_LEXICON = [
   "word": "va",
   "pos": "v",
   "meaning": "go",
-  "etym": "<i>va/vas</i>",
+  "etym": "French <i>va</i>, Spanish/Italian/Portuguese <i>va</i> \"goes\", Latin <i>vadere</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2222,7 +2222,7 @@ window.RINGA_LEXICON = [
   "word": "komen",
   "pos": "v",
   "meaning": "come",
-  "etym": "<i>kommen</i>, <i>komen</i>, <i>komme</i>, <i>come</i>",
+  "etym": "German <i>kommen</i>, Dutch <i>komen</i>, Swedish <i>komma</i>, Danish <i>komme</i>, English <i>come</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2231,7 +2231,7 @@ window.RINGA_LEXICON = [
   "word": "maka",
   "pos": "v",
   "meaning": "do, make",
-  "etym": "<i>machen</i>, <i>maken</i>, <i>make</i>",
+  "etym": "German <i>machen</i>, Dutch <i>maken</i>, English <i>make</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2240,7 +2240,7 @@ window.RINGA_LEXICON = [
   "word": "esuta",
   "pos": "v",
   "meaning": "exist, be (located)",
-  "etym": "Russian <i>est'</i> \"there is\", <i>ist</i>, <i>est</i>",
+  "etym": "Russian <i>est'</i> \"there is\", Spanish/Portuguese <i>estar</i> \"be (located)\", German <i>ist</i>, French/Latin <i>est</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2249,7 +2249,7 @@ window.RINGA_LEXICON = [
   "word": "verude",
   "pos": "v",
   "meaning": "become",
-  "etym": "<i>werden</i>, <i>worden</i>, <i>varda</i>",
+  "etym": "German <i>werden</i>, Dutch <i>worden</i>, Icelandic <i>verða</i> \"become\" (w→v, rd broken)",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2258,7 +2258,7 @@ window.RINGA_LEXICON = [
   "word": "gibu",
   "pos": "v",
   "meaning": "give",
-  "etym": "<i>give</i>, <i>geben</i>, <i>geven</i>, <i>gi</i>",
+  "etym": "German <i>geben</i>, Dutch <i>geven</i>, Danish <i>give</i>, Norwegian <i>gi</i>, English <i>give</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2267,7 +2267,7 @@ window.RINGA_LEXICON = [
   "word": "taku",
   "pos": "v",
   "meaning": "take",
-  "etym": "<i>take</i>, Scandinavian <i>ta</i>, <i>taka</i>",
+  "etym": "Icelandic/Old Norse <i>taka</i>, Danish <i>tage</i>, Swedish/Norwegian <i>ta</i>, English <i>take</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2276,7 +2276,7 @@ window.RINGA_LEXICON = [
   "word": "gurabu",
   "pos": "v",
   "meaning": "grab, seize",
-  "etym": "<i>grab</i>, Dutch <i>grabbelen</i>, <i>grip</i>",
+  "etym": "German <i>grapschen</i>, Swedish <i>grabba (tag i)</i>, Dutch <i>grabbelen</i>, English <i>grab</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2285,7 +2285,7 @@ window.RINGA_LEXICON = [
   "word": "habe",
   "pos": "v",
   "meaning": "have",
-  "etym": "<i>haben</i>, <i>hebben</i>, <i>have</i>",
+  "etym": "German <i>haben</i>, Dutch <i>hebben</i>, Swedish <i>ha(va)</i>, English <i>have</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2294,7 +2294,7 @@ window.RINGA_LEXICON = [
   "word": "sutan",
   "pos": "v",
   "meaning": "stand, rise",
-  "etym": "<i>levantar/lever</i>",
+  "etym": "German <i>stehen</i> (<i>Stand</i>), Dutch <i>staan</i>, Swedish <i>stå</i>, Latin <i>stare</i>, English <i>stand</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2303,16 +2303,16 @@ window.RINGA_LEXICON = [
   "word": "sitsu",
   "pos": "v",
   "meaning": "sit",
-  "etym": "<i>sitzen</i>, <i>sit</i>, <i>zitten</i>, <i>sitte</i>, Slavic <i>sidet'</i>",
+  "etym": "German <i>sitzen</i>, Dutch <i>zitten</i>, Swedish <i>sitta</i>, Norwegian <i>sitte</i>, Russian <i>sidet'</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
  },
  {
-  "word": "rija",
+  "word": "raida",
   "pos": "v",
   "meaning": "ride (a vehicle, a horse)",
-  "etym": "<i>ride/reiten</i>",
+  "etym": "Dutch <i>rijden</i> \"ride, drive\", German <i>reiten</i>, Swedish <i>rida</i>, English <i>ride</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2321,7 +2321,7 @@ window.RINGA_LEXICON = [
   "word": "wanda",
   "pos": "v",
   "meaning": "walk",
-  "etym": "<i>wander</i>, <i>wandern</i>, <i>wandelen</i>, <i>vandre</i>",
+  "etym": "German <i>wandern</i> \"hike\", Dutch <i>wandelen</i> \"walk\", Swedish <i>vandra</i>, Norwegian <i>vandre</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2330,7 +2330,7 @@ window.RINGA_LEXICON = [
   "word": "ran",
   "pos": "v",
   "meaning": "run",
-  "etym": "<i>run</i>, <i>rennen</i>, <i>renne</i>",
+  "etym": "German <i>rennen</i> (past <i>rannte</i>), Dutch <i>rennen</i>, Swedish <i>ränna</i>, English <i>run/ran</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2339,7 +2339,7 @@ window.RINGA_LEXICON = [
   "word": "furai",
   "pos": "v",
   "meaning": "fly",
-  "etym": "<i>fly</i>, <i>fliegen</i>, <i>vliegen</i>, <i>flyga</i>",
+  "etym": "German <i>fliegen</i>, Dutch <i>vliegen</i>, Swedish <i>flyga</i>, English <i>fly</i> (fl→fur)",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2348,7 +2348,7 @@ window.RINGA_LEXICON = [
   "word": "suimu",
   "pos": "v",
   "meaning": "swim",
-  "etym": "<i>swim</i>, <i>schwimmen</i>, <i>zwemmen</i>, <i>svømme</i>",
+  "etym": "Swedish <i>simma</i>, German <i>schwimmen</i>, Dutch <i>zwemmen</i>, Danish <i>svømme</i>, English <i>swim</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2357,16 +2357,16 @@ window.RINGA_LEXICON = [
   "word": "kuraimu",
   "pos": "v",
   "meaning": "climb",
-  "etym": "<i>climb</i>, <i>klimmen</i>, <i>klimmen</i>",
+  "etym": "Dutch <i>klimmen</i>, German <i>klimmen</i> (<i>erklimmen</i>), English <i>climb</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
  },
  {
-  "word": "daun",
+  "word": "desen",
   "pos": "v",
   "meaning": "descend, go down",
-  "etym": "<i>down</i>, <i>daunen</i>",
+  "etym": "French <i>descendre</i>, Spanish/Portuguese <i>descender</i>, Latin <i>descendere</i>, English <i>descend</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2375,16 +2375,16 @@ window.RINGA_LEXICON = [
   "word": "intora",
   "pos": "v",
   "meaning": "enter",
-  "etym": "<i>entrare/intrar</i>",
+  "etym": "French <i>entrer</i>, Spanish/Portuguese <i>entrar</i>, Italian <i>entrare</i>, Latin <i>intrare</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
  },
  {
-  "word": "ekuso",
+  "word": "ekusi",
   "pos": "v",
   "meaning": "exit",
-  "etym": "<i>exire/exodus</i>",
+  "etym": "Latin <i>exire/exitus</i>, English <i>exit</i>; <i>EXIT</i> on signs in many countries",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2393,25 +2393,25 @@ window.RINGA_LEXICON = [
   "word": "pusha",
   "pos": "v",
   "meaning": "push",
-  "etym": "<i>premer/press</i>",
+  "etym": "French <i>pousser</i>, Latin <i>pulsare</i>, Dutch <i>pushen</i>, Swedish <i>pusha</i> (loans)",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
  },
  {
-  "word": "puru",
+  "word": "tereku",
   "pos": "v",
   "meaning": "pull",
-  "etym": "<i>pull</i>",
+  "etym": "Dutch <i>trekken</i>, Danish <i>trække</i>, Norwegian <i>trekke</i> \"pull\", Afrikaans <i>trek</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
  },
  {
-  "word": "kupa",
+  "word": "kopu",
   "pos": "v",
   "meaning": "buy",
-  "etym": "<i>kaufen/kopen/köpa</i>, Slavic <i>kupit'</i>",
+  "etym": "German <i>kaufen</i>, Dutch <i>kopen</i>, Swedish <i>köpa</i>, Danish <i>købe</i>, Russian <i>kupit'</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2420,7 +2420,7 @@ window.RINGA_LEXICON = [
   "word": "seru",
   "pos": "v",
   "meaning": "sell",
-  "etym": "<i>sell</i>, <i>selge</i>, <i>sälja</i>",
+  "etym": "Swedish <i>sälja</i>, Norwegian <i>selge</i>, Danish <i>sælge</i>, Icelandic <i>selja</i>, English <i>sell</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2429,7 +2429,7 @@ window.RINGA_LEXICON = [
   "word": "bureku",
   "pos": "v",
   "meaning": "break",
-  "etym": "<i>break</i>, <i>brechen</i>, <i>breken</i>, <i>brekke</i>",
+  "etym": "German <i>brechen</i>, Dutch <i>breken</i>, Norwegian <i>brekke</i>, English <i>break</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2438,7 +2438,7 @@ window.RINGA_LEXICON = [
   "word": "repara",
   "pos": "v",
   "meaning": "fix, repair",
-  "etym": "<i>reparar</i>",
+  "etym": "French <i>réparer</i>, Spanish/Portuguese <i>reparar</i>, German <i>reparieren</i>, Swedish <i>reparera</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2447,7 +2447,7 @@ window.RINGA_LEXICON = [
   "word": "rese",
   "pos": "v",
   "meaning": "read",
-  "etym": "<i>lesen</i>, <i>lezen</i>, <i>lese</i>, <i>läsa</i>",
+  "etym": "German <i>lesen</i>, Dutch <i>lezen</i>, Norwegian <i>lese</i>, Swedish <i>läsa</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2456,7 +2456,7 @@ window.RINGA_LEXICON = [
   "word": "shibo",
   "pos": "v",
   "meaning": "write",
-  "etym": "<i>schreiben/schrijven/skrive</i>, <i>scribo</i> (the sk→sh filter!)",
+  "etym": "German <i>schreiben</i>, Dutch <i>schrijven</i>, Swedish <i>skriva</i>, Latin <i>scribere</i> (sk/schr→sh, r dropped)",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2465,7 +2465,7 @@ window.RINGA_LEXICON = [
   "word": "apuna",
   "pos": "v",
   "meaning": "learn",
-  "etym": "<i>aprender</i>",
+  "etym": "French <i>apprendre</i>, Spanish/Portuguese <i>aprender</i>, Italian <i>apprendere</i> (r and d dropped)",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2474,7 +2474,7 @@ window.RINGA_LEXICON = [
   "word": "dosa",
   "pos": "v",
   "meaning": "teach",
-  "etym": "<i>docere/dose</i>",
+  "etym": "Latin <i>docere</i>, Dutch <i>docent</i>, German <i>Dozent</i>, Swedish <i>docent</i> \"teacher, lecturer\"",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2483,7 +2483,7 @@ window.RINGA_LEXICON = [
   "word": "supiru",
   "pos": "v",
   "meaning": "play",
-  "etym": "<i>spielen</i>, <i>spelen</i>, <i>spille</i>",
+  "etym": "German <i>spielen</i>, Dutch <i>spelen</i>, Swedish <i>spela</i>, Danish <i>spille</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2492,7 +2492,7 @@ window.RINGA_LEXICON = [
   "word": "roba",
   "pos": "v",
   "meaning": "work",
-  "etym": "Slavic <i>rabota</i> \"work\" (cf. <i>robot</i>)",
+  "etym": "Russian <i>rabota</i>, Polish <i>robota</i>, Czech <i>robota</i>, Slovak <i>robiť</i>; cf. <i>robot</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2501,7 +2501,7 @@ window.RINGA_LEXICON = [
   "word": "veka",
   "pos": "v",
   "meaning": "wake",
-  "etym": "<i>wake/wecken/wekken/vekke</i>",
+  "etym": "Swedish <i>väcka</i>, Norwegian <i>vekke</i>, Dutch <i>wekken</i>, German <i>wecken</i>, English <i>wake</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2510,7 +2510,7 @@ window.RINGA_LEXICON = [
   "word": "rafu",
   "pos": "v",
   "meaning": "laugh",
-  "etym": "<i>laugh</i>, <i>lachen</i>",
+  "etym": "German <i>lachen</i>, Dutch <i>lachen</i>, English <i>laugh</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2519,7 +2519,7 @@ window.RINGA_LEXICON = [
   "word": "pura",
   "pos": "v",
   "meaning": "cry",
-  "etym": "Slavic <i>plakat'</i> \"cry\", <i>plorar</i>",
+  "etym": "Russian <i>plakat'</i>, Polish <i>płakać</i>, French <i>pleurer</i>, Latin <i>plorare</i> (pl→pur)",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2528,7 +2528,7 @@ window.RINGA_LEXICON = [
   "word": "singa",
   "pos": "v",
   "meaning": "sing",
-  "etym": "<i>sing</i>, <i>singen</i>, <i>zingen</i>, <i>synge</i>",
+  "etym": "German <i>singen</i>, Dutch <i>zingen</i>, Danish <i>synge</i>, Swedish <i>sjunga</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2537,7 +2537,7 @@ window.RINGA_LEXICON = [
   "word": "dansa",
   "pos": "v",
   "meaning": "dance",
-  "etym": "<i>danza</i>",
+  "etym": "Swedish <i>dansa</i>, Dutch <i>dansen</i>, German <i>tanzen</i>, French <i>danser</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2546,7 +2546,7 @@ window.RINGA_LEXICON = [
   "word": "denke",
   "pos": "v",
   "meaning": "think",
-  "etym": "<i>denken</i>, <i>denken</i>, <i>tenke</i>, <i>think</i>",
+  "etym": "German <i>denken</i>, Dutch <i>denken</i>, Norwegian <i>tenke</i>, Swedish <i>tänka</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2555,7 +2555,7 @@ window.RINGA_LEXICON = [
   "word": "kena",
   "pos": "v",
   "meaning": "know",
-  "etym": "<i>kennen</i>, <i>kenne</i>, <i>know</i>, Slavic <i>znat'</i>",
+  "etym": "German <i>kennen</i>, Dutch <i>kennen</i>, Swedish <i>känna</i>, Norwegian <i>kjenne</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2564,7 +2564,7 @@ window.RINGA_LEXICON = [
   "word": "kapi",
   "pos": "v",
   "meaning": "understand",
-  "etym": "<i>capire/capisci</i>",
+  "etym": "Italian <i>capire</i>, German <i>kapieren</i> (colloq.), Latin <i>capere</i>; global <i>capisce?</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2573,7 +2573,7 @@ window.RINGA_LEXICON = [
   "word": "fageta",
   "pos": "v",
   "meaning": "forget",
-  "etym": "<i>forget</i>, <i>vergessen</i>, <i>vergeten</i>",
+  "etym": "Dutch <i>vergeten</i>, German <i>vergessen</i>, English <i>forget</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2582,7 +2582,7 @@ window.RINGA_LEXICON = [
   "word": "kereda",
   "pos": "v",
   "meaning": "believe",
-  "etym": "<i>credere</i>",
+  "etym": "Latin <i>credere</i>, Italian <i>credere</i>, Portuguese <i>crer</i>, French <i>croire</i>, international <i>credo</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2591,7 +2591,7 @@ window.RINGA_LEXICON = [
   "word": "ribu",
   "pos": "v",
   "meaning": "love",
-  "etym": "<i>lieben</i>, <i>love</i>, Slavic <i>lyubit'</i>",
+  "etym": "German <i>lieben</i>, Russian <i>lyubit'</i>, Polish <i>lubić</i>, English <i>love</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2599,8 +2599,8 @@ window.RINGA_LEXICON = [
  {
   "word": "raiku",
   "pos": "v",
-  "meaning": "like, please",
-  "etym": "<i>like</i>, <i>lijken</i>",
+  "meaning": "like",
+  "etym": "Norwegian <i>like</i>, Icelandic <i>líka</i> \"like\"; social-media <i>liken</i> (German, Dutch), Russian <i>layk</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2609,7 +2609,7 @@ window.RINGA_LEXICON = [
   "word": "hasa",
   "pos": "v",
   "meaning": "hate, dislike",
-  "etym": "<i>hate</i>, <i>hassen</i>, <i>haten</i>, <i>hata</i>",
+  "etym": "German <i>hassen</i>, Dutch <i>haten</i>, Swedish <i>hata</i>, English <i>hate</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2618,7 +2618,7 @@ window.RINGA_LEXICON = [
   "word": "vori",
   "pos": "v",
   "meaning": "want",
-  "etym": "<i>wollen/willen</i>, Swedish <i>vilja</i>, Latin <i>volo</i>",
+  "etym": "German <i>wollen</i>, Dutch <i>willen</i>, Swedish <i>vilja</i>, Latin <i>volo</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2627,7 +2627,7 @@ window.RINGA_LEXICON = [
   "word": "nida",
   "pos": "v",
   "meaning": "need",
-  "etym": "<i>need</i>, <i>nodig</i>, <i>nöd</i>",
+  "etym": "German <i>Not/nötig</i>, Dutch <i>nood/nodig</i>, English <i>need</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2636,7 +2636,7 @@ window.RINGA_LEXICON = [
   "word": "kan",
   "pos": "v",
   "meaning": "can, be able",
-  "etym": "<i>can</i>, <i>kann</i>, <i>kan</i>, <i>kunnen</i>",
+  "etym": "German <i>kann</i>, Dutch <i>kan</i>, Swedish/Norwegian/Danish <i>kan</i>, English <i>can</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2645,7 +2645,7 @@ window.RINGA_LEXICON = [
   "word": "muse",
   "pos": "v",
   "meaning": "must",
-  "etym": "<i>must</i>, <i>müssen</i>, <i>moeten</i>, <i>måste</i>",
+  "etym": "German <i>müssen</i>, Dutch <i>moeten</i>, Swedish <i>måste</i>, English <i>must</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2654,7 +2654,7 @@ window.RINGA_LEXICON = [
   "word": "herupu",
   "pos": "v",
   "meaning": "help",
-  "etym": "<i>help</i>, <i>helfen</i>, <i>helpen</i>, <i>hjälpa</i>",
+  "etym": "German <i>helfen</i>, Dutch <i>helpen</i>, Swedish <i>hjälpa</i>, Danish <i>hjælpe</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2663,7 +2663,7 @@ window.RINGA_LEXICON = [
   "word": "venta",
   "pos": "v",
   "meaning": "wait",
-  "etym": "Swedish <i>vänta</i>, <i>vente</i>, <i>wait</i>, <i>warten</i>",
+  "etym": "Swedish <i>vänta</i>, Norwegian/Danish <i>vente</i>, German <i>warten</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2672,16 +2672,16 @@ window.RINGA_LEXICON = [
   "word": "open",
   "pos": "v",
   "meaning": "open",
-  "etym": "<i>open</i>, <i>öffnen</i>, <i>open</i>, <i>åpne</i>",
+  "etym": "Dutch <i>open</i>, German <i>offen/öffnen</i>, Swedish <i>öppna</i>, Danish <i>åben</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
  },
  {
-  "word": "shuda",
+  "word": "kuroze",
   "pos": "v",
   "meaning": "close, shut",
-  "etym": "<i>shut</i>",
+  "etym": "French <i>clos/clore</i>, Latin <i>clausus</i>, German <i>Klausur</i>, English <i>close</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2690,7 +2690,7 @@ window.RINGA_LEXICON = [
   "word": "win",
   "pos": "v",
   "meaning": "win",
-  "etym": "<i>win</i>, <i>gewinnen</i>, <i>winnen</i>, <i>vinne</i>",
+  "etym": "German <i>gewinnen</i>, Dutch <i>winnen</i>, Swedish <i>vinna</i>, Norwegian <i>vinne</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2699,7 +2699,7 @@ window.RINGA_LEXICON = [
   "word": "ruzu",
   "pos": "v",
   "meaning": "lose",
-  "etym": "<i>lose</i>, <i>verlieren</i>, <i>verliezen</i>, <i>los</i>",
+  "etym": "Dutch <i>verliezen</i>, German <i>verlieren</i>, English <i>lose</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2707,8 +2707,8 @@ window.RINGA_LEXICON = [
  {
   "word": "furaga",
   "pos": "v",
-  "meaning": "request, ask for",
-  "etym": "<i>fragen</i>, <i>vragen</i>, <i>fråga</i>",
+  "meaning": "ask (a question), request",
+  "etym": "German <i>fragen</i>, Dutch <i>vragen</i>, Swedish <i>fråga</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2717,7 +2717,7 @@ window.RINGA_LEXICON = [
   "word": "fare",
   "pos": "v",
   "meaning": "fall (rain etc.)",
-  "etym": "<i>fall</i>, <i>fallen</i>, <i>vallen</i>, <i>falle</i>",
+  "etym": "German <i>fallen</i>, Dutch <i>vallen</i>, Swedish <i>falla</i>, Norwegian <i>falle</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2726,7 +2726,7 @@ window.RINGA_LEXICON = [
   "word": "radia",
   "pos": "v",
   "meaning": "shine",
-  "etym": "<i>brillar/briller</i>",
+  "etym": "Latin <i>radiare</i> \"shine\"; French <i>radieux</i>, Spanish <i>radiante</i>, Russian <i>radiatsiya</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2734,8 +2734,8 @@ window.RINGA_LEXICON = [
  {
   "word": "difera",
   "pos": "v",
-  "meaning": "differ, be wrong",
-  "etym": "<i>diferir/differ</i>",
+  "meaning": "differ (the adjective is <i>varia</i> \"different\")",
+  "etym": "French <i>différer</i>, Spanish <i>diferir</i>, German <i>differieren</i>, Swedish <i>differera</i>",
   "section": "Verbs",
   "related": [],
   "posName": "verb"
@@ -2744,7 +2744,7 @@ window.RINGA_LEXICON = [
   "word": "un, du, tiri, fia, fifu, se, sete, oto, nove, deka",
   "pos": "num",
   "meaning": "1–10",
-  "etym": "the numerals Germanic, Romance and Slavic share (<i>one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka</i>), with <i>four/vier</i> and <i>five/fünf/vijf</i> from the Germanic side (grid-adapted)",
+  "etym": "<i>un</i> Fr; <i>du(o)</i> Lat, Ru <i>dva</i>; <i>tri</i> Ru/Lat; <i>vier</i> Ge/Du; <i>vijf</i> Du; <i>sei</i> It; <i>sete</i> Pt; <i>otto</i> It; <i>nove</i> It/Pt; Gk <i>deka</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "number"
@@ -2753,7 +2753,7 @@ window.RINGA_LEXICON = [
   "word": "sento",
   "pos": "num",
   "meaning": "100",
-  "etym": "<i>cento/cent</i>",
+  "etym": "Italian/Portuguese <i>cento</i>, French <i>cent</i>, Latin <i>centum</i>, German <i>Prozent</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "number"
@@ -2762,7 +2762,7 @@ window.RINGA_LEXICON = [
   "word": "kiro",
   "pos": "num",
   "meaning": "1000",
-  "etym": "<i>kilo/chili-</i>",
+  "etym": "international <i>kilo-</i> (German <i>Kilo</i>, French <i>kilo</i>, Russian <i>kilo</i>), Greek <i>khilioi</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "number"
@@ -2770,8 +2770,8 @@ window.RINGA_LEXICON = [
  {
   "word": "purima",
   "pos": "adj",
-  "meaning": "first, best",
-  "etym": "<i>prima/primo</i>",
+  "meaning": "best, top, excellent (for \"first\" use <i>un-esu</i>)",
+  "etym": "Latin <i>primus</i>, Italian <i>primo/prima</i>, German/Dutch/Swedish <i>prima</i> \"excellent\"",
   "section": "Time & numbers",
   "related": [],
   "posName": "adjective"
@@ -2780,7 +2780,7 @@ window.RINGA_LEXICON = [
   "word": "nun",
   "pos": "adv",
   "meaning": "now",
-  "etym": "German <i>nun</i>, Dutch <i>nu</i>, <i>now</i>",
+  "etym": "German <i>nun</i>, Dutch/Swedish/Danish <i>nu</i>, English <i>now</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "adverb"
@@ -2789,7 +2789,7 @@ window.RINGA_LEXICON = [
   "word": "hoite",
   "pos": "adv",
   "meaning": "today",
-  "etym": "<i>heute</i>, <i>heden</i>, <i>today</i>",
+  "etym": "German <i>heute</i>, Dutch <i>heden</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "adverb"
@@ -2798,7 +2798,7 @@ window.RINGA_LEXICON = [
   "word": "gesuta",
   "pos": "adv",
   "meaning": "yesterday",
-  "etym": "<i>gestern</i>, <i>gisteren</i>, <i>yester-</i>",
+  "etym": "German <i>gestern</i>, Dutch <i>gisteren</i>, English <i>yester-</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "adverb"
@@ -2807,7 +2807,7 @@ window.RINGA_LEXICON = [
   "word": "tumoro",
   "pos": "adv",
   "meaning": "tomorrow",
-  "etym": "<i>tomorrow</i>, <i>morgen</i>",
+  "etym": "German/Dutch <i>morgen</i>, Swedish <i>i morgon</i>, Norwegian <i>i morgen</i>, English <i>tomorrow</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "adverb"
@@ -2816,7 +2816,7 @@ window.RINGA_LEXICON = [
   "word": "wiku",
   "pos": "n",
   "meaning": "week",
-  "etym": "<i>week</i>, <i>Woche</i>, <i>week</i>, <i>vecka</i>",
+  "etym": "Dutch <i>week</i>, Swedish <i>vecka</i>, German <i>Woche</i>, English <i>week</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "noun"
@@ -2825,7 +2825,7 @@ window.RINGA_LEXICON = [
   "word": "runa",
   "pos": "n",
   "meaning": "month",
-  "etym": "<i>luna</i> (moon-month, calque)",
+  "etym": "Latin/Italian/Spanish <i>luna</i>, Russian <i>luna</i> \"moon\" (l→r)",
   "section": "Time & numbers",
   "related": [],
   "posName": "noun"
@@ -2834,7 +2834,7 @@ window.RINGA_LEXICON = [
   "word": "anyo",
   "pos": "n",
   "meaning": "year",
-  "etym": "<i>año/anno</i>",
+  "etym": "Spanish <i>año</i>, Italian <i>anno</i>, Portuguese <i>ano</i>, French <i>an</i>, Latin <i>annus</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "noun"
@@ -2843,7 +2843,7 @@ window.RINGA_LEXICON = [
   "word": "tenpo",
   "pos": "n",
   "meaning": "time",
-  "etym": "<i>tempo</i> (cluster busted)",
+  "etym": "Italian/Portuguese <i>tempo</i>, Spanish <i>tiempo</i>, Latin <i>tempus</i>, German/Dutch <i>Tempo</i> \"pace\"",
   "section": "Time & numbers",
   "related": [],
   "posName": "noun"
@@ -2852,7 +2852,7 @@ window.RINGA_LEXICON = [
   "word": "ora",
   "pos": "n",
   "meaning": "hour",
-  "etym": "<i>hour/Uhr/uur</i>, <i>hora</i>",
+  "etym": "Latin/Spanish <i>hora</i>, Italian <i>ora</i>, German <i>Uhr</i>, Dutch <i>uur</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "noun"
@@ -2861,7 +2861,7 @@ window.RINGA_LEXICON = [
   "word": "wen",
   "pos": "int",
   "meaning": "when",
-  "etym": "<i>when</i>, <i>wann</i>, <i>wanneer</i>",
+  "etym": "German <i>wann/wenn</i>, Dutch <i>wanneer</i>, English <i>when</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "question word"
@@ -2870,7 +2870,7 @@ window.RINGA_LEXICON = [
   "word": "wa",
   "pos": "int",
   "meaning": "why",
-  "etym": "<i>waarom</i>, <i>warum</i>, <i>why</i> (clipped)",
+  "etym": "German <i>warum</i>, Dutch <i>waarom</i>, Swedish <i>varför</i> (clipped)",
   "section": "Time & numbers",
   "related": [],
   "posName": "question word"
@@ -2888,7 +2888,7 @@ window.RINGA_LEXICON = [
   "word": "pusu",
   "pos": "adv",
   "meaning": "more",
-  "etym": "<i>plus/più</i>",
+  "etym": "French/Latin <i>plus</i>, Italian <i>più</i>, German <i>plus</i> (l dropped)",
   "section": "Time & numbers",
   "related": [],
   "posName": "adverb"
@@ -2897,7 +2897,7 @@ window.RINGA_LEXICON = [
   "word": "masima",
   "pos": "adv",
   "meaning": "most",
-  "etym": "<i>máximo</i>",
+  "etym": "Latin <i>maximus</i>, Italian <i>massimo</i>, Spanish <i>máximo</i>, international <i>maximum</i>",
   "section": "Time & numbers",
   "related": [],
   "posName": "adverb"
@@ -2966,10 +2966,10 @@ window.RINGA_LEXICON = [
   "posName": "particle"
  },
  {
-  "word": "anka",
+  "word": "auku",
   "pos": "part",
   "meaning": "\"also, too\"",
-  "etym": "from <i>ankaŭ/also</i>",
+  "etym": "from <i>auch/ook/också</i>",
   "section": "Grammar words",
   "related": [],
   "posName": "particle"

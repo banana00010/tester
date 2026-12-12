@@ -14,7 +14,7 @@ const FUNC = {
   go: { p: 'part', g: 'to', m: 'to, toward' },
   bi: { p: 'part', g: 'with/at', m: 'at, by means of' },
   kue: { p: 'part', g: '?', m: 'question marker' },
-  anka: { p: 'part', g: 'also', m: 'also, too' },
+  auku: { p: 'part', g: 'also', m: 'also, too' },
   e: { p: 'conj', g: 'and', m: 'and' },
   ya: { p: 'part', g: 'yes/right?', m: 'yes; at the end: right?' },
   nei: { p: 'interj', g: 'no', m: 'no' },
@@ -61,13 +61,13 @@ for (const [r, f] of Object.entries(FUNC)) if (!byRinga[r]) byRinga[r] = [{ r, p
 const EN_EXTRA = {
   mom: 'mama', mum: 'mama', dad: 'papa', kid: 'kindu', boyfriend: 'patonu', girlfriend: 'patonu',
   husband: 'patonu', wife: 'patonu', people: 'peson', grandma: 'oma', grandpa: 'opa', home: 'hausu',
-  love: 'ribu', hello: 'hayo', hi: 'hayo', hey: 'hayo', goodbye: 'chao', bye: 'chao', thanks: 'gurashi',
+  love: 'ribu', hello: 'hayo', hi: 'hayo', hey: 'hayo', goodbye: 'chao', bye: 'chao', thanks: 'danku',
   sorry: 'sori', welcome: 'verukon', wow: 'vau', ah: 'aa', phone: 'terefon', tv: 'tivi', plane: 'avion',
-  ship: 'boto', street: 'ruta', town: 'dorupu', village: 'dorupu', listen: 'hore', talk: 'taruku',
-  shut: 'shuda', close: 'shuda', look: 'veda', watch: 'veda', fix: 'repara', ask: 'furaga', best: 'purima',
+  ship: 'boto', street: 'ruta', town: 'dorupu', village: 'dorupu', listen: 'audi', talk: 'taruku',
+  shut: 'kuroze', close: 'kuroze', look: 'veda', watch: 'veda', fix: 'repara', ask: 'furaga', best: 'purima',
   first: 'purima', ill: 'siku', hurt: 'siku', nice: 'gudo', great: 'subera', big: 'guroto', large: 'guroto',
   little: 'piti', tiny: 'piti', hard: 'difi', beast: 'besha', strawberry: 'beri', alcohol: 'vina',
-  liquor: 'vina', drive: 'rija', learn: 'apuna', study: 'apuna', glad: 'hapi', afraid: 'tima', mad: 'ira',
+  liquor: 'vina', drive: 'raida', learn: 'apuna', study: 'apuna', glad: 'gurado', afraid: 'angusu', mad: 'ira',
   loud: 'rauto', pretty: 'bera', lovely: 'bera', silent: 'sira', light: null,
 };
 function enLookup(w) {
@@ -185,11 +185,11 @@ const EN = {
     under: 'subu', below: 'subu', through: 'toran', between: 'intera', of: 'de', from: 'posu?' },
   wh: { what: 'wato', which: 'wato', who: 'hu', whom: 'hu', where: 'wea', when: 'wen', why: 'wa', how: 'hau' },
   time: { now: 'nun', today: 'hoite', yesterday: 'gesuta', tomorrow: 'tumoro', tonight: 'nota' },
-  interj: { hello: 'hayo', hi: 'hayo', hey: 'hayo', bye: 'chao', goodbye: 'chao', thanks: 'gurashi', sorry: 'sori',
+  interj: { hello: 'hayo', hi: 'hayo', hey: 'hayo', bye: 'chao', goodbye: 'chao', thanks: 'danku', sorry: 'sori',
     welcome: 'verukon', wow: 'vau', ah: 'aa', yes: 'ya', yeah: 'ya', no: 'nei', ok: 'ya', okay: 'ya' },
   sub: { because: 'kauza', if: 'aga', when: 'wen' },
 };
-const MOTION = new Set(['va', 'komen', 'ran', 'wanda', 'furai', 'suimu', 'rija', 'intora', 'daun', 'kuraimu']);
+const MOTION = new Set(['va', 'komen', 'ran', 'wanda', 'furai', 'suimu', 'raida', 'intora', 'desen', 'kuraimu']);
 
 // Turn English text into a list of tokens (contractions expanded).
 function enTokens(s) {
@@ -245,15 +245,15 @@ function translateSentence(toks, end, notes, unknown) {
   const pre = [];
   while (toks.length && (EN.interj[toks[0]] || (toks[0] === 'thank' && toks[1] === 'you') || toks[0] === ',')) {
     if (toks[0] === ',') { toks.shift(); continue; }
-    if (toks[0] === 'thank') { pre.push('gurashi'); toks.splice(0, 2); continue; }
+    if (toks[0] === 'thank') { pre.push('danku'); toks.splice(0, 2); continue; }
     if ((toks[0] === 'good') && false) break;
     pre.push(EN.interj[toks.shift()]);
   }
   // set phrases
   const joined = toks.join(' ');
   const SET = { 'good morning': 'mogen gudo', 'good night': 'nota gudo', 'good evening': 'aben gudo',
-    'good day': 'dia gudo', 'see you': 'chao', 'thank you': 'gurashi', 'you are welcome': 'verukon',
-    'me too': 'mi anka', 'i do not know': 'mi su nyukena', 'excuse me': 'sori', 'how are you': 'tu su hau kue' };
+    'good day': 'dia gudo', 'see you': 'chao', 'thank you': 'danku', 'you are welcome': 'verukon',
+    'me too': 'mi auku', 'i do not know': 'mi su nyukena', 'excuse me': 'sori', 'how are you': 'tu su hau kue' };
   let body;
   if (SET[joined] !== undefined) body = SET[joined] + (SET[joined].endsWith('kue') ? '' : '');
   else if (toks.length) body = translateClauses(toks, end === '?', notes, unknown);
@@ -413,7 +413,7 @@ function npRinga(np, opts = {}) {
   if (np.and) s += ' ' + np.and.op + ' ' + npRinga(np.and.np);
   return s;
 }
-const MASS_R = new Set(['vata', 'kafe', 'cha', 'meruku', 'jusu', 'pan', 'rizu', 'mito', 'suka', 'sara', 'vina', 'muzika', 'mone', 'eretiri', 'regen', 'sunegu', 'ribu']);
+const MASS_R = new Set(['vata', 'kafe', 'cha', 'meruku', 'safuto', 'pan', 'rizu', 'furesu', 'sakaru', 'sara', 'vina', 'muzika', 'mone', 'eretiri', 'regen', 'sunegu', 'ribu']);
 
 // One clause: English tokens -> Ringa words.
 const WEATHER = { rain: ['regen', 'fall'], rains: ['regen', 'falls'], rained: ['regen', 'fell'], raining: ['regen', 'falling'],
@@ -555,7 +555,7 @@ function clause(toks, isQ, notes, unknown) {
   if (st.wh === 'wea') out.push(st.verb && MOTION.has(st.verb) ? 'wea go' : 'wea');
   for (const g of st.goal) out.push(npRinga(g) + ' go');
   for (const g of st.instr) out.push(npRinga(g) + ' bi');
-  if (st.also) out.push('anka');
+  if (st.also) out.push('auku');
   const prefix = (st.neg ? 'nyu' : '') + st.tense;
   if (st.verb) {
     const chain = [...st.helpers, st.verb];
@@ -685,11 +685,11 @@ function rSentence(s, notes, unknown) {
     k > 0 && /^[A-Z]/.test(t) && !isKnown(t) ? '«' + t + '»' : t.toLowerCase());
   // interjections up front
   const pre = [];
-  const INTJ = { hayo: 'Hello', chao: 'Bye', gurashi: 'Thank you', sori: 'Sorry', verukon: 'Welcome', vau: 'Wow', aa: 'Ah', ya: 'Yes', nei: 'No' };
+  const INTJ = { hayo: 'Hello', chao: 'Bye', danku: 'Thank you', sori: 'Sorry', verukon: 'Welcome', vau: 'Wow', aa: 'Ah', ya: 'Yes', nei: 'No' };
   while (toks.length && (INTJ[toks[0]] || toks[0] === ',') && !(toks[1] && ['su', 'obu', 'tema'].includes(toks[1]))) {
     const t = toks.shift(); if (t !== ',') pre.push(INTJ[t]);
   }
-  const SETR = { 'mogen gudo': 'Good morning', 'nota gudo': 'Good night', 'aben gudo': 'Good evening', 'dia gudo': 'Good day', 'mi anka': 'Me too' };
+  const SETR = { 'mogen gudo': 'Good morning', 'nota gudo': 'Good night', 'aben gudo': 'Good evening', 'dia gudo': 'Good day', 'mi auku': 'Me too' };
   let body = '';
   if (SETR[toks.join(' ')]) body = SETR[toks.join(' ')];
   else if (toks.length) body = rClauses(toks, end === '?' || toks[toks.length - 1] === 'kue', notes, unknown);
@@ -739,7 +739,7 @@ function rClause(toks, isQ, notes, unknown) {
     if (t === 'kue') { st.q = true; continue; }
     if (t === 'po') { st.please = true; continue; }
     if (t === 'ya' && i === words.length - 1) { st.tag = true; continue; }
-    if (t === 'anka') { st.also = true; continue; }
+    if (t === 'auku') { st.also = true; continue; }
     if (PREP_R.includes(t)) { pendingPrep = t; continue; }
     if (['nun', 'hoite', 'gesuta', 'tumoro'].includes(t)) { st.times.push(gloss1(t)); continue; }
     if (['wen', 'wa', 'hau'].includes(t)) { st.wh.push(t); continue; }

@@ -103,6 +103,8 @@ def lexicon():
 
 STOP = {'a', 'an', 'the', 'to', 'up', 'be', 'of'}
 PREFIXES = ('nyu', 'zo', 'zi', 'ju')
+# words that really are prefix + word (plural pronouns)
+PREFIXED_OK = {'jumi', 'jutu', 'juonu', 'juono', 'juona'}
 
 
 def known(tok, words):
@@ -201,6 +203,12 @@ def main():
         clash = any(not (a & b) for i, a in enumerate(senses) for b in senses[i + 1:])
         if clash and w not in HOMOPHONES_OK:
             errors.append(f'lexicon: {w!r} has unrelated meanings: {meanings}')
+
+    for w in sorted(words):
+        for p in PREFIXES:
+            rest = w[len(p):]
+            if w.startswith(p) and rest in words and w not in PREFIXED_OK:
+                errors.append(f'lexicon: {w!r} reads as {p}- + {rest!r} (a grammar prefix on an existing word)')
 
     for name, span, toks in example_sentences():
         for t in toks:

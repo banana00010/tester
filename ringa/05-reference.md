@@ -47,7 +47,7 @@ No gaps. No /l/ (l→r is the loan filter). Syllable = (C)V(n); a bare consonant
 | go | to/toward (*go*) | hausu go va |
 | bi | at/with (*by*) | foruka bi eda — eat with a fork |
 | kue | question (*question*) | komen kue? |
-| anka | also (*ankaŭ*) | mi anka |
+| auku | also (*auch/ook/också*) | mi auku |
 | e | and/with (*y/e*) | mama e papa |
 | ya | "right?" (German/Dutch tag *..., ja?*) | gusuta ya? |
 
@@ -73,7 +73,7 @@ Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vow
 
 ## The 37 power words (survival kit)
 
-**peson** person · **kindu** child · **furen** friend · **mesutoro** teacher · **dokuta** doctor · **hausu** house · **kafe** coffee · **cha** tea · **vata** water · **pan** bread · **rizu** rice · **koke** cook · **eda** eat · **dirinka** drink · **mone** money · **kave** key · **buku** book · **takusi** taxi · **hotere** hotel · **ruta** road · **weruto** world · **veda** see · **hore** hear · **taruku** speak · **va** go · **komen** come · **maka** do · **esuta** exist · **kapi** understand · **kena** know · **herupu** help · **ya** yes · **nei** no · **mi su nyukapi** I don't understand · **hu/wato/wea/wen** who/what/where/when · **gusuta** delicious · **po** please
+**peson** person · **kindu** child · **furen** friend · **mesutoro** teacher · **dokuta** doctor · **hausu** house · **kafe** coffee · **cha** tea · **vata** water · **pan** bread · **rizu** rice · **koke** cook · **eda** eat · **dirinka** drink · **mone** money · **kuravi** key · **buku** book · **takusi** taxi · **hotere** hotel · **ruta** road · **weruto** world · **veda** see · **audi** hear · **taruku** speak · **va** go · **komen** come · **maka** do · **esuta** exist · **kapi** understand · **kena** know · **herupu** help · **ya** yes · **nei** no · **mi su nyukapi** I don't understand · **hu/wato/wea/wen** who/what/where/when · **gusuta** delicious · **po** please
 
 ## Courtesy phrases
 
@@ -84,7 +84,7 @@ Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vow
 | Mogen gudo! | Good morning! (morning-good, like *Guten Morgen*) |
 | Aben gudo! | Good evening! |
 | Nota gudo! | Good night! |
-| Gurashi! | Thanks! (gracias, grid-adapted) |
+| Danku! | Thanks! (gracias, grid-adapted) |
 | Sori! | Sorry / excuse me! (sorry) |
 | Ya / Nei | Yes / no (*ja / nein, nee, nei*) |
 | Furaga po. | Please (I ask politely) |
@@ -96,6 +96,6 @@ Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vow
 
 ## Reading drill (everything in one paragraph)
 
-> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Tumoro anka, kafe go mi su zikomen. Gurashi, chao!**
+> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Tumoro auku, kafe go mi su zikomen. Danku, chao!**
 
 *"Yesterday at the cafe I ate pizza and my friend drank tea. Tasty, right? Today the cats are at home. The black cat that ate the fish yesterday is crying, right? This is my friend's book. The black cat sleeps under the chair. Wait! Tomorrow too, I'll come to the cafe. Thanks — bye!"*

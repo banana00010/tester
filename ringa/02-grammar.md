@@ -50,7 +50,7 @@ No object → the template shrinks to S-V:
 - **Kato su doma.** — The cat sleeps.
 - **Regen su fare.** — Rain falls (It's raining).
 
-### 1.4 Existence: one verb, esta
+### 1.4 Existence: one verb, esuta
 
 No copula, no aru/iru-style split (Japanese needs two existence verbs; Ringa needs one):
 
@@ -73,7 +73,7 @@ Ten particles. Each has exactly one job. Every one is mnemonizable from an inter
 | **go** | *go* | to, toward (goal of motion), at (goal-like location) | *hausu go va* — go to the house |
 | **bi** | *by* | at (place of action), by means of | *foruka bi eda* — eat with a fork |
 | **kue** | *question*, Spanish *¿qué?* | makes any statement a yes/no question | *Tu su va kue?* — You're going? |
-| **anka** | *ankaŭ/also* | "also, too" | *mi anka* — me too |
+| **auku** | *auch/ook/också* | "also, too" | *mi auku* — me too |
 | **e** | *y/e (and)* | connects nouns, "with"; chains verbs | *papa e mama* — dad and mom |
 | **ya** | German/Dutch tag *..., ja?* | "right? / isn't it?" | *Gusuta po ya?* — Tasty, right? (polite) |
 
@@ -82,7 +82,7 @@ Ten particles. Each has exactly one job. Every one is mnemonizable from an inter
 - A particle comes **immediately after** its noun (after any adjective: §6).
 - A noun carries **at most one** particle. Never `tema su`, `obu tema`, `go bi`.
 
-### 2.2 to vs su vs obu — the only subtle part, made simple
+### 2.2 tema vs su vs obu — the only subtle part, made simple
 
 - `su` = grammatical subject. `obu` = grammatical object. Both required in full sentences.
 - `tema` = topicalizes a noun, and **replaces** its role particle:
@@ -99,7 +99,7 @@ Position + `tema` = topic. One particle per noun. Done.
 
 ## 3. Verbs — tense as prefixes
 
-Verbs **never conjugate**. No person, no number, no politeness morphology, no aspect paradigms. Tense is a **prefix** on the bare verb (every Ringa verb ends in a vowel, so the prefix always meets a clean syllable boundary):
+Verbs **never conjugate**. No person, no number, no politeness morphology, no aspect paradigms. Tense is a **prefix** on the bare verb (every prefix ends in a vowel, so it always meets a clean syllable boundary, whether the verb ends in a vowel or in *-n*):
 
 | Prefix | From | Meaning | Example |
 |---|---|---|---|
@@ -147,7 +147,7 @@ Prefix **nyu-** (invented) on the verb, before tense (§3):
 
 No root begins with a syllable from the *z, j* or *ny* rows, so a prefix can never be mistaken for the start of a word: *nyunida* is always *nyu-nida* "not need".
 
-**Why these prefixes?** The old set (*pa- fu- ne- mu-*) read as clipped English words (*past, future, no, multi*). The new set comes from no language. All four sit in the *z, j, ny* rows of the syllable grid, which no root uses, and the tense pair is sound-symbolic: back-vowel *zo-* points behind (past), front-vowel *zi-* points ahead (future).
+**Why these prefixes?** The old set (*pa- fu- ne- mu-*) read as clipped English words (*past, future, no, multi*). The new set comes from no language. All four sit in the *z, j, ny* rows of the syllable grid, which almost no root uses (the one exception, *zebura*, is a well-known loan), and the tense pair is sound-symbolic: back-vowel *zo-* points behind (past), front-vowel *zi-* points ahead (future).
 
 **Rejecting a noun** ("not X but Y"): front the rejected noun with **aba** ("but") and follow with the corrected sentence:
 
@@ -265,7 +265,7 @@ From the numerals that Germanic, Romance and Slavic share (*two/duo/dva, three/t
 - 100 = **sento** (cento), 1000 = **kiro** (kilo/chili-).
 - Compounds are additive: 11 *deka-un*, 20 *du-deka*, 21 *du-deka-un*.
 - Counting things: NUMBER + NOUN: *tiri kato* — three cats. Fixed rule: **quantifier before the noun, quality (adjective) after it**: *tiri kato suvato* — three black cats.
-- Ordinal: N + **-esu**: *unesu* — first, *duesu* — second; "best/first" also **purima**.
+- Ordinal: N + **-esu**: *unesu* — first, *duesu* — second; "best, top" is the adjective **purima**.
 
 ## 12. Comparison
 
@@ -301,7 +301,7 @@ Ringa is topic-prominent. The most natural speech pattern is:
 
 ## 15. Grammar summary checklist (the total memorization load)
 
-- 10 particles: **su obu tema de go bi kue anka e ya**
+- 10 particles: **su obu tema de go bi kue auku e ya**
 - 3 tense prefixes: **zo-** (past), **∅** (present), **zi-** (future)
 - 1 negation prefix: **nyu-**
 - 1 plural prefix: **ju-**
@@ -309,6 +309,6 @@ Ringa is topic-prominent. The most natural speech pattern is:
 - 1 order: **O-S-V**
 - 1 adjective rule: **NOUN + ADJ**
 - 1 preposition rule: **PREP + NOUN**
-- ~16 question/relative/connective words: **hu wea wato wen wa hau dato dan aba kauza aga pusu masima samu purima**
+- ~16 question/relative/connective words: **hu wea wato wen wa hau dato dan aba kauza aga pusu masima samu**
 
 **Everything else is vocabulary.** Total grammar to master: about 30 items. Not one of them is Japanese.

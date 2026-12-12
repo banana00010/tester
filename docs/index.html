@@ -131,11 +131,11 @@
   const L = window.RINGA_LEXICON || [];
   document.getElementById('statWords').textContent = new Set(L.map(e => e.word)).size;
 
-  const pick = ['vata', 'buku', 'hausu', 'muzika', 'furen', 'runa', 'oko', 'gurashi'];
+  const pick = ['vata', 'buku', 'hausu', 'muzika', 'furen', 'runa', 'oko', 'danku'];
   document.getElementById('roots').innerHTML = pick.map(w => L.find(e => e.word === w)).filter(Boolean).map(e =>
     `<div class="card reveal in"><div class="glyph" data-shibo="${e.word}"></div><h3>${e.word}</h3><p style="color:inherit">${e.meaning}</p><p style="margin-top:6px">${e.etym}</p></div>`).join('');
 
-  const hello = [['Hayo!', 'Hello!'], ['Mogen gudo!', 'Good morning!'], ['Gurashi!', 'Thanks!'], ['Sori!', 'Sorry / excuse me!'], ['Ya · Nei', 'Yes · No'], ['Chao!', 'Bye!']];
+  const hello = [['Hayo!', 'Hello!'], ['Mogen gudo!', 'Good morning!'], ['Danku!', 'Thanks!'], ['Sori!', 'Sorry / excuse me!'], ['Ya · Nei', 'Yes · No'], ['Chao!', 'Bye!']];
   document.getElementById('hello').innerHTML = hello.map(([r, t]) =>
     `<div class="card"><div class="glyph" data-shibo="${r}" style="font-size:38px"></div><h3>${r}</h3><p>${t}</p></div>`).join('');
   renderShibo();
