@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ringa Translator</title>
+<meta name="description" content="Translate between English and Ringa, the constructed language, and see the result in the Shibo script.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Same paper-and-ink look as the Shibo specimen (ringa/font/specimen.html):
+   washi ground, sumi ink, vermilion seal, indigo support; Shippori Mincho + Zen Kaku Gothic New. */
+@font-face{font-family:"Shibo";src:url(data:font/woff2;base64,d09GMgABAAAAAB9IAAoAAAAAv2AAAB72AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgXwKguAogqAzATYCJAOEQAuCIgAEIAWFBQeNSBuVnTXjmKV4HFBq1CWianUEUZSs0QihqnpNkGOMDsiN1OpfJExnNzM3RixUvRFGLMRGNKLDGnZlT7BqjhrhzRy/S6zKg/hhV7bqyv80Tlun78bKtGfjNlJ9K54OJ/tsZkXRUZkyKVr4tRz8Ip5vrTP2nNUey8kRmpwi3Zfy+F4m036SC0NnI7u+dgC2KWJQUyyMYqLgwKiBYJPCnV4iTexNzNrFwLUIRq5clb1oGcbcj7VI5+ciMgAYA27jxabFLAJibntEJaQ2RexIHkomQ5he8mBHdX6l6VgHUtBFwH776bXus6qPKt8VhAMcke3LX7NdSimR8FMW0P+0tcOqk7wignzwzPzFVk6yC57DypVyg/ZiHS0lg/NiHhiJS7H+x+ZeuML1jZDwjfqTPEa7Eax27hOSjj2MujZLetUcJf4pXkSTO3lQSDRvgcXcR8ker/9m6EQbIteVrdTm2T3/173YgJGAI2MOnGGQAVd+O7f7B7sPB4K7+xPRme9FL5f8MD/92of7f0lzQsgMjKEUGYAiAghSherNTtlZ0YdypnKkJHYeKbQzhcoyE/86mSVZd2+GSv+tHKSNxyCnEI54KlEZzpensHlnjpsuVYczu4YnxPmTqjpk4tPtu/NJEQil7KIGc7ESBh57Y1e0bBr95epDneemf0zc5umUyN6K/qq5itoQUBJ7PI1O84Yan0LZocbjrR6azaLFiZcESZSkZilSpYEWOuhhgBEmmCELZIVskB1yQE7IecsCVBcbgtiKq/hKqFipcpW2VmOtdW5vg402WWbLYlktm2W3HJbTlmWhvL+9Mfvjlx+++eKTD95545UXnnli2f8eeuCeO265YcFccBAeWYvho9CSnLRXSrvUakpFzwaKMPSbTRVUSEGTbqCiZmUyBZNKcaMhhtHoJlU0WJmaopwqmqMyywEQCIqlVFtVRzNE+Dhar5/bMX7Y0tgd05Bwq1zqgbFpA0JaAHAJPLhjaJugAmlHGAwKOPK04UjUUCCCZolkkkgiQte3DO3Ys7HccODYoMQySywx4dsbQ7pU+lQam8gqlW0qCkB596kp+6UYvWr0qcAKKzsRkogQoSEklqFHmWwkk0yEaDiOmmRSRiYki2TiyJE8sU3kXJ5IEyknLDFhwk9gFjEe5ccgpfyVfzLBwMU+NjZu4hATtsJ/8/O4d+I1zMv9XMFFPjI2aqIQEdbduT839rw5D+cncAf+wNiD6qA9WMY2Fo2AKQ4gtO3yK3Qk0LDvp0038tjYcYXb0RHydUjeAGR3oT9fL/Tmrdbzfbs0Zj9aa/eZOUfEArGUVmNZLlRWBR05ohCok5T5Us5Zj4Sgsk+c90WBhbTbydb7EBpNpE2rnffC20qJAjkHN5ggPmeesTE2WmuiU09BfqVgV8UgULtrK1JWHT8B6LqLPYU3+bRZxw5EppPP7/k3PlfTX9dulaVFiA7lz1M6ReTeZ8JqG4yUlPPxSJmonsqdo/ZTvdT3qp0/oCBZRRN2jnIyWKk95cVbOKbV04ea34BzXRYCBa2JQo8+4DLaCq3IMBuogIzXrZ8dzIYIpbuEpyiUPpKLePGn9NgiA0cS9xP2XqlIAgBKgQuVDv5G0ymVmpkxkUFko/GuLv6DdfyFcx6k5dZAgSpBsWjX9RQ2TUNxJphzsEZfeQXLPL7+0OUb1zDQZhnfNlG38+BziCybU1GfUku93ldAQV7RhW5iNccUQ7M1zDss9CsqNwTxP7OatJdPh7r60pGm7Ru2Wcx3cMD0v2fYnDZ7bTQBH4Jia5vIHeYvcw7uArZsf03WbqqUSuSraNLlhewQDkmrVporoS/2Fr9Sg/KncMAeyJgBNFrjeRKHALIlA6ljHMKUPjHH+VL8qikZbYeJ/OFXMW5+5QBQ3VzD6LoukHaS3G6DPLMAsHjODhxb6GaViDZKV/nZSLU/EkS0WwJ0NdHmHHMDU/xDI6iqgqvQZTorZXSRmN2o0l3aqMsKAG2E5SIZfzTlgAd15OSGjDVKxmgUQWOXiwLnaMs1m5TuHG25ds7JBDI9i8RBoPgxOWhs3NW5YgBHAU3T7TvK0HMxHsLAgiYXMdgCKBfpaIMpFxjByD95BaDg5sGaDQsdd4YFKlAkdM9oI05bwZ/c8rJG5BE2AU/AoIm2XM4m7sgLqB78URgEJXNETsjkJTYiv3X5BX+x6FfwzSHS6Ys5nztlBvHAlQxoJEvGneoGAwRcDpLwe4pJ0ScH55KQ6k5yMZ8bnT4riOwqqo9zXdRLU3A/2Yy1S+s0oldSJSk/vGt4wWbGdj9aYz8S8vKiVMPaSenmVFKLSctTvl9DBqGkOSgyNcQJ6QfbELh9r1Z24EvFJ7byYjJ6MIo6TMkcEAu/sddmEFIZD6HwrMU8ZbYAQ3EYL3oyYi/0lGK4NTbNhtmrPsjphvksW5NaOMBCTyNVFDRWpAwQdVmdHtjxMlPBTiadRlK2i5mci/UsxSYsDJD/qJVCMsgK8fzRM9FN6eUH62tfDnV9EHuj7alByAuJuwcFnC1Gvddutywsq3NTCooY1uhPfEMxThy+hoy24eYRMP3gZxfOGDXOyUzczEHOda9Xdy0SRCcEe47FJv7HI9IEWaX6zBJrZjo1/8hqLMlLCXwCGD9j9bnXtiL0s+MENJMtxWbwSrY4z8GPpGwG3CDZaSpsat2dBG0DnAjBF78x8h8UgFS/s16Dn+cA8OBmNy7ISptEQRaw3Y/RZxC59Cjpu801o4vgXG3+REkn4BxkIZfWEw32gMLHI5Ehyi9jrrvYB107h+U1EbmiIlvpQ+g7K+g8U0fLYxYWuzH6Ws4n2itKa/atPBtDaJCctz+Sb2NENWm/93dDvS8Nxu6kmBYfc18pZLgT6IuaN3eJYhziaDTDng6psRpQIK0yvMTUsF1LUKfrNkpe0tRRdDN52dNRleHRmlQ0IE/rQGju3Zb4nJBctlboFcv8mYZou68pdyzskqtVK612RVTUZbTTo9FCI4bSu0QucSjcBsqgnyhejivDENkv86u19L/auVXKoOzkxODgRg3BL55zkwm5hs5NGsKldG4gMK+o80TDr10pMly58ZfIWv2bVJy60OpY+mMXps5CqTMbb7JMa4xW/6xmoT4R26HAt29XZdszOWKomO2EpbtL1+6cfDhA7aC9DzI5zABtrYHg955z4TKqFGwBaW9yNzeqZ9LXoYbu3UFpI6bJ3fSxj+34cThMsRlIS0Fjd3ViwxLKoTWjSUyJGNGzdQQPLGr2TfoNnbRQcdBkrbEQvXF3iWmXtz5LynkovOH4Ot6pPxbA4sqb3b7mSUFNIV2RYi8VHy+X6Axa+dtQL74aac3hm1IpLHf3vwZSVsIh1AzGSZYxCiFUg6GWXAgZedrO7gYjgevcxdBfhvs0mmjjR6axWwuB6bkmv6mBYCm5y44IdOy0QnOVeHsuKJVq5FnCmUyJZHq6EwzWeBWowJwD/eYpQjrdWZDJkV4EQS2BVQ02fJjzQ9Kv2yg22VHxsVNdHHylok5ZIJOUK2OrS55lK3KDbS54Ug1oSLgcsqsnduZZwOkJH2lgiQkfOdhSEj7i8XZJc8HBLw3RhXjDrcjjMA6kCP6sz0mjDGF+4Xs36NrD1piEWQcXI6Wu6yr09/W4wlcZ3pzd1bG7mhGx4bY1ygROGMBMFVI6NgOGBIXWrCHR6bFyE2T5xeK/FGReQZYKCgVhvR5zsIakzNutc116pAXpX4ha5t+IYhJ9M1aNazcya//Z1YvuVxJ9ZibITSLcEy9ZDYvb58U4biNN2dc9C9xOMKdnTf0FycBzQL8ru+jMQeytzCw9wy8Z8TuzpfdZY+tUAIOUKuNRPih+6AJtDJ0LOFd24DWVsi/WbsCwMrRf8+1RqJJ1J4kUJP55a4L7Jgojwqj8tWG1cX1fQn9KKRAZ9D/J8BacOp/bDkoKLbnnLi9xhXzuA8ca+bkjGjO2EChVVKEXKaMngeEqGn3IBfWV1kdUo7aRO1L2vDWyNy9HpP6MEQKQgX9STe8Vpkell2/EvMe56+A3Buy6Diz67jnDBBVqL1wXi6ONRuH8ISK+Xxmi9kKvIiRNdjGOA+znXAVe5b17KTaviSPQJJA5u2k0iaAybaaedy9K6KPD/s8wPZuMRy747OJZM1GVCKDJleujkQkfMKnPj4ScYKXVQQunKuuikRj+tdUbTtM9WmG9z91OarWzFN1DdO/bHReoSwrd/ENhB2Mn2YFJn02a+6G2lOKMZ9RRCEzqbp2cND5D4R9NvhQfhU5tGaBJI6QFjyaOeIMxXVFrAy5fqS/NsgG7lwE05yT2IHho9kuX+GcNUWZrygsgtYfHeXSAW9S0r3wqBmoVVrz+Is0VxeTrhXNdYPQ6mdBlRss8/02iPhywEuYWsCa/2mj3UxyLgNV9qvxlwzXUbWBFJUHPfjXbR3G5Wxpn0o/xOutVfrvPszK3ZL55cqMqAWkd/9O/EcL39Kzs/9VbpyZWYLz2WJ3YC2DRtf1aBsDErWjYLeU2cltEijw/pewkD29lmjDt39jHsLQC7GcdM9FVRQkxUxoV4nOKC5T+jIlOmfrh9xqfOH2klUl/hoV7Sv7Pg3yM6qkOQ1onVr+bfLKQ/wjXYlAP12HXPasPNYtkpMrlqWWjqXgkPG3av3GKhsBY8mQPYG4uli640a5LOV4RhCVsU8MHhHl+eNuMO1/R7874ve1d1zcj4E4hoS1fe5CjkvTUpccLkifvLt3d6mZtqm8dPZgNEMpgV4OA+2Q2NMfUnemq2thm02Z14izm0Z91JWwjtsARWBCvvrxUNPG1os5s6Rvlu/ifmGg4IsRKhZrdEA5rmkKRLVJR2qPQxTkwuI1QLCoO1bOerKHXg5Jp+u0fTpR7ndhkfxsDSv2V3VaI+saB1UAcK6PxCxelHrnGoptjG66MsWdml0eMdbJggxVT2xZrUyMcbSNSaxeLym0dKwB+s5PtM9r/mv3NsC5J6cs3IyHRoK+1tMhLX3g6H8wooQJLn2bGvtu3sRl7IpruqcAsy6/P+sfARK5aCa/c2ro93AtxGzV5SZq3Q2crCXoQNMdgv2U5cgY8CK1jLnGdbno9l9IsrE6y615YDSj/I8d5Vmhtcyox84sC5ysztpDvXJfiYFUV/2zp4OTNBWw/7/rUTq+upRdDyTWqgX17apZTIGkskh4SZSC4XAPyLcxLXWA3Nzx7N0EsECSF0hG/TBnra7fULhYKgl03ftHiFX6IE8sl/1o4HM903+E5Z1xHBDPPcY8e/Rqbfs7g+HxMd7W1Fd9PZjLHeDgJRMHyxHh4WMhAyQrj8YojGjcHjI/3HQx3HbKEsdOc2ChikaDAQJbwBWMniliawcKZ22FZma4MnSo1wNE2IFWlC+orjTfLYuyN/SwMiO8PcriSMUtYPQuEEf3+Gezn0Gkg13scfxbj5dgugLQDDdZQLgCPQYE8cgOqB3+g5opyoqPLhXF5Y3JhTRbK4C4DZyQRUTsZitImkiGFJWwkmu9ktGbswCHIrEwkTaUrFAR7AfwiXeDtumGts3xI0UZvEHnOME6GEUh47mdAXsWiH6n4+yxNt1NNFRnAcI+3OGeTqUFfxKUdHoarqTGXI1wT3aXRQmZgFRrCyvg7PAsb1AqGDdbCLtVJRBm6hdVeBoI7kIvTRCJ6WHY8Ge5QSlPw0Phd9+kPc0MGSkGzFoj6xsokKBDX/2LenEvK2GZUJ2zAlUUaI9Cdx+p1qtw93VW6i3k0gNrCHZBVDmHXvLFhP8ROtmHCf8CpznIHIGaTfF7Yi2+KwD0W/hY7VFurq0vRm9Trvqw8MeVPAt9P8u9GEyj2NPme1tmt02aOrR4mFBow7WcBkQ60rKoQPKIkxsO4RSRq2xyNAUm64QhOlQaLc2pKR71eV4IpKH0JiS1Kn59PV+iDrFFJDdvboAhRgan0qW1Zl6eHOrxlMt8sXzGTAhmdjwBvJJasNIE+2i37o2uce519008My+Uj/LITH5w/wJyCBWQQPPsjJvWZoArOIPHH5Kllyig+AexxDc6d7FiNGlv4MXsbGnKiYm7szFNh8w9pwz1NdycLZkdNOgXrvNmXC0Jod1lh4tPm3fYSGmGbXt2jStBTNZ8h/H0Ce4aceeWs4VAyoVZ3yvFToaK6VXB5U2GR2V9eNJlWTjbsOR7WIwUTEK6Er4MhZMbx8IdPiq1ChOWql1mJ9njU0EbbUJQ+/yi9xILkhMuM6gTsFTX87MavzoafzIDLb/i5a4rDnMFWskQbUxWAIoGYyfr1O42Ieo4snnLOuoDyet75W5cyrt4F59cf2oeY01ikwpRv6tNsqFPxxqFOWs5DxUCr4+7Ci77pmFk1vPnhKRIssDShYcJmW+f5SBwE1/JB29SBNkL74039x4XHQoHaMiIcW7aPlJJ8YAESPE+9vTNbWAnUhW9SUy59WJFpZ3cEzH8oa/1Prk8tJoaGq6kq1aWxm2drVt6+TFtbUT19iS2d0Zb1GE3wKQlUw38al2VhYy8+9khfzzjkQBqz3z2Ot7bC9x09LSSBoYnVpXJP8blRhMUsqHRzjJ05rv+FBsX90tjvfhG214a9UeaJsAxRN/WodPtfULdAj7oQv8/boCzOgeIvobBbkRrfmC71NrV6yJgMS+Vb6jzkpYRXKWeCK976VAo/pqKi5UIIX4w1847KnSQPhJJFaBcPRgZvhQebhTU7O6Rf/gd8zTA/SmxoPv+in6oj+sHWf3NXnW6al3Y61YW4I5jlFHiKhV9dQ8iuwsb/qYZbhVR5rsJZiE/5r8zNtKYo/VE5NKkHKxcPFujfMxP3X6ke6l8vFcWt/KUaCittXj5ZripG0gmecCs8kV6Eo98ensTRZ+DkjqowIlHHwd8XtFUQPejBItj71qahE2w5LTt3JyjrdDmwXrEc9/zQ0V95enBn8r4t5/ZtwFtPeyPb1QAE5mkPyaxq3ye/mFNfX9YCmKvSe/Rt6msYfWlYZgleQka5vM6NkX3Xo+BiQUJuRliwwy/6EUAuNt+uD0iTqPM3IluU8jredk/4IgZ0V/lJHA3h2R995WnoWJOKhsCwrTh3HZhWTlH2bZP3kL+3FjfbgxOlwa3TLCnu+Wx1whatwA/mhzfnECsnt7OEJnWMJFtQJamuf7+P4Hi8DxwoSTyPZ3MueJBLcRbUZWA73vr6SIHeW3QUUGzN3NPzx8GjNA7AJPujb00aOuxp2bk+GbP0usq6eUmxHNd6tCmb7LOyFt907nDtKdKu5/fmUOv4pemL+94hb6R+wFxAq84WRvo/Ds+Bcxir/h9MJBiS5+8M0ICB/aX1fPiu5qNPEG2USCez57EHNtXSDP3rdKdGGpE+rKrF7/D7DkR+NP846mrnhe+qWPVjzfyXNdB57QQZ3szmEI0QZjbpLUDZJ4uxlsZAQ1yk5eRThbJ5aUPWHWAT2dmM3XS0s0JkdKVw4O4KkXFEqTg7LEQ6loJB3mUhNhGAKuBZ0i83aiYLa2eOY2W86KW7OqEYB4RixSJ0W9cP3UhX/+L5d51A8FaKNzrybXwhbWae7w5ilu0fmtHRR/ZvjvU09pDdGwG82ZQZNv5A2GCeJhjeX0qCBZZA/t9/KLdsS65HFsQ4ueB30X+otbFrHcQggD4xXU9FGBE5hrsGMe5/BovFB6uKmzWK8slPP2bvKz/jGf8HDW7uPtlbj3gZvdmhwxZfh67DT/iiyNNHFb3gGJ344Gt9bYpC+3Xi6rmF+BgsoOYejB18mLBtFNnZWQ7eKV1hK8Ptj+mToEQ2Hl2jPlSEEYJGcA4fwZpsri4Osg1FdKllyr7QUALKSwPvniDRLHH6Ux6w2khABtmE2DdhYrP8JDV366tXIDVv5QtpXrFxgmntlUAK070VyVOSJnY5QGRsLOznhmXFOgq2DdybePBkGn9ssFTTzU+QwkP1Ag9isrK71SjvD/H07wnibIzf4AQeZEQAWBdtjEgwxpUMvm25ZAVC8NcYGO69pERMZkqoD7lfSjNZJCC9WbgvSxaG2nNJpbqYUe2BTaoQhEFqXUeFYwRPpSusuHvI9gEKiv+G5l1+JW1XG9TOj04xDmUcqFftVO6uL8lgdZ0bQUlbfBYw5bUqAY7PSpvXKMpVW0BhUSQRBtKM+DwdSDwEuUP3y1V+gCAJ9qs3GyAvNJgpG157X/xmrv89ruXYvvVwhNA4KSXW5MoiF7t/XPHeCHBKX5Im6Lyz8sSpDClfnsevstwHTzW0qbq7ehMONg8RYKLAF07j7PDRYTb4X1AxnfZWRs5LJqlDDcvPaqxZIu6hQbilXDk1PSVxqeZ/HZ7oZ9tddwKb8hnS0V35O64dUZhWIIdxS8MUF2j5pfTt7sdHIWJTgx1pUN+qg54ShFMiLeA7EuqfUDUFmBQNujudPIznStW0L0d57HDUgQ1DK4ZS10UHUMIbMiPIRjR/Q/8ZlObFANac3l/agrBCtISJPkl2KwD9V55j5yxp2v1dWWssLJYb/9cGKglahYJ2TQGwDFrZNjt6maazbEoEZNv5rsvP9KdkX5XNZ32NLwLUpX+Z0/re305+hDCKhMImPUJ4vtJQJjtCEHkgcCc5YoTf0FTZJbmpz5VhgD+67iZidOQbRm2FVc+lrgaB6n1Z/gfcZkxu2YGT+Rh4kMRAV7+YCFh3Sl97fJVZ06/A3fL9MuDDfTfFWJyoESbwybu7dY0NOLqi0Xb51EiDiEmCQgKZQkWWwRHcv+2gogjIxT/DNXabzKn7WGDNOZk3u0GgtPJkdt7Ghtv4k3onBeSdUKPOUus4uDGlQQrByGjT0PjdiCiYO35/e3FlKY67E9FS6mx/A3d0grjcLweVZmyb00dAPPDWs5Cr19Q8xz3SkJ2ksawulTvCdg72ImxsUMPUxWs/+0JnJZuzJvpvQrgfM3AcLebm08MitcQkn4/pJCjpfF4TYOzswVd4Uus+HaJEaKkrvLWdyYCRqYPv6NP5QcrBF5Qgm4Ln36QdUkeisHWnIgFW/SEfb0BkGntOu1HCUWzQmCWMQ8OAMO/ZLfDwHSlcz35ZkNIzXb8bBRpgWsWsOMptFheSi4qxhAA2iNpT0l75c10NXodp/VfK4hkscIb/KePdhjInarFfpU/G67h4I9DFfbwC33uSf1WJItZOIFhk2d9NuYErKwQalR/i8T8oKRsV5OBHQoHaHbYrV8stwg8sAND4BVNfSbZsbRFUexxQiDIrrhCSjPDSGTWgJhrxpyTA6ojmekTie3AraNTOqLsr2YnSvMhkkU0o/ctdCqp+9cILL1DYWIvJBwV4Qxo9yyjvHOJrMrlJSVw6jsOzQkasP4V4G8MxNCjRuuhjWmtNd6knMsUr/WBJeceq2YscPO7Ag91RNHQAEJRPYJxPuLb8yJTjUDDKX8cbwYNf3YQFrFyy6mr47VxHHCC6/O0LHkBTtLFjLrfFP1vMBePZZGT/S1cHe0BWL94vnACd3kmFbGyuBh2s4vn4YQHYHVe9wLbCPTOusaqaZIKhg9QQ6KbY2+fs29eqKFPi9GFScZmitc/XuW+voqwGZ2HPFnvtm3V7GMFOZLt8sUXgUQPUejrGHhjTjWwKNs7qmPt96oOiyxtiYGrK2lgn+JEqV0oMzSfOpKJe44dB62VffLJK06kd/LNl/gQa+DGjoauP/7/lQclvABhK0dkPo+7gXRvYA6JdUclH/GLVGlAY/BGq7M99Z3fMXm8BoJBle2FainFwBo1zMNOrGBeahKo8cl2TD0La9d9N/9O40A6qyslQbRdNl5cArYRpPAImYXoLAZoA037w70EZCLgA0y4IJPbCtAx1z7EyS9magvTw8VXE0hc8nZTcyHlnUrVZ/BjcUuZYFB5RZxxMvRYEQ/vYTsEGRjuGBxzbaTiFSEZGomRm5A22b9XecUPSdlH7DWin4Ixd7RjRP+00/PFUMjL+EbMpuVyF/UGKu2eO5TDt1s7RYy8NTVmc32aA1mO7YswM3e+BCaS7L2sMd2xy9od4QrusnocHAaT9vfVO+FiwtlzW7/q328D9HQw/LumX2/gKc+be4pjc0av1GC5YZnqO11VTfiomuHMQeqIJz3KDFjItocZmPPRg2zHBcGyYvfGkx9fQHjTSiz5cgboO8dREEGZ9atSDEy2pCMrCwc9koKVBqMtKxbdQhZZqBZWnvwi126tHjb1Z4I24TrO+fLthmVqctZhTJtkhq3+6rKqcvIKikrKKaq2uodnS1tHV0zcwNDI2MTUzt7C0srbZEsq4kEob63yICUCECWVcyFJbH3MpbazzIaZcautjmpd124/zup9tP87rPk64kPi15K32uR+P/Fb/Zv+f9/uFIsQSpDLs7HFwxMkZF1fc8HurLFO6R//B9xTCZF/3GxEm97X/6R+4ED3bWRAmU7kcUkopSwIAAChACCGkCEIIoUIQQggLKqWUKiWEEKKEbdu2ve3mXGHxHApH+jpYnFuWZd3WoIUwxhgXppRSWpQxxthmu/PeI4XCkb4OFtJaa/3XhXPOeXFjjDHbNOfKJZZQONLXwWLigMNEKBw5aWDBcdqJUDhy0sATzfsyKzJy50c/8gZnHtx7C2cX7UYL/P42vC+cAAAAAA==) format("woff2");font-display:block}
+:root{color-scheme:light dark;--bg:light-dark(#f4eee2,#15130f);--paper:light-dark(#fbf8f1,#1e1b16);--ink:light-dark(#1d1a16,#efe8da);--muted:light-dark(#6f665a,#a89f90);--line:light-dark(#e3dac8,#332e26);--grid:light-dark(#efe2d6,#2c2520);--seal:light-dark(#c8402c,#e86a52);--indigo:light-dark(#3d4a86,#97a3e0);--teal:light-dark(#23807a,#5cc2b8);--ochre:light-dark(#a8761c,#e0b55a);--soft:light-dark(#efe7d7,#26221c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.sh{font-family:"Shibo";font-feature-settings:normal}
+a{color:var(--seal)}
+header.wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.kicker{font:500 13px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--seal);margin:0 0 10px}
+h1{font:700 clamp(34px,5vw,52px)/1.05 "Shippori Mincho",Georgia,serif;letter-spacing:-.02em;margin:0}
+h1 .sh{color:var(--seal);font-size:.85em;margin-left:.25em;font-weight:400}
+.lede{color:var(--muted);margin:.6em 0 0;max-width:62ch}
+.seal{border:2px solid var(--seal);color:var(--seal);border-radius:6px;padding:8px 12px;font:500 13px/1.3 "Zen Kaku Gothic New",sans-serif;text-align:right;white-space:nowrap;transform:rotate(-1.5deg)}
+.seal b{display:block;font-size:18px}
+
+/* the translator sheet */
+.sheet{margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -28px rgba(60,40,20,.35)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:12px clamp(14px,2.4vw,24px);border-bottom:1px solid var(--line)}
+.dir{display:flex;align-items:center;gap:6px}
+.lang{font:700 17px "Shippori Mincho",serif;padding:6px 4px;min-width:84px;text-align:center}
+.swap{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:transform .25s,border-color .15s}
+.swap:hover{border-color:var(--seal);color:var(--seal)}
+.swap.spin{transform:rotate(180deg)}
+.toggles{display:flex;gap:16px;flex-wrap:wrap}
+.tg{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);cursor:pointer;user-select:none}
+.tg input{appearance:none;width:38px;height:22px;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .15s;margin:0}
+.tg input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--paper);transition:left .15s;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.tg input:checked{background:var(--seal)}
+.tg input:checked::after{left:19px}
+.tg input:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.panes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.pane{padding:18px clamp(14px,2.4vw,26px) 18px;display:flex;flex-direction:column;gap:12px}
+.pane+.pane{border-left:1px solid var(--line)}
+.label{font:500 12px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+textarea{width:100%;min-height:190px;resize:vertical;font:500 21px/1.5 "Zen Kaku Gothic New",sans-serif;padding:0;border:0;background:transparent;color:var(--ink)}
+textarea:focus{outline:none}
+textarea::placeholder{color:var(--muted);opacity:.6}
+.examples{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 13px "Zen Kaku Gothic New",sans-serif;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--seal);color:var(--seal)}
+.out-pane{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px;background-position:-1px -1px}
+.result{font:700 clamp(24px,2.8vw,32px)/1.35 "Shippori Mincho",Georgia,serif;letter-spacing:-.005em;min-height:1.35em;overflow-wrap:anywhere}
+.result .unk{color:var(--seal);border-bottom:2px dotted var(--seal)}
+.result.empty{color:var(--muted);font-weight:500;opacity:.55}
+.shibo{font-family:"Shibo";font-size:clamp(40px,5.4vw,64px);line-height:1.35;color:var(--ink);overflow-wrap:anywhere;word-break:break-all;padding:4px 0 0}
+.shibo .plain{font:500 .4em "Zen Kaku Gothic New",sans-serif;color:var(--muted);vertical-align:middle;margin:0 .2em}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:500 14px "Zen Kaku Gothic New",sans-serif;min-height:38px;padding:0 14px;border-radius:10px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{filter:brightness(1.15)}.btn.ghost:hover{border-color:var(--ink)}
+.back{font-size:14.5px;color:var(--muted)}
+.back b{color:var(--ink);font-weight:500}
+.gloss{display:flex;flex-wrap:wrap;gap:6px 6px;align-items:flex-start}
+.w{display:flex;flex-direction:column;align-items:center;padding:5px 9px 4px;border-radius:9px;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--muted);cursor:help}
+.w b{font:700 16px/1.2 "Shippori Mincho",serif}
+.w i{font:400 11.5px/1.3 "Zen Kaku Gothic New",sans-serif;font-style:normal;color:var(--muted);white-space:nowrap}
+.w.subj{border-top-color:var(--indigo)}.w.subj b{color:var(--indigo)}
+.w.obj{border-top-color:var(--seal)}.w.obj b{color:var(--seal)}
+.w.verb{border-top-color:var(--teal)}.w.verb b{color:var(--teal)}
+.w.goal,.w.topic{border-top-color:var(--ochre)}.w.goal b,.w.topic b{color:var(--ochre)}
+.w.part{background:transparent;border-style:dashed;border-top-style:solid;border-top-color:var(--line)}
+.w.part b{color:var(--muted)}
+.w.unk{border-color:var(--seal);border-style:dotted}
+.br{flex-basis:100%;height:0}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.notes{display:grid;gap:6px;font-size:14px}
+.note{background:color-mix(in srgb,var(--ochre) 12%,var(--paper));border:1px solid color-mix(in srgb,var(--ochre) 35%,transparent);border-radius:10px;padding:8px 12px}
+.note.warn{background:color-mix(in srgb,var(--seal) 10%,var(--paper));border-color:color-mix(in srgb,var(--seal) 35%,transparent)}
+[hidden]{display:none!important}
+
+/* lower band */
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+h2{font:700 clamp(24px,3vw,30px)/1.15 "Shippori Mincho",Georgia,serif;letter-spacing:-.01em;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:15px}
+.search{width:100%;font:500 17px "Zen Kaku Gothic New",sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.search:focus{outline:none;border-color:var(--seal)}
+.dict{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-height:520px;overflow:auto}
+.dict li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:9px 12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}
+.dict .r{font:700 18px "Shippori Mincho",serif}
+.dict .m{color:var(--ink)}
+.dict .p{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.dict .s2{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}
+.dict .s2 .sh{font-size:28px;line-height:1;color:var(--ink)}
+.dict .empty{color:var(--muted);background:transparent;border-style:dashed;display:block}
+.cards{display:grid;gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card h3{margin:0 0 10px;font:700 18px "Shippori Mincho",serif}
+.card p{margin:0;font-size:14.5px;color:var(--muted)}
+.tpl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 10px;font:700 15px "Shippori Mincho",serif}
+.tpl span{padding:6px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.tpl .o{color:var(--seal)}.tpl .s{color:var(--indigo)}.tpl .v{color:var(--teal)}.tpl .p{color:var(--muted);border-style:dashed;background:transparent}
+.pref{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center}
+.pref div{background:var(--bg);border-radius:8px;padding:8px 4px}
+.pref b{display:block;font:700 18px "Shippori Mincho",serif;color:var(--seal)}
+.pref small{color:var(--muted);font-size:12px}
+footer{color:var(--muted);font-size:13px}
+footer code,.card code{font:12.5px ui-monospace,Menlo,monospace;color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:14px;z-index:5}
+@media(max-width:860px){.panes,.split{grid-template-columns:minmax(0,1fr)}.pane+.pane{border-left:0;border-top:1px solid var(--line)}textarea{min-height:120px}}
+@media(max-width:560px){.seal{display:none}.lang{min-width:0;font-size:15px}.out-pane{background-size:32px 32px}}
+</style>
+</head>
+<body>
+<div class="band">
+  <header class="wrap">
+    <div>
+      <p class="kicker">Ringa · English</p>
+      <h1>Translator <span class="sh" id="title-sh" aria-hidden="true"></span></h1>
+      <p class="lede">Type English to get Ringa, or Ringa to get English. Every result comes with a word-by-word breakdown, so you can see how the object, subject and verb line up, and you can show it in the Shibo script.</p>
+    </div>
+    <div class="seal"><b id="seal-n">—</b>dictionary words · OSV</div>
+  </header>
+
+  <section class="wrap sheet" aria-label="Translator">
+    <div class="bar">
+      <div class="dir">
+        <span class="lang" id="from-lang">English</span>
+        <button class="swap" id="swap" title="Swap languages" aria-label="Swap languages">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></svg>
+        </button>
+        <span class="lang" id="to-lang">Ringa</span>
+      </div>
+      <div class="toggles">
+        <label class="tg"><input type="checkbox" id="t-shibo" checked> Shibo script</label>
+        <label class="tg"><input type="checkbox" id="t-gloss" checked> Word by word</label>
+      </div>
+    </div>
+    <div class="panes">
+      <div class="pane">
+        <div class="label"><span id="in-label">English</span><button class="btn ghost" id="clear" style="min-height:30px;padding:0 10px;font-size:13px">Clear</button></div>
+        <textarea id="src" spellcheck="false" autocomplete="off" aria-label="Text to translate"></textarea>
+        <div class="examples" id="examples"></div>
+      </div>
+      <div class="pane out-pane" aria-live="polite">
+        <div class="label"><span id="out-label">Ringa</span></div>
+        <div class="result" id="result"></div>
+        <div class="shibo" id="shibo"></div>
+        <div class="actions" id="actions">
+          <button class="btn" id="copy">Copy</button>
+          <button class="btn ghost" id="copy-sh">Copy Shibo text</button>
+          <button class="btn ghost" id="share">Copy link</button>
+        </div>
+        <div class="back" id="back"></div>
+        <div class="gloss" id="gloss"></div>
+        <div class="legend" id="legend">
+          <span style="--c:var(--seal)">object · obu</span><span style="--c:var(--indigo)">subject · su</span><span style="--c:var(--teal)">verb</span><span style="--c:var(--ochre)">place · topic</span>
+        </div>
+        <div class="notes" id="notes"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="band" style="padding-top:0">
+  <div class="wrap split">
+    <section>
+      <h2>Dictionary</h2>
+      <p class="sub">Search in either language. Click a word to add it to the translator.</p>
+      <input class="search" id="q" type="search" placeholder="cat, kato, water, eat…" autocomplete="off" spellcheck="false" aria-label="Search the dictionary">
+      <ul class="dict" id="dict"></ul>
+    </section>
+    <aside class="cards">
+      <div class="card">
+        <h3>How a Ringa sentence is built</h3>
+        <div class="tpl"><span class="o">apo</span><span class="p">obu</span><span class="s">mi</span><span class="p">su</span><span class="v">eda</span></div>
+        <p>Object first, then the subject, then the verb. The particle <b>obu</b> marks the object and <b>su</b> marks the subject, so <i>Apo obu mi su eda</i> is "I eat an apple". Adjectives follow their noun (<i>kato suvato</i>, black cat). Prepositions and numbers come before it (<i>in-hausu</i>, at home; <i>tiri kato</i>, three cats).</p>
+      </div>
+      <div class="card">
+        <h3>Four prefixes, no conjugation</h3>
+        <div class="pref">
+          <div><b>zo-</b><small>past</small></div><div><b>zi-</b><small>future</small></div><div><b>nyu-</b><small>not</small></div><div><b>ju-</b><small>plural</small></div>
+        </div>
+        <p style="margin-top:10px"><i>nyu-zo-eda</i> → <b>nyuzoeda</b>, "did not eat". Questions end in <b>kue</b>; <b>po</b> makes anything polite.</p>
+      </div>
+      <div class="card">
+        <h3>What it can and can't do</h3>
+        <p>This is a rule-based translator built from the grammar and the dictionary in the repository, with no AI. It handles everyday sentences: statements, questions, commands, tense, negation, plurals, possession, "if", "because" and "but". Words that are not in the dictionary yet are marked in red, and names are kept as they are. Ringa doesn't mark "a" vs "the", so English output picks one.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div class="band" style="padding-top:0"><footer class="wrap">Ringa translator. The dictionary is read from <code>ringa/03-lexicon.md</code> by <code>tools/build_translator.py</code>; the grammar rules follow <code>ringa/02-grammar.md</code>. Shibo text uses the Shibo font (Private Use Area U+EE00–EEFF).</footer></div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const LEX = [{"r":"mama","p":"n","m":"mother, mom","e":"universal nursery word (Jakobson)","s":"People & family"},{"r":"papa","p":"n","m":"father, dad","e":"universal nursery word","s":"People & family"},{"r":"paren","p":"n","m":"parent (neutral)","e":"parent/pariente","s":"People & family"},{"r":"kindo","p":"n","m":"son","e":"German/Dutch Kind, international via kindergarten","s":"People & family"},{"r":"kinda","p":"n","m":"daughter","e":"German/Dutch Kind, international via kindergarten","s":"People & family"},{"r":"kindu","p":"n","m":"child (someone's offspring, or any young child; neutral)","e":"German/Dutch Kind, international via kindergarten","s":"People & family"},{"r":"burudo","p":"n","m":"brother","e":"brother, Bruder, broeder, bror, Slavic brat","s":"People & family"},{"r":"buruda","p":"n","m":"sister","e":"brother, Bruder, broeder, bror, Slavic brat","s":"People & family"},{"r":"burudu","p":"n","m":"sibling (neutral)","e":"brother, Bruder, broeder, bror, Slavic brat","s":"People & family"},{"r":"gurando","p":"n","m":"grandfather","e":"grand-, grandpa","s":"People & family"},{"r":"guranda","p":"n","m":"grandmother","e":"grand-, grandpa","s":"People & family"},{"r":"gurandu","p":"n","m":"grandparent (neutral)","e":"grand-, grandpa","s":"People & family"},{"r":"opa","p":"n","m":"grandpa (informal nursery word; breaks the -o/-a pattern, like *papa*)","e":"German/Dutch/Scandinavian Opa","s":"People & family"},{"r":"oma","p":"n","m":"grandma (informal nursery word)","e":"German/Dutch/Scandinavian Oma","s":"People & family"},{"r":"onko","p":"n","m":"uncle","e":"uncle, Onkel, oncle, onkel","s":"People & family"},{"r":"onka","p":"n","m":"aunt","e":"uncle, Onkel, oncle, onkel","s":"People & family"},{"r":"onku","p":"n","m":"aunt-or-uncle (neutral)","e":"uncle, Onkel, oncle, onkel","s":"People & family"},{"r":"patonu","p":"n","m":"partner, spouse (any gender; boyfriend, girlfriend, husband, wife)","e":"partner (same in English, German, Dutch, Scandinavian, Russian partnyor)","s":"People & family"},{"r":"babu","p":"n","m":"baby","e":"English baby","s":"People & family"},{"r":"peson","p":"n","m":"person","e":"person, Person, persoon, persona","s":"People & family"},{"r":"man","p":"n","m":"man","e":"man, Mann, man","s":"People & family"},{"r":"wuman","p":"n","m":"woman","e":"woman","s":"People & family"},{"r":"mi","p":"pron","m":"I, me","e":"mi/moi/me","s":"People & family"},{"r":"tu","p":"pron","m":"you (sg)","e":"tu/tú","s":"People & family"},{"r":"onu","p":"pron","m":"they (one person, neutral; the default)","e":"Slavic on/ona/ono, with the neutral -u (see 02-grammar §8.1)","s":"People & family"},{"r":"ono","p":"pron","m":"he","e":"Slavic on","s":"People & family"},{"r":"ona","p":"pron","m":"she","e":"Slavic ona","s":"People & family"},{"r":"eto","p":"pron","m":"it","e":"Russian eto \"it, this\"","s":"People & family"},{"r":"jumi","p":"pron","m":"we","e":"ju- + mi","s":"People & family"},{"r":"jutu","p":"pron","m":"you (pl)","e":"ju- + tu","s":"People & family"},{"r":"juonu","p":"pron","m":"they (pl, neutral; the default)","e":"ju- + onu","s":"People & family"},{"r":"juono","p":"pron","m":"they (all male / all female)","e":"ju- + ono / ona","s":"People & family"},{"r":"juona","p":"pron","m":"they (all male / all female)","e":"ju- + ono / ona","s":"People & family"},{"r":"furen","p":"n","m":"friend","e":"friend, Freund, vriend, frende","s":"People & family"},{"r":"famiya","p":"n","m":"family","e":"familia","s":"People & family"},{"r":"mesutoro","p":"n","m":"teacher","e":"maestro","s":"People & family"},{"r":"sutuden","p":"n","m":"student","e":"student (identical in English, German, Dutch, Scandinavian, Russian)","s":"People & family"},{"r":"dokuta","p":"n","m":"doctor","e":"doctor, Doktor, doktor","s":"People & family"},{"r":"noma","p":"n","m":"name","e":"nomen/nome","s":"People & family"},{"r":"hu","p":"int","m":"who","e":"who, wie, hvem","s":"People & family"},{"r":"kato","p":"n","m":"cat","e":"English cat, Spanish gato, Latin cattus","s":"Animals"},{"r":"hundo","p":"n","m":"dog","e":"Hund, hond, hund, English hound","s":"Animals"},{"r":"fogu","p":"n","m":"bird","e":"Vogel, vogel, fugl, English fowl","s":"Animals"},{"r":"fisu","p":"n","m":"fish","e":"fish, Fisch, vis, fisk","s":"Animals"},{"r":"kava","p":"n","m":"horse","e":"caballo/cavallo","s":"Animals"},{"r":"vaka","p":"n","m":"cow","e":"Spanish vaca","s":"Animals"},{"r":"poka","p":"n","m":"pig","e":"porc/porco","s":"Animals"},{"r":"baru","p":"n","m":"bear","e":"bear, Bär, beer, björn","s":"Animals"},{"r":"monki","p":"n","m":"monkey","e":"monkey","s":"Animals"},{"r":"ratu","p":"n","m":"mouse","e":"rat/ratto","s":"Animals"},{"r":"sepe","p":"n","m":"snake","e":"serpens","s":"Animals"},{"r":"totu","p":"n","m":"turtle","e":"tortuga","s":"Animals"},{"r":"fara","p":"n","m":"butterfly","e":"Italian farfalla","s":"Animals"},{"r":"bine","p":"n","m":"bee","e":"Biene, bij, bee, bi","s":"Animals"},{"r":"woru","p":"n","m":"wolf","e":"wolf, Wolf, ulv, Slavic volk","s":"Animals"},{"r":"rion","p":"n","m":"lion","e":"lion/leone (l→r)","s":"Animals"},{"r":"tiga","p":"n","m":"tiger","e":"tigre","s":"Animals"},{"r":"hipo","p":"n","m":"hippopotamus","e":"hippopotamo, truncated","s":"Animals"},{"r":"kanga","p":"n","m":"kangaroo","e":"kangaroo, truncated","s":"Animals"},{"r":"zebura","p":"n","m":"zebra","e":"international zebra","s":"Animals"},{"r":"panda","p":"n","m":"panda","e":"international panda","s":"Animals"},{"r":"erefa","p":"n","m":"elephant","e":"elefante","s":"Animals"},{"r":"kodi","p":"n","m":"crocodile","e":"krokodilo, truncated","s":"Animals"},{"r":"besha","p":"n","m":"animal, beast","e":"bestia (cluster busted)","s":"Animals"},{"r":"vata","p":"n","m":"water","e":"water, Wasser, Swedish vatten, Slavic voda","s":"Nature"},{"r":"soru","p":"n","m":"sun","e":"sol (l→r)","s":"Nature"},{"r":"runa","p":"n","m":"moon, month","e":"luna (l→r!)","s":"Nature"},{"r":"suta","p":"n","m":"star","e":"star/Stern/ster/stjerne","s":"Nature"},{"r":"sukai","p":"n","m":"sky","e":"sky (worldwide loanword)","s":"Nature"},{"r":"monta","p":"n","m":"mountain","e":"monte/montaña","s":"Nature"},{"r":"riva","p":"n","m":"river","e":"riva/river","s":"Nature"},{"r":"mare","p":"n","m":"sea","e":"mare/mar","s":"Nature"},{"r":"tere","p":"n","m":"tree","e":"tree, tre, trä, Slavic derevo","s":"Nature"},{"r":"furi","p":"n","m":"flower","e":"flor/fiore","s":"Nature"},{"r":"fore","p":"n","m":"forest","e":"forest/forêt/foresta","s":"Nature"},{"r":"suten","p":"n","m":"stone","e":"stone, Stein, steen, sten","s":"Nature"},{"r":"fuya","p":"n","m":"fire","e":"fire, Feuer, vuur","s":"Nature"},{"r":"dia","p":"n","m":"day","e":"día/diés","s":"Nature"},{"r":"nota","p":"n","m":"night","e":"night/Nacht/natt, Slavic noch', Spanish noche","s":"Nature"},{"r":"mogen","p":"n","m":"morning","e":"morning, Morgen, morgen","s":"Nature"},{"r":"aben","p":"n","m":"evening","e":"Abend, avond, aften","s":"Nature"},{"r":"regen","p":"n","m":"rain","e":"Regen, regen, regn, rain","s":"Nature"},{"r":"sunegu","p":"n","m":"snow","e":"snow, Schnee, sneeuw, snø, Slavic sneg","s":"Nature"},{"r":"vindo","p":"n","m":"wind","e":"wind, Wind, vind","s":"Nature"},{"r":"vesuna","p":"n","m":"spring (season)","e":"Slavic vesna (same root as Latin ver)","s":"Nature"},{"r":"soma","p":"n","m":"summer","e":"summer, Sommer, zomer, sommar","s":"Nature"},{"r":"oton","p":"n","m":"autumn","e":"otoño","s":"Nature"},{"r":"vinta","p":"n","m":"winter","e":"winter, Winter, vinter","s":"Nature"},{"r":"weruto","p":"n","m":"world","e":"world, Welt, wereld","s":"Nature"},{"r":"nashon","p":"n","m":"country","e":"nation/nación","s":"Nature"},{"r":"sutado","p":"n","m":"city","e":"Stadt, stad, stad","s":"Nature"},{"r":"dorupu","p":"n","m":"town, village","e":"Dorf, dorp, English -thorpe","s":"Nature"},{"r":"ruta","p":"n","m":"road","e":"ruta/route","s":"Nature"},{"r":"wea","p":"int","m":"where","e":"where, waar, wo, hvor","s":"Nature"},{"r":"hau","p":"int","m":"how","e":"how, hoe, hur","s":"Nature"},{"r":"wato","p":"int","m":"what, which","e":"what, was, wat, hvad","s":"Nature"},{"r":"pan","p":"n","m":"bread","e":"pan/pane/pão (pan-European; cf. Japanese pan — which borrowed it from the same source)","s":"Food & drink"},{"r":"rizu","p":"n","m":"rice","e":"riso/rice","s":"Food & drink"},{"r":"kafe","p":"n","m":"coffee; cafe","e":"international cafe/kahve","s":"Food & drink"},{"r":"cha","p":"n","m":"tea","e":"international cha/chai (the cha side of the world tea split)","s":"Food & drink"},{"r":"meruku","p":"n","m":"milk","e":"milk, Milch, melk, mjölk, Slavic moloko","s":"Food & drink"},{"r":"jusu","p":"n","m":"juice","e":"jus/juice","s":"Food & drink"},{"r":"egu","p":"n","m":"egg","e":"egg, Ei, ei, ägg","s":"Food & drink"},{"r":"mito","p":"n","m":"meat","e":"meat, Slavic myaso","s":"Food & drink"},{"r":"furuto","p":"n","m":"fruit","e":"fruit, Frucht, vrucht, frukt, Russian frukt","s":"Food & drink"},{"r":"apo","p":"n","m":"apple","e":"apple/apfel","s":"Food & drink"},{"r":"banana","p":"n","m":"banana","e":"international banana","s":"Food & drink"},{"r":"anana","p":"n","m":"pineapple","e":"international ananas (final s dropped)","s":"Food & drink"},{"r":"orani","p":"n","m":"orange","e":"orange","s":"Food & drink"},{"r":"gurepu","p":"n","m":"grape","e":"grape","s":"Food & drink"},{"r":"beri","p":"n","m":"berry, strawberry","e":"berry, Beere, bes, bær","s":"Food & drink"},{"r":"remon","p":"n","m":"lemon","e":"limone (l→r!)","s":"Food & drink"},{"r":"choko","p":"n","m":"chocolate","e":"international chocolate","s":"Food & drink"},{"r":"piza","p":"n","m":"pizza","e":"international pizza","s":"Food & drink"},{"r":"sarata","p":"n","m":"salad","e":"salata/salad","s":"Food & drink"},{"r":"suka","p":"n","m":"sugar","e":"sucre/zucker","s":"Food & drink"},{"r":"sara","p":"n","m":"salt","e":"sal/sale","s":"Food & drink"},{"r":"vina","p":"n","m":"wine, alcohol","e":"vino/vin/wine","s":"Food & drink"},{"r":"eda","p":"v","m":"eat","e":"Russian eda \"food\", eat/essen/eten","s":"Food & drink"},{"r":"dirinka","p":"v","m":"drink","e":"drink, trinken, drinken, dricka","s":"Food & drink"},{"r":"koke","p":"v","m":"cook","e":"cook, kochen, koken, koka","s":"Food & drink"},{"r":"gusuta","p":"adj","m":"delicious","e":"gusto/gustoso","s":"Food & drink"},{"r":"yaka","p":"adj","m":"gross, bad-tasting","e":"English yuck","s":"Food & drink"},{"r":"oko","p":"n","m":"eye","e":"Slavic oko, Auge, oog, øye","s":"Body & health"},{"r":"ore","p":"n","m":"ear","e":"ear/Ohr/oor/øre","s":"Body & health"},{"r":"naso","p":"n","m":"nose","e":"nose/Nase/neus, Slavic nos","s":"Body & health"},{"r":"mun","p":"n","m":"mouth","e":"Mund, mond, munn, mouth","s":"Body & health"},{"r":"hando","p":"n","m":"hand","e":"hand, Hand, hand, hånd","s":"Body & health"},{"r":"futo","p":"n","m":"foot","e":"foot, Fuß, voet, fot","s":"Body & health"},{"r":"kapo","p":"n","m":"head","e":"Kopf/kop, Latin caput","s":"Body & health"},{"r":"harutsu","p":"n","m":"heart","e":"heart, Herz, hart, hjärta","s":"Body & health"},{"r":"hea","p":"n","m":"hair","e":"hair, Haar, haar, hår","s":"Body & health"},{"r":"denta","p":"n","m":"tooth","e":"dente","s":"Body & health"},{"r":"koropu","p":"n","m":"body","e":"Körper, Swedish kropp, Latin corpus","s":"Body & health"},{"r":"sunda","p":"adj","m":"healthy","e":"gesund, gezond, sund, English sound","s":"Body & health"},{"r":"siku","p":"adj","m":"sick, hurt","e":"sick, ziek, syk, siech","s":"Body & health"},{"r":"faruma","p":"n","m":"medicine","e":"pharma/pharmacie","s":"Body & health"},{"r":"doma","p":"v","m":"sleep","e":"dormir/dormire","s":"Body & health"},{"r":"veka","p":"v","m":"wake up","e":"wake/wecken/wekken/vekke","s":"Body & health"},{"r":"doromu","p":"n","m":"dream","e":"dream, Traum, droom, drøm","s":"Body & health"},{"r":"fati","p":"adj","m":"tired","e":"fatigue/fático","s":"Body & health"},{"r":"mori","p":"v","m":"die","e":"mori/mourir","s":"Body & health"},{"r":"viva","p":"v","m":"live","e":"vivere","s":"Body & health"},{"r":"hausu","p":"n","m":"house, home","e":"house, Haus, huis, hus","s":"Home & things"},{"r":"doa","p":"n","m":"door","e":"door, Tür, deur, dør, Slavic dver'","s":"Home & things"},{"r":"fene","p":"n","m":"window","e":"fenestra/fenêtre","s":"Home & things"},{"r":"tabu","p":"n","m":"table","e":"tabula/table","s":"Home & things"},{"r":"foruka","p":"n","m":"fork","e":"fork/forchetta (l→r)","s":"Home & things"},{"r":"sutoru","p":"n","m":"chair","e":"Stuhl, stoel, stol, Slavic stul, English stool","s":"Home & things"},{"r":"beto","p":"n","m":"bed","e":"bed, Bett, bed, bädd","s":"Home & things"},{"r":"kave","p":"n","m":"key","e":"chave/clave","s":"Home & things"},{"r":"rumo","p":"n","m":"light (noun)","e":"lume/lumen (l→r!)","s":"Home & things"},{"r":"eretiri","p":"n","m":"electricity","e":"electric (l→r, clusters split with i)","s":"Home & things"},{"r":"kuro","p":"n","m":"clock, watch","e":"clock","s":"Home & things"},{"r":"bagu","p":"n","m":"bag","e":"bag","s":"Home & things"},{"r":"buku","p":"n","m":"book","e":"book, Buch, boek, bok, Malay/Indonesian buku","s":"Home & things"},{"r":"pape","p":"n","m":"paper","e":"papel/papier","s":"Home & things"},{"r":"pen","p":"n","m":"pen","e":"pen/penna","s":"Home & things"},{"r":"mone","p":"n","m":"money","e":"moneta","s":"Home & things"},{"r":"vesuti","p":"n","m":"clothes","e":"vestido/vestir","s":"Home & things"},{"r":"shato","p":"n","m":"shirt","e":"shirt, skjorte","s":"Home & things"},{"r":"shu","p":"n","m":"shoes","e":"shoe, Schuh, schoen, sko","s":"Home & things"},{"r":"gogu","p":"n","m":"glasses","e":"goggles","s":"Home & things"},{"r":"takusi","p":"n","m":"taxi","e":"international taxi (grid-adapted)","s":"Travel & modern world"},{"r":"hotere","p":"n","m":"hotel","e":"hotel (l→r, final vowel added)","s":"Travel & modern world"},{"r":"otobu","p":"n","m":"bus","e":"bus (+u)","s":"Travel & modern world"},{"r":"vagon","p":"n","m":"train","e":"vagón/wagon","s":"Travel & modern world"},{"r":"avion","p":"n","m":"airplane","e":"avión","s":"Travel & modern world"},{"r":"boto","p":"n","m":"boat, ship","e":"boat, Boot, boot, båt","s":"Travel & modern world"},{"r":"auto","p":"n","m":"car","e":"auto/carro","s":"Travel & modern world"},{"r":"pasupo","p":"n","m":"passport","e":"passport, truncated","s":"Travel & modern world"},{"r":"banka","p":"n","m":"bank","e":"banca","s":"Travel & modern world"},{"r":"posuto","p":"n","m":"post office, mail","e":"post","s":"Travel & modern world"},{"r":"terefon","p":"n","m":"telephone","e":"telefon (l→r)","s":"Travel & modern world"},{"r":"intane","p":"n","m":"internet","e":"internet (final t dropped)","s":"Travel & modern world"},{"r":"wifi","p":"n","m":"wifi","e":"international wifi","s":"Travel & modern world"},{"r":"kamera","p":"n","m":"camera","e":"camera","s":"Travel & modern world"},{"r":"tivi","p":"n","m":"television","e":"TV","s":"Travel & modern world"},{"r":"radio","p":"n","m":"radio","e":"radio","s":"Travel & modern world"},{"r":"konpi","p":"n","m":"computer","e":"computer (truncated)","s":"Travel & modern world"},{"r":"gazeta","p":"n","m":"newspaper","e":"Italian/Greek gazeta","s":"Travel & modern world"},{"r":"metoro","p":"n","m":"subway","e":"metro (cluster split with o)","s":"Travel & modern world"},{"r":"paruku","p":"n","m":"park","e":"park","s":"Travel & modern world"},{"r":"muzika","p":"n","m":"music","e":"música (the sc→sh filter!)","s":"Travel & modern world"},{"r":"gurashi","p":"interj","m":"thanks","e":"Spanish gracias (grid-adapted)","s":"Travel & modern world"},{"r":"veda","p":"v","m":"see","e":"ver/videre","s":"Verbs"},{"r":"hore","p":"v","m":"hear, listen","e":"hören, horen, høre, hear","s":"Verbs"},{"r":"taruku","p":"v","m":"speak","e":"talk, Swedish tala, Dutch taal","s":"Verbs"},{"r":"sage","p":"v","m":"say","e":"sagen, zeggen, say, sige","s":"Verbs"},{"r":"va","p":"v","m":"go","e":"va/vas","s":"Verbs"},{"r":"komen","p":"v","m":"come","e":"kommen, komen, komme, come","s":"Verbs"},{"r":"maka","p":"v","m":"do, make","e":"machen, maken, make","s":"Verbs"},{"r":"esuta","p":"v","m":"exist, be (located)","e":"Russian est' \"there is\", ist, est","s":"Verbs"},{"r":"verude","p":"v","m":"become","e":"werden, worden, varda","s":"Verbs"},{"r":"gibu","p":"v","m":"give","e":"give, geben, geven, gi","s":"Verbs"},{"r":"taku","p":"v","m":"take","e":"take, Scandinavian ta, taka","s":"Verbs"},{"r":"gurabu","p":"v","m":"grab, seize","e":"grab, Dutch grabbelen, grip","s":"Verbs"},{"r":"habe","p":"v","m":"have","e":"haben, hebben, have","s":"Verbs"},{"r":"sutan","p":"v","m":"stand, rise","e":"levantar/lever","s":"Verbs"},{"r":"sitsu","p":"v","m":"sit","e":"sitzen, sit, zitten, sitte, Slavic sidet'","s":"Verbs"},{"r":"rija","p":"v","m":"ride (a vehicle, a horse)","e":"ride/reiten","s":"Verbs"},{"r":"wanda","p":"v","m":"walk","e":"wander, wandern, wandelen, vandre","s":"Verbs"},{"r":"ran","p":"v","m":"run","e":"run, rennen, renne","s":"Verbs"},{"r":"furai","p":"v","m":"fly","e":"fly, fliegen, vliegen, flyga","s":"Verbs"},{"r":"suimu","p":"v","m":"swim","e":"swim, schwimmen, zwemmen, svømme","s":"Verbs"},{"r":"kuraimu","p":"v","m":"climb","e":"climb, klimmen, klimmen","s":"Verbs"},{"r":"daun","p":"v","m":"descend, go down","e":"down, daunen","s":"Verbs"},{"r":"intora","p":"v","m":"enter","e":"entrare/intrar","s":"Verbs"},{"r":"ekuso","p":"v","m":"exit","e":"exire/exodus","s":"Verbs"},{"r":"pusha","p":"v","m":"push","e":"premer/press","s":"Verbs"},{"r":"puru","p":"v","m":"pull","e":"pull","s":"Verbs"},{"r":"kupa","p":"v","m":"buy","e":"kaufen/kopen/köpa, Slavic kupit'","s":"Verbs"},{"r":"seru","p":"v","m":"sell","e":"sell, selge, sälja","s":"Verbs"},{"r":"bureku","p":"v","m":"break","e":"break, brechen, breken, brekke","s":"Verbs"},{"r":"repara","p":"v","m":"fix, repair","e":"reparar","s":"Verbs"},{"r":"rese","p":"v","m":"read","e":"lesen, lezen, lese, läsa","s":"Verbs"},{"r":"shibo","p":"v","m":"write","e":"schreiben/schrijven/skrive, scribo (the sk→sh filter!)","s":"Verbs"},{"r":"apuna","p":"v","m":"learn","e":"aprender","s":"Verbs"},{"r":"dosa","p":"v","m":"teach","e":"docere/dose","s":"Verbs"},{"r":"supiru","p":"v","m":"play","e":"spielen, spelen, spille","s":"Verbs"},{"r":"roba","p":"v","m":"work","e":"Slavic rabota \"work\" (cf. robot)","s":"Verbs"},{"r":"veka","p":"v","m":"wake","e":"wake/wecken/wekken/vekke","s":"Verbs"},{"r":"rafu","p":"v","m":"laugh","e":"laugh, lachen","s":"Verbs"},{"r":"pura","p":"v","m":"cry","e":"Slavic plakat' \"cry\", plorar","s":"Verbs"},{"r":"singa","p":"v","m":"sing","e":"sing, singen, zingen, synge","s":"Verbs"},{"r":"dansa","p":"v","m":"dance","e":"danza","s":"Verbs"},{"r":"denke","p":"v","m":"think","e":"denken, denken, tenke, think","s":"Verbs"},{"r":"kena","p":"v","m":"know","e":"kennen, kenne, know, Slavic znat'","s":"Verbs"},{"r":"kapi","p":"v","m":"understand","e":"capire/capisci","s":"Verbs"},{"r":"fageta","p":"v","m":"forget","e":"forget, vergessen, vergeten","s":"Verbs"},{"r":"kereda","p":"v","m":"believe","e":"credere","s":"Verbs"},{"r":"ribu","p":"v","m":"love","e":"lieben, love, Slavic lyubit'","s":"Verbs"},{"r":"raiku","p":"v","m":"like, please","e":"like, lijken","s":"Verbs"},{"r":"hasa","p":"v","m":"hate, dislike","e":"hate, hassen, haten, hata","s":"Verbs"},{"r":"vori","p":"v","m":"want","e":"wollen/willen, Swedish vilja, Latin volo","s":"Verbs"},{"r":"nida","p":"v","m":"need","e":"need, nodig, nöd","s":"Verbs"},{"r":"kan","p":"v","m":"can, be able","e":"can, kann, kan, kunnen","s":"Verbs"},{"r":"muse","p":"v","m":"must","e":"must, müssen, moeten, måste","s":"Verbs"},{"r":"herupu","p":"v","m":"help","e":"help, helfen, helpen, hjälpa","s":"Verbs"},{"r":"venta","p":"v","m":"wait","e":"Swedish vänta, vente, wait, warten","s":"Verbs"},{"r":"open","p":"v","m":"open","e":"open, öffnen, open, åpne","s":"Verbs"},{"r":"shuda","p":"v","m":"close, shut","e":"shut","s":"Verbs"},{"r":"win","p":"v","m":"win","e":"win, gewinnen, winnen, vinne","s":"Verbs"},{"r":"ruzu","p":"v","m":"lose","e":"lose, verlieren, verliezen, los","s":"Verbs"},{"r":"furaga","p":"v","m":"request, ask for","e":"fragen, vragen, fråga","s":"Verbs"},{"r":"fare","p":"v","m":"fall (rain etc.)","e":"fall, fallen, vallen, falle","s":"Verbs"},{"r":"radia","p":"v","m":"shine","e":"brillar/briller","s":"Verbs"},{"r":"difera","p":"v","m":"differ, be wrong","e":"diferir/differ","s":"Verbs"},{"r":"un","p":"num","m":"1","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"du","p":"num","m":"2","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"tiri","p":"num","m":"3","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"fia","p":"num","m":"4","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"fifu","p":"num","m":"5","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"se","p":"num","m":"6","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"sete","p":"num","m":"7","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"oto","p":"num","m":"8","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"nove","p":"num","m":"9","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"deka","p":"num","m":"10","e":"the numerals Germanic, Romance and Slavic share (one/un, two/duo/dva, three/tri, six/sechs/shest, seven/sieben/sem, eight/acht/otto, nine/neun/nove, ten/deka), with four/vier and five/fünf/vijf from the Germanic side (grid-adapted)","s":"Time & numbers"},{"r":"sento","p":"num","m":"100","e":"cento/cent","s":"Time & numbers"},{"r":"kiro","p":"num","m":"1000","e":"kilo/chili-","s":"Time & numbers"},{"r":"purima","p":"adj","m":"first, best","e":"prima/primo","s":"Time & numbers"},{"r":"nun","p":"adv","m":"now","e":"German nun, Dutch nu, now","s":"Time & numbers"},{"r":"hoite","p":"adv","m":"today","e":"heute, heden, today","s":"Time & numbers"},{"r":"gesuta","p":"adv","m":"yesterday","e":"gestern, gisteren, yester-","s":"Time & numbers"},{"r":"tumoro","p":"adv","m":"tomorrow","e":"tomorrow, morgen","s":"Time & numbers"},{"r":"wiku","p":"n","m":"week","e":"week, Woche, week, vecka","s":"Time & numbers"},{"r":"runa","p":"n","m":"month","e":"luna (moon-month, calque)","s":"Time & numbers"},{"r":"anyo","p":"n","m":"year","e":"año/anno","s":"Time & numbers"},{"r":"tenpo","p":"n","m":"time","e":"tempo (cluster busted)","s":"Time & numbers"},{"r":"ora","p":"n","m":"hour","e":"hour/Uhr/uur, hora","s":"Time & numbers"},{"r":"wen","p":"int","m":"when","e":"when, wann, wanneer","s":"Time & numbers"},{"r":"wa","p":"int","m":"why","e":"waarom, warum, why (clipped)","s":"Time & numbers"},{"r":"aga","p":"conj","m":"if (ends its clause)","e":"Hindi/Urdu/Persian agar, Turkish eğer, Kazakh eger","s":"Time & numbers"},{"r":"pusu","p":"adv","m":"more","e":"plus/più","s":"Time & numbers"},{"r":"masima","p":"adv","m":"most","e":"máximo","s":"Time & numbers"},{"r":"roto","p":"adj","m":"red","e":"","s":"Qualities"},{"r":"vaito","p":"adj","m":"white","e":"","s":"Qualities"},{"r":"suvato","p":"adj","m":"black","e":"","s":"Qualities"},{"r":"burau","p":"adj","m":"blue","e":"","s":"Qualities"},{"r":"gurun","p":"adj","m":"green","e":"","s":"Qualities"},{"r":"yero","p":"adj","m":"yellow","e":"","s":"Qualities"},{"r":"buran","p":"adj","m":"brown","e":"","s":"Qualities"},{"r":"viora","p":"adj","m":"purple","e":"","s":"Qualities"},{"r":"donka","p":"adj","m":"dark","e":"","s":"Qualities"},{"r":"kura","p":"adj","m":"bright/clear","e":"","s":"Qualities"},{"r":"guroto","p":"adj","m":"big","e":"","s":"Qualities"},{"r":"piti","p":"adj","m":"small","e":"","s":"Qualities"},{"r":"rongo","p":"adj","m":"long","e":"","s":"Qualities"},{"r":"kuta","p":"adj","m":"short","e":"","s":"Qualities"},{"r":"peza","p":"adj","m":"heavy","e":"","s":"Qualities"},{"r":"reti","p":"adj","m":"light-weight","e":"","s":"Qualities"},{"r":"heisu","p":"adj","m":"hot","e":"","s":"Qualities"},{"r":"korudo","p":"adj","m":"cold","e":"","s":"Qualities"},{"r":"varumu","p":"adj","m":"warm","e":"","s":"Qualities"},{"r":"gudo","p":"adj","m":"good","e":"","s":"Qualities"},{"r":"bado","p":"adj","m":"bad","e":"","s":"Qualities"},{"r":"yaka","p":"adj","m":"gross","e":"","s":"Qualities"},{"r":"bera","p":"adj","m":"beautiful","e":"","s":"Qualities"},{"r":"aguri","p":"adj","m":"ugly","e":"","s":"Qualities"},{"r":"rein","p":"adj","m":"clean","e":"","s":"Qualities"},{"r":"muka","p":"adj","m":"dirty","e":"","s":"Qualities"},{"r":"izi","p":"adj","m":"easy","e":"","s":"Qualities"},{"r":"difi","p":"adj","m":"difficult","e":"","s":"Qualities"},{"r":"sinpe","p":"adj","m":"simple/plain","e":"","s":"Qualities"},{"r":"dure","p":"adj","m":"expensive","e":"","s":"Qualities"},{"r":"chipu","p":"adj","m":"cheap","e":"","s":"Qualities"},{"r":"rapa","p":"adj","m":"fast","e":"","s":"Qualities"},{"r":"suro","p":"adj","m":"slow","e":"","s":"Qualities"},{"r":"sutaku","p":"adj","m":"strong","e":"","s":"Qualities"},{"r":"debi","p":"adj","m":"weak","e":"","s":"Qualities"},{"r":"nova","p":"adj","m":"new","e":"","s":"Qualities"},{"r":"aruto","p":"adj","m":"old","e":"","s":"Qualities"},{"r":"samu","p":"adj","m":"same","e":"","s":"Qualities"},{"r":"varia","p":"adj","m":"different","e":"","s":"Qualities"},{"r":"hapi","p":"adj","m":"happy","e":"","s":"Qualities"},{"r":"sadu","p":"adj","m":"sad","e":"","s":"Qualities"},{"r":"amusa","p":"adj","m":"fun","e":"","s":"Qualities"},{"r":"tima","p":"adj","m":"scared","e":"","s":"Qualities"},{"r":"ira","p":"adj","m":"angry","e":"","s":"Qualities"},{"r":"sira","p":"adj","m":"quiet","e":"","s":"Qualities"},{"r":"rauto","p":"adj","m":"noisy","e":"","s":"Qualities"},{"r":"kuti","p":"adj","m":"cute","e":"","s":"Qualities"},{"r":"rika","p":"adj","m":"rich","e":"","s":"Qualities"},{"r":"pora","p":"adj","m":"poor","e":"","s":"Qualities"},{"r":"foru","p":"adj","m":"full","e":"","s":"Qualities"},{"r":"vaki","p":"adj","m":"empty","e":"","s":"Qualities"},{"r":"subera","p":"adj","m":"wonderful","e":"","s":"Qualities"},{"r":"wato","p":"gram","m":"what/which","e":"","s":"Grammar words"},{"r":"dito","p":"gram","m":"this","e":"","s":"Grammar words"},{"r":"dato","p":"gram","m":"that","e":"","s":"Grammar words"},{"r":"e","p":"gram","m":"and","e":"","s":"Grammar words"},{"r":"o","p":"gram","m":"or","e":"","s":"Grammar words"},{"r":"aba","p":"gram","m":"but","e":"","s":"Grammar words"},{"r":"kauza","p":"gram","m":"because","e":"","s":"Grammar words"},{"r":"aga","p":"gram","m":"if","e":"","s":"Grammar words"},{"r":"difera","p":"gram","m":"differ","e":"","s":"Grammar words"},{"r":"hayo","p":"gram","m":"hello","e":"","s":"Grammar words"},{"r":"chao","p":"gram","m":"bye","e":"","s":"Grammar words"},{"r":"verukon","p":"gram","m":"welcome","e":"","s":"Grammar words"},{"r":"sori","p":"gram","m":"sorry","e":"","s":"Grammar words"},{"r":"aa","p":"gram","m":"ah","e":"","s":"Grammar words"},{"r":"vau","p":"gram","m":"wow","e":"","s":"Grammar words"}];
+// Ringa <-> English translation engine. Pure functions, no DOM.
+// tools/build_translator.py inlines this file into docs/translator.html.
+// Grammar source: ringa/02-grammar.md. Dictionary: ringa/03-lexicon.md (passed in as LEX).
+function makeRinga(LEX) {
+'use strict';
+
+// ------------------------------------------------------------------ grammar words
+// Particles, prepositions and other closed-class words, with their English role.
+const FUNC = {
+  su: { p: 'part', g: 'SUBJ', m: 'subject marker' },
+  obu: { p: 'part', g: 'OBJ', m: 'object marker' },
+  tema: { p: 'part', g: 'TOPIC', m: 'topic marker' },
+  de: { p: 'part', g: 'of', m: 'of (possessed de possessor)' },
+  go: { p: 'part', g: 'to', m: 'to, toward' },
+  bi: { p: 'part', g: 'with/at', m: 'at, by means of' },
+  kue: { p: 'part', g: '?', m: 'question marker' },
+  anka: { p: 'part', g: 'also', m: 'also, too' },
+  e: { p: 'conj', g: 'and', m: 'and' },
+  ya: { p: 'part', g: 'yes/right?', m: 'yes; at the end: right?' },
+  nei: { p: 'interj', g: 'no', m: 'no' },
+  po: { p: 'part', g: 'please', m: 'please (politeness)' },
+  o: { p: 'conj', g: 'or', m: 'or' },
+  aba: { p: 'conj', g: 'but', m: 'but' },
+  kauza: { p: 'conj', g: 'because', m: 'because (ends its clause)' },
+  aga: { p: 'conj', g: 'if', m: 'if (ends its clause)' },
+  dan: { p: 'conj', g: 'than', m: 'than' },
+  pusu: { p: 'adv', g: 'more', m: 'more' },
+  masima: { p: 'adv', g: 'most', m: 'most' },
+  poru: { p: 'prep', g: 'for', m: 'for' },
+  kontora: { p: 'prep', g: 'against', m: 'against' },
+  minu: { p: 'prep', g: 'without', m: 'without' },
+  bifo: { p: 'prep', g: 'before', m: 'before' },
+  posu: { p: 'prep', g: 'after', m: 'after' },
+  supura: { p: 'prep', g: 'above', m: 'above, on' },
+  subu: { p: 'prep', g: 'under', m: 'under' },
+  toran: { p: 'prep', g: 'through', m: 'through' },
+  intera: { p: 'prep', g: 'between', m: 'between' },
+  dito: { p: 'dem', g: 'this', m: 'this' },
+  dato: { p: 'dem', g: 'that', m: 'that' },
+};
+const PREP_R = Object.keys(FUNC).filter(k => FUNC[k].p === 'prep');
+const NUM_EN = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+const NUM_R = ['', 'un', 'du', 'tiri', 'fia', 'fifu', 'se', 'sete', 'oto', 'nove', 'deka'];
+
+// ------------------------------------------------------------------ dictionary indexes
+const byRinga = {};          // ringa word -> [entry]
+const byEnglish = {};        // english sense -> [{r, p, rank}]
+function senses(m) {
+  return m.replace(/\([^)]*\)/g, '').split(/[,;\/]| or /).map(s => s.trim().toLowerCase().replace(/^to /, ''))
+    .filter(Boolean);
+}
+for (const e of LEX) {
+  (byRinga[e.r] = byRinga[e.r] || []).push(e);
+  if (e.p === 'num') continue;
+  senses(e.m).forEach((s, k) => {
+    (byEnglish[s] = byEnglish[s] || []).push({ r: e.r, p: e.p === 'adj/v' ? 'adj' : e.p, rank: k });
+  });
+}
+for (const [r, f] of Object.entries(FUNC)) if (!byRinga[r]) byRinga[r] = [{ r, p: f.p, m: f.m, e: '', s: 'Grammar words' }];
+// English words the dictionary spells differently, or that have one clear Ringa choice
+const EN_EXTRA = {
+  mom: 'mama', mum: 'mama', dad: 'papa', kid: 'kindu', boyfriend: 'patonu', girlfriend: 'patonu',
+  husband: 'patonu', wife: 'patonu', people: 'peson', grandma: 'oma', grandpa: 'opa', home: 'hausu',
+  love: 'ribu', hello: 'hayo', hi: 'hayo', hey: 'hayo', goodbye: 'chao', bye: 'chao', thanks: 'gurashi',
+  sorry: 'sori', welcome: 'verukon', wow: 'vau', ah: 'aa', phone: 'terefon', tv: 'tivi', plane: 'avion',
+  ship: 'boto', street: 'ruta', town: 'dorupu', village: 'dorupu', listen: 'hore', talk: 'taruku',
+  shut: 'shuda', close: 'shuda', look: 'veda', watch: 'veda', fix: 'repara', ask: 'furaga', best: 'purima',
+  first: 'purima', ill: 'siku', hurt: 'siku', nice: 'gudo', great: 'subera', big: 'guroto', large: 'guroto',
+  little: 'piti', tiny: 'piti', hard: 'difi', beast: 'besha', strawberry: 'beri', alcohol: 'vina',
+  liquor: 'vina', drive: 'rija', learn: 'apuna', study: 'apuna', glad: 'hapi', afraid: 'tima', mad: 'ira',
+  loud: 'rauto', pretty: 'bera', lovely: 'bera', silent: 'sira', light: null,
+};
+function enLookup(w) {
+  const list = (byEnglish[w] || []).slice();
+  if (EN_EXTRA[w] && !list.some(x => x.r === EN_EXTRA[w])) {
+    const e = byRinga[EN_EXTRA[w]];
+    if (e) list.unshift({ r: EN_EXTRA[w], p: e[0].p, rank: -1 });
+  }
+  return list.sort((a, b) => a.rank - b.rank);
+}
+function gloss1(r) {             // the first English sense of a Ringa word
+  if (FUNC[r]) return FUNC[r].g;
+  const e = byRinga[r];
+  if (!e) return null;
+  if (e[0].p === 'num') return NUM_WORD(+e[0].m);
+  return senses(e[0].m)[0] || e[0].m;
+}
+function NUM_WORD(n) { return n <= 10 ? NUM_EN[n] : n === 100 ? 'hundred' : n === 1000 ? 'thousand' : String(n); }
+
+// ------------------------------------------------------------------ English morphology
+const IRR = {   // base: [past, participle]
+  be: ['was', 'been'], eat: ['ate', 'eaten'], see: ['saw', 'seen'], go: ['went', 'gone'], come: ['came', 'come'],
+  drink: ['drank', 'drunk'], give: ['gave', 'given'], take: ['took', 'taken'], have: ['had', 'had'],
+  make: ['made', 'made'], do: ['did', 'done'], say: ['said', 'said'], speak: ['spoke', 'spoken'],
+  sit: ['sat', 'sat'], stand: ['stood', 'stood'], ride: ['rode', 'ridden'], run: ['ran', 'run'],
+  fly: ['flew', 'flown'], swim: ['swam', 'swum'], buy: ['bought', 'bought'], sell: ['sold', 'sold'],
+  break: ['broke', 'broken'], read: ['read', 'read'], write: ['wrote', 'written'], teach: ['taught', 'taught'],
+  sleep: ['slept', 'slept'], think: ['thought', 'thought'], know: ['knew', 'known'],
+  understand: ['understood', 'understood'], forget: ['forgot', 'forgotten'], lose: ['lost', 'lost'],
+  win: ['won', 'won'], fall: ['fell', 'fallen'], shine: ['shone', 'shone'], sing: ['sang', 'sung'],
+  become: ['became', 'become'], hear: ['heard', 'heard'], wake: ['woke', 'woken'], shut: ['shut', 'shut'],
+  rise: ['rose', 'risen'], drive: ['drove', 'driven'], feel: ['felt', 'felt'], find: ['found', 'found'],
+  get: ['got', 'gotten'], tell: ['told', 'told'], bring: ['brought', 'brought'], meet: ['met', 'met'],
+  leave: ['left', 'left'], put: ['put', 'put'], seek: ['sought', 'sought'], seize: ['seized', 'seized'],
+  can: ['could', 'could'], hurt: ['hurt', 'hurt'], let: ['let', 'let'],
+};
+const PAST2BASE = {}, PART2BASE = {};
+for (const [b, [p, pp]] of Object.entries(IRR)) { PAST2BASE[p] = b; PART2BASE[pp] = b; }
+const IRR_PL = { children: 'child', people: 'person', men: 'man', women: 'woman', mice: 'mouse', feet: 'foot',
+  teeth: 'tooth', kids: 'kid', fish: 'fish', sheep: 'sheep' };
+const PL_IRR = { child: 'children', person: 'people', man: 'men', woman: 'women', mouse: 'mice', foot: 'feet',
+  tooth: 'teeth', fish: 'fish', sheep: 'sheep', shoes: 'shoes', glasses: 'glasses', clothes: 'clothes',
+  money: 'money', wifi: 'wifi' };
+const COMP = { better: ['good', 'comp'], best: ['good', 'sup'], worse: ['bad', 'comp'], worst: ['bad', 'sup'],
+  more: ['more', ''], most: ['most', ''] };
+const MASS = new Set('water coffee tea milk juice bread rice meat fruit sugar salt wine alcohol chocolate salad music money paper electricity fire rain snow wind time medicine pizza clothes wifi internet light love sky world family'.split(' '));
+const VOWEL_START = /^[aeiou]/;
+
+// Candidate (base, inflection) pairs for an English word form.
+function lemmas(w) {
+  const out = [[w, '']];
+  const add = (b, i) => { if (b && b.length > 1) out.push([b, i]); };
+  if (PAST2BASE[w]) add(PAST2BASE[w], 'past');
+  if (PART2BASE[w]) add(PART2BASE[w], 'part');
+  if (IRR_PL[w]) add(IRR_PL[w], 'pl');
+  if (COMP[w]) add(COMP[w][0], COMP[w][1]);
+  if (w === 'has') add('have', '3s');
+  if (w === 'does') add('do', '3s');
+  const dbl = s => (s.length > 2 && s[s.length - 1] === s[s.length - 2]) ? s.slice(0, -1) : null;
+  if (/ies$/.test(w)) { add(w.slice(0, -3) + 'y', 'pl'); add(w.slice(0, -3) + 'y', '3s'); }
+  if (/(s|sh|ch|x|o)es$/.test(w)) { add(w.slice(0, -2), 'pl'); add(w.slice(0, -2), '3s'); }
+  if (/[^s]s$/.test(w)) { add(w.slice(0, -1), 'pl'); add(w.slice(0, -1), '3s'); }
+  if (/ied$/.test(w)) add(w.slice(0, -3) + 'y', 'past');
+  if (/ed$/.test(w)) { add(w.slice(0, -2), 'past'); add(w.slice(0, -1), 'past'); add(dbl(w.slice(0, -2)), 'past'); }
+  if (/ing$/.test(w)) { add(w.slice(0, -3), 'ing'); add(w.slice(0, -3) + 'e', 'ing'); add(dbl(w.slice(0, -3)), 'ing'); }
+  if (/ier$/.test(w)) add(w.slice(0, -3) + 'y', 'comp');
+  if (/iest$/.test(w)) add(w.slice(0, -4) + 'y', 'sup');
+  if (/er$/.test(w)) { add(w.slice(0, -2), 'comp'); add(w.slice(0, -1), 'comp'); add(dbl(w.slice(0, -2)), 'comp'); }
+  if (/est$/.test(w)) { add(w.slice(0, -3), 'sup'); add(w.slice(0, -2), 'sup'); add(dbl(w.slice(0, -3)), 'sup'); }
+  return out;
+}
+function enPlural(n) {
+  if (PL_IRR[n]) return PL_IRR[n];
+  if (/[^aeiou]y$/.test(n)) return n.slice(0, -1) + 'ies';
+  if (/(s|sh|ch|x)$/.test(n)) return n + 'es';
+  return n + 's';
+}
+function en3s(v) {
+  if (v === 'have') return 'has'; if (v === 'be') return 'is'; if (v === 'do') return 'does'; if (v === 'go') return 'goes';
+  if (/[^aeiou]y$/.test(v)) return v.slice(0, -1) + 'ies';
+  if (/(s|sh|ch|x|o)$/.test(v)) return v + 'es';
+  return v + 's';
+}
+const DOUBLE = new Set(['grab', 'stop', 'plan', 'drop', 'shop']);
+function enPast(v) {
+  if (IRR[v]) return IRR[v][0];
+  if (/e$/.test(v)) return v + 'd';
+  if (/[^aeiou]y$/.test(v)) return v.slice(0, -1) + 'ied';
+  if (DOUBLE.has(v)) return v + v[v.length - 1] + 'ed';
+  return v + 'ed';
+}
+function enIng(v) {
+  if (v === 'be') return 'being';
+  if (/ie$/.test(v)) return v.slice(0, -2) + 'ying';
+  if (/[^e]e$/.test(v)) return v.slice(0, -1) + 'ing';
+  if (DOUBLE.has(v) || ['run', 'swim', 'sit', 'win', 'shut', 'put', 'get'].includes(v)) return v + v[v.length - 1] + 'ing';
+  return v + 'ing';
+}
+
+// ------------------------------------------------------------------ English word classes
+const EN = {
+  det: new Set(['a', 'an', 'the', 'some', 'any']),
+  poss: { my: 'mi', your: 'tu', his: 'ono', her: 'ona', its: 'eto', our: 'jumi', their: 'juonu' },
+  pron: { i: 'mi', me: 'mi', myself: 'mi', you: 'tu', he: 'ono', him: 'ono', she: 'ona', it: 'eto', we: 'jumi', us: 'jumi',
+    they: 'juonu', them: 'juonu', mine: 'mi', yours: 'tu', 'y\'all': 'jutu' },
+  dem: { this: 'dito', that: 'dato', these: 'dito', those: 'dato' },
+  be: new Set(['am', 'is', 'are', 'was', 'were', 'be', 'been', 'being']),
+  pastAux: new Set(['did', 'was', 'were', 'had']),
+  futAux: new Set(['will', 'shall', 'would']),
+  doAux: new Set(['do', 'does', 'did']),
+  helper: { can: 'kan', could: 'kan', must: 'muse', should: 'muse' },
+  neg: new Set(['not', 'never']),
+  prep: { in: 'in', at: 'in', inside: 'in', on: 'in', to: 'go', into: 'go', toward: 'go', towards: 'go', with: 'bi', by: 'bi',
+    for: 'poru', against: 'kontora', without: 'minu', before: 'bifo', after: 'posu', above: 'supura', over: 'supura',
+    under: 'subu', below: 'subu', through: 'toran', between: 'intera', of: 'de', from: 'posu?' },
+  wh: { what: 'wato', which: 'wato', who: 'hu', whom: 'hu', where: 'wea', when: 'wen', why: 'wa', how: 'hau' },
+  time: { now: 'nun', today: 'hoite', yesterday: 'gesuta', tomorrow: 'tumoro', tonight: 'nota' },
+  interj: { hello: 'hayo', hi: 'hayo', hey: 'hayo', bye: 'chao', goodbye: 'chao', thanks: 'gurashi', sorry: 'sori',
+    welcome: 'verukon', wow: 'vau', ah: 'aa', yes: 'ya', yeah: 'ya', no: 'nei', ok: 'ya', okay: 'ya' },
+  sub: { because: 'kauza', if: 'aga', when: 'wen' },
+};
+const MOTION = new Set(['va', 'komen', 'ran', 'wanda', 'furai', 'suimu', 'rija', 'intora', 'daun', 'kuraimu']);
+
+// Turn English text into a list of tokens (contractions expanded).
+function enTokens(s) {
+  s = ' ' + s.toLowerCase().replace(/[’‘]/g, "'") + ' ';
+  s = s.replace(/\bwon't\b/g, 'will not').replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not')
+    .replace(/\bshan't\b/g, 'shall not').replace(/n't\b/g, ' not').replace(/'m\b/g, ' am').replace(/'re\b/g, ' are')
+    .replace(/'ll\b/g, ' will').replace(/'ve\b/g, ' have').replace(/'d\b/g, ' would')
+    .replace(/\b(it|he|she|that|this|what|where|who|there|here|how|when|why)'s\b/g, '$1 is')
+    .replace(/s'(?=\s)/g, "s 's").replace(/'s\b/g, " 's").replace(/\bgonna\b/g, 'going to').replace(/\bwanna\b/g, 'want to');
+  return (s.match(/'s|[a-z]+(?:-[a-z]+)*|\d+|[,;:]/g) || []);
+}
+
+// What can an English token be? Returns {kind, ...}
+function classify(w) {
+  const c = { w, kinds: new Set(), cands: [] };
+  for (const [base, infl] of lemmas(w)) {
+    for (const x of enLookup(base)) {
+      if (x.p === 'gram' || x.p === 'int' || x.p === 'interj' || x.p === 'conj') continue;
+      if (x.p === 'pron') continue;
+      if ((infl === 'past' || infl === 'part' || infl === 'ing' || infl === '3s') && x.p !== 'v') continue;
+      if (infl === 'pl' && x.p !== 'n') continue;
+      if ((infl === 'comp' || infl === 'sup') && x.p !== 'adj') continue;
+      c.cands.push({ r: x.r, p: x.p, base, infl, rank: x.rank + (infl ? 0.5 : 0) });
+      c.kinds.add(x.p);
+    }
+  }
+  c.cands.sort((a, b) => a.rank - b.rank);
+  return c;
+}
+function pick(c, pos) {
+  const hit = c.cands.find(x => x.p === pos);
+  return hit || null;
+}
+
+// ------------------------------------------------------------------ English -> Ringa
+let NAMES = new Set();
+function enToRinga(text) {
+  const notes = new Set(), unknown = new Set();
+  // capitalized words inside a sentence are names: keep them as they are
+  NAMES = new Set();
+  for (const m of text.matchAll(/\b([A-Z][a-z]+)\b/g)) if (m[1] !== 'I' && !classify(m[1].toLowerCase()).cands.length) NAMES.add(m[1].toLowerCase());
+  const sentences = (text.match(/[^.!?]+[.!?]*/g) || []).map(s => s.trim()).filter(Boolean);
+  const out = sentences.map(s => {
+    const end = (s.match(/[.!?]+$/) || ['.'])[0][0];
+    const toks = enTokens(s.replace(/[.!?]+$/, ''));
+    return translateSentence(toks, end, notes, unknown);
+  }).filter(Boolean);
+  return { ringa: out.join(' '), notes: [...notes], unknown: [...unknown] };
+}
+
+function translateSentence(toks, end, notes, unknown) {
+  // interjections at the start stand alone: "Hello!", "Yes, ..."
+  const pre = [];
+  while (toks.length && (EN.interj[toks[0]] || (toks[0] === 'thank' && toks[1] === 'you') || toks[0] === ',')) {
+    if (toks[0] === ',') { toks.shift(); continue; }
+    if (toks[0] === 'thank') { pre.push('gurashi'); toks.splice(0, 2); continue; }
+    if ((toks[0] === 'good') && false) break;
+    pre.push(EN.interj[toks.shift()]);
+  }
+  // set phrases
+  const joined = toks.join(' ');
+  const SET = { 'good morning': 'mogen gudo', 'good night': 'nota gudo', 'good evening': 'aben gudo',
+    'good day': 'dia gudo', 'see you': 'chao', 'thank you': 'gurashi', 'you are welcome': 'verukon',
+    'me too': 'mi anka', 'i do not know': 'mi su nyukena', 'excuse me': 'sori', 'how are you': 'tu su hau kue' };
+  let body;
+  if (SET[joined] !== undefined) body = SET[joined] + (SET[joined].endsWith('kue') ? '' : '');
+  else if (toks.length) body = translateClauses(toks, end === '?', notes, unknown);
+  const parts = [];
+  if (pre.length) parts.push(cap(pre.join(', ')) + (body ? ',' : (end === '?' ? '?' : '!')));
+  if (body) {
+    const q = end === '?' && !/\bkue$/.test(body) ? ' kue' : '';
+    parts.push((pre.length ? body : cap(body)) + q + (end === '?' ? '?' : end === '!' ? '!' : '.'));
+  }
+  return parts.join(' ');
+}
+const cap = s => s.replace(/^(«?)([a-z])/, (m, a, b) => a + b.toUpperCase());
+
+// Split a sentence at clause links (but, because, if, when, and+new subject).
+function translateClauses(toks, isQ, notes, unknown) {
+  // leading subordinate: "if you come, I eat" / "because ..., ..."
+  const first = toks[0];
+  if (EN.sub[first] && !(first === 'when' && isQ)) {
+    const comma = toks.indexOf(',');
+    if (comma > 0) {
+      const sub = clause(toks.slice(1, comma), false, notes, unknown);
+      const main = translateClauses(toks.slice(comma + 1), isQ, notes, unknown);
+      return `${sub} ${EN.sub[first]}, ${main}`;
+    }
+  }
+  for (let i = 1; i < toks.length; i++) {
+    const t = toks[i];
+    if (t === 'but') {
+      const a = translateClauses(trimComma(toks.slice(0, i)), false, notes, unknown);
+      const b = translateClauses(toks.slice(i + 1), isQ, notes, unknown);
+      return `${a}. Aba ${b}`;
+    }
+    if (t === 'because' || t === 'if' || (t === 'when' && !isQ)) {
+      const main = translateClauses(trimComma(toks.slice(0, i)), isQ, notes, unknown);
+      const sub = clause(toks.slice(i + 1), false, notes, unknown);
+      return `${sub} ${EN.sub[t]}, ${uncap(main)}`;
+    }
+    if ((t === 'and' || t === 'so') && startsClause(toks.slice(i + 1))) {
+      const a = translateClauses(trimComma(toks.slice(0, i)), false, notes, unknown);
+      const b = translateClauses(toks.slice(i + 1), isQ, notes, unknown);
+      return `${a}. ${cap(b)}`;
+    }
+  }
+  return clause(trimComma(toks), isQ, notes, unknown);
+}
+const trimComma = t => { while (t.length && t[t.length - 1] === ',') t = t.slice(0, -1); return t; };
+const uncap = s => s.replace(/^[A-Z](?=[a-z])/, m => m.toLowerCase());
+function startsClause(t) {
+  if (!t.length) return false;
+  if (EN.pron[t[0]] && !['me', 'him', 'us', 'them'].includes(t[0])) return true;
+  if (t[0] === 'there') return true;
+  if (EN.det.has(t[0]) || EN.poss[t[0]]) return t.slice(1, 4).some(w => EN.be.has(w) || classify(w).kinds.has('v'));
+  return false;
+}
+
+// Parse one English noun phrase starting at toks[i]. Returns [np, nextIndex] or null.
+function parseNP(toks, i, notes, unknown, allowVerbHead) {
+  const np = { dem: null, num: null, adjs: [], noun: null, plural: false, poss: null, of: null, pron: null, comp: null, and: null, unknown: false };
+  let j = i, got = false;
+  for (; j < toks.length; j++) {
+    const w = toks[j];
+    if (EN.det.has(w)) { if (w === 'a' || w === 'an') np.sing = true; continue; }
+    if (EN.poss[w] && !(w === 'her' && !nounish(toks[j + 1]))) { np.poss = { pron: EN.poss[w] }; continue; }
+    if (EN.dem[w] && !got) {
+      if (nounish(toks[j + 1]) || (toks[j + 1] && /^\d+$/.test(toks[j + 1]))) { np.dem = EN.dem[w]; if (w === 'these' || w === 'those') np.plural = true; continue; }
+      np.pron = EN.dem[w]; got = true; j++; break;
+    }
+    if (EN.pron[w] && !got) { np.pron = EN.pron[w]; got = true; j++; if (w === 'they' || w === 'them') notes.add('they → juonu (several people). For one person, use onu.'); break; }
+    const n = numberOf(w);
+    if (n && !got) { np.num = n; continue; }
+    if (w === 'more' || w === 'most') { np.comp = w === 'more' ? 'pusu' : 'masima'; continue; }
+    const c = classify(w);
+    const nextNounish = nounish(toks[j + 1]);
+    const adj = pick(c, 'adj');
+    const noun = pick(c, 'n');
+    if (adj && (!noun || nextNounish) && !(adj.r === 'reti' && !nextNounish && false)) {
+      if (adj.infl === 'comp') np.comp = 'pusu'; if (adj.infl === 'sup') np.comp = 'masima';
+      np.adjs.push(adj.r); got = got || false;
+      if (!nextNounish) { j++; np.adjOnly = !np.noun; break; }
+      continue;
+    }
+    if (noun) {
+      if (np.noun) np.adjs.unshift(np.noun);       // noun-noun: treat the first as a modifier
+      np.noun = noun.r; got = true;
+      if (noun.infl === 'pl' || /s$/.test(w) && PL_IRR[noun.base] === w) np.plural = true;
+      if (toks[j + 1]) { const k = classify(toks[j + 1]).kinds; if (k.has('n') && !k.has('v') && !k.has('adj')) continue; }
+      j++; break;
+    }
+    if (allowVerbHead && pick(c, 'v') && !got) break;
+    if (NAMES.has(w) && !got) { np.noun = w[0].toUpperCase() + w.slice(1); np.unknown = true; np.name = true; got = true; j++; break; }
+    if (!c.cands.length && /^[a-z]/.test(w) && !isFunction(w)) {
+      unknown.add(w); np.noun = '«' + w + '»'; np.unknown = true; got = true; j++; break;
+    }
+    break;
+  }
+  if (!got && !np.adjs.length && !np.num && !np.dem) return null;
+  if (!got && np.num && !np.noun) { np.pron = null; }
+  if (!got && np.dem && !np.noun) { np.pron = np.dem; np.dem = null; }
+  // possessive 's: "the cat 's name"
+  if (toks[j] === "'s") {
+    const r = parseNP(toks, j + 1, notes, unknown);
+    if (r) { r[0].poss = { np }; return [r[0], r[1]]; }
+  }
+  if (toks[j] === 'of') {
+    const r = parseNP(toks, j + 1, notes, unknown);
+    if (r) { np.poss = { np: r[0] }; j = r[1]; }
+  }
+  if ((toks[j] === 'and' || toks[j] === 'or') && toks[j + 1] && !startsClause(toks.slice(j + 1))) {
+    const r = parseNP(toks, j + 1, notes, unknown);
+    if (r && (r[0].noun || r[0].pron)) { np.and = { op: toks[j] === 'and' ? 'e' : 'o', np: r[0] }; j = r[1]; }
+  }
+  return [np, j];
+}
+function isFunction(w) {
+  return EN.det.has(w) || EN.be.has(w) || EN.doAux.has(w) || EN.futAux.has(w) || EN.neg.has(w) || EN.helper[w] ||
+    EN.prep[w] || EN.wh[w] || EN.time[w] || ['and', 'or', 'but', 'than', 'there', 'please', 'also', 'too', 'very', 'really', 'so', 'just', 'going', 'want', 'have', 'has', 'had', 'to', "'s", 'here'].includes(w);
+}
+function nounish(w) {
+  if (!w) return false;
+  if (EN.det.has(w)) return false;
+  if (numberOf(w)) return true;
+  const c = classify(w);
+  return c.kinds.has('n') || c.kinds.has('adj') || (!c.cands.length && !isFunction(w) && !EN.pron[w] && !EN.poss[w] && !EN.dem[w] && !EN.interj[w] && !EN.sub[w] && !numberOf(w) && /^[a-z]/.test(w));
+}
+function numberOf(w) {
+  if (/^\d+$/.test(w)) return ringaNumber(+w);
+  const k = NUM_EN.indexOf(w); if (k > 0) return NUM_R[k];
+  if (w === 'hundred') return 'sento'; if (w === 'thousand') return 'kiro';
+  return null;
+}
+function ringaNumber(n) {
+  if (n <= 0 || n > 9999) return String(n);
+  const parts = [];
+  const th = Math.floor(n / 1000), h = Math.floor(n / 100) % 10, t = Math.floor(n / 10) % 10, u = n % 10;
+  if (th) parts.push(th > 1 ? NUM_R[th] + '-kiro' : 'kiro');
+  if (h) parts.push(h > 1 ? NUM_R[h] + '-sento' : 'sento');
+  if (t) parts.push(t > 1 ? NUM_R[t] + '-deka' : 'deka');
+  if (u) parts.push(NUM_R[u]);
+  return parts.join('-');
+}
+
+// Render a parsed NP in Ringa (without its particle).
+function npRinga(np, opts = {}) {
+  if (!np) return '';
+  let s;
+  if (np.pron) s = (np.plural && !np.pron.startsWith('ju') && opts.plural ? 'ju' : '') + np.pron;
+  else {
+    const words = [];
+    if (np.num) words.push(np.num);
+    if (np.dem) words.push(np.dem);
+    if (np.noun) words.push((np.plural && !np.num && !MASS_R.has(np.noun) && !np.unknown ? 'ju' : '') + np.noun);
+    if (np.comp) words.push(np.comp);
+    words.push(...np.adjs);
+    s = words.join(' ');
+  }
+  if (np.poss) s += ' de ' + (np.poss.pron || npRinga(np.poss.np));
+  if (np.and) s += ' ' + np.and.op + ' ' + npRinga(np.and.np);
+  return s;
+}
+const MASS_R = new Set(['vata', 'kafe', 'cha', 'meruku', 'jusu', 'pan', 'rizu', 'mito', 'suka', 'sara', 'vina', 'muzika', 'mone', 'eretiri', 'regen', 'sunegu', 'ribu']);
+
+// One clause: English tokens -> Ringa words.
+const WEATHER = { rain: ['regen', 'fall'], rains: ['regen', 'falls'], rained: ['regen', 'fell'], raining: ['regen', 'falling'],
+  snow: ['sunegu', 'fall'], snows: ['sunegu', 'falls'], snowed: ['sunegu', 'fell'], snowing: ['sunegu', 'falling'] };
+function clause(toks, isQ, notes, unknown) {
+  // "it rains" -> "rain falls" (Regen su fare)
+  const wi = toks.findIndex((w, k) => WEATHER[w] && toks.slice(0, k).includes('it'));
+  if (wi > 0) {
+    toks = toks.slice(); const [noun, verb] = WEATHER[toks[wi]];
+    toks[wi] = verb; toks[toks.indexOf('it')] = noun === 'regen' ? 'rain' : 'snow';
+  }
+  const st = { tense: '', neg: false, helpers: [], verb: null, verbs: [], subj: null, objs: [], preps: [], loc: [], goal: [], instr: [],
+    times: [], wh: null, whRole: null, be: false, please: false, also: false, there: false, pred: null, than: null, inverted: false };
+  let i = 0, seenVerb = false, auxFirst = false;
+  // leading wh-word
+  if (EN.wh[toks[0]]) {
+    st.wh = EN.wh[toks[0]]; i = 1;
+    if (toks[0] === 'what' || toks[0] === 'which') {
+      if (toks[1] && nounish(toks[1]) && !EN.be.has(toks[1]) && !EN.doAux.has(toks[1])) {   // "which cat ..."
+        const r = parseNP(toks, 1, notes, unknown); if (r) { st.whNP = r[0]; i = r[1]; }
+      }
+    }
+  }
+  if (toks[i] && (EN.be.has(toks[i]) || EN.doAux.has(toks[i]) || EN.futAux.has(toks[i]) || EN.helper[toks[i]] || toks[i] === 'have' || toks[i] === 'has')) {
+    auxFirst = st.wh !== null || i === 0;
+  }
+  const nps = [];        // {np, pos: 'pre'|'post'}
+  for (; i < toks.length; i++) {
+    const w = toks[i], nx = toks[i + 1];
+    if (w === ',') continue;
+    if (w === 'please') { st.please = true; continue; }
+    if (w === 'also' || w === 'too') { st.also = true; continue; }
+    if (['very', 'really', 'so', 'just', 'quite', 'here'].includes(w)) continue;
+    if (w === 'there' && (EN.be.has(nx) || nx === 'will')) { st.there = true; continue; }
+    if (EN.time[w]) { st.times.push(EN.time[w]); continue; }
+    if (EN.neg.has(w)) { st.neg = true; continue; }
+    if (w === 'going' && nx === 'to' && toks[i + 2] && classify(toks[i + 2]).kinds.has('v')) { st.tense = 'zi'; i++; continue; }
+    if (EN.futAux.has(w)) { st.tense = 'zi'; continue; }
+    if (EN.doAux.has(w)) { if (w === 'did') st.tense = 'zo'; if (nx === 'not' || seenVerb === false) continue; }
+    if (EN.helper[w]) { st.helpers.push(EN.helper[w]); if (w === 'could') st.tense = st.tense || 'zo'; continue; }
+    if ((w === 'have' || w === 'has' || w === 'had') && nx === 'to') { st.helpers.push('muse'); if (w === 'had') st.tense = 'zo'; i++; continue; }
+    if ((w === 'want' || w === 'wants' || w === 'wanted') && nx === 'to') { st.helpers.push('vori'); if (w === 'wanted') st.tense = st.tense || 'zo'; i++; continue; }
+    if ((w === 'have' || w === 'has' || w === 'had') && nx && lemmas(nx).some(([b, inf]) => inf === 'part' || inf === 'past')) {
+      if (!seenVerb && classify(nx).kinds.has('v')) { st.tense = 'zo'; continue; }
+    }
+    if (EN.be.has(w)) {
+      st.be = true; if (w === 'was' || w === 'were') st.tense = st.tense || 'zo';
+      continue;
+    }
+    if (w === 'to' && nx && !seenVerb === false && classify(nx).kinds.has('v') && !nounish(nx)) {    // purpose / chained infinitive
+      continue;
+    }
+    if (w === 'than') { const r = parseNP(toks, i + 1, notes, unknown); if (r) { st.than = r[0]; i = r[1] - 1; } continue; }
+    if (EN.prep[w] && !(w === 'to' && nx && classify(nx).kinds.has('v') && !nounish(nx))) {
+      const r = parseNP(toks, i + 1, notes, unknown);
+      if (r) {
+        const p = EN.prep[w];
+        if (p === 'in') st.loc.push(r[0]);
+        else if (p === 'go') st.goal.push(r[0]);
+        else if (p === 'bi') st.instr.push(r[0]);
+        else if (p === 'de') { const last = nps[nps.length - 1]; if (last) last.np.poss = { np: r[0] }; }
+        else if (p === 'posu?') { notes.add('"from" has no Ringa word yet; used posu (after) for time, or left out.'); }
+        else st.preps.push([p, r[0]]);
+        i = r[1] - 1;
+        if (w === 'with' && r[0].pron) notes.add(`"with" + person: Ringa uses bi; for "together with" you can also join nouns with e.`);
+        continue;
+      }
+    }
+    if ((w === 'and' || w === 'or') && seenVerb && nx && classify(nx).kinds.has('v') && !startsClause(toks.slice(i + 1))) {
+      // serial verb: "drink coffee and go"
+      const c = classify(nx); const v = pick(c, 'v'); if (v) { st.verbs.push(v.r); i++; continue; }
+    }
+    // the verb?
+    const c = classify(w);
+    const v = pick(c, 'v');
+    const prev = toks[i - 1];
+    const afterDet = prev && (EN.det.has(prev) || EN.poss[prev] || EN.dem[prev] && nounish(w) || numberOf(prev));
+    const subjectSoFar = nps.some(x => x.pos === 'pre') || st.wh;
+    if (v && !seenVerb && !afterDet && (subjectSoFar || st.helpers.length || st.neg || st.tense || i === 0 || st.please || (st.be && false))) {
+      // "the drink" is a noun; "drink" after a subject or an auxiliary is the verb
+      if (!(pick(c, 'n') && !subjectSoFar && !st.helpers.length && !st.neg && !st.tense && i > 0 && !st.please)) {
+        st.verb = v.r; seenVerb = true;
+        if (v.infl === 'past' || (v.infl === 'part' && !st.be)) st.tense = st.tense || 'zo';
+        if (v.infl === 'ing' && st.tense === '' && toks[i - 1] !== 'going') { /* progressive = present */ }
+        continue;
+      }
+    }
+    if (w === 'to' && (seenVerb || st.helpers.length) && nx && classify(nx).kinds.has('v')) continue;
+    const r = parseNP(toks, i, notes, unknown, !seenVerb && !nps.length);
+    if (r && r[1] > i) { nps.push({ np: r[0], pos: seenVerb ? 'post' : 'pre' }); i = r[1] - 1; continue; }
+    if (!c.cands.length && !isFunction(w) && /^[a-z]/.test(w) && !NAMES.has(w)) { unknown.add(w); nps.push({ np: { noun: '«' + w + '»', adjs: [], unknown: true }, pos: seenVerb ? 'post' : 'pre' }); continue; }
+    if (v && seenVerb) { st.helpers.push(st.verb); st.verb = v.r; continue; }
+  }
+  // assign roles
+  const pre = nps.filter(x => x.pos === 'pre').map(x => x.np), post = nps.filter(x => x.pos === 'post').map(x => x.np);
+  if (st.verb) {
+    if (pre.length) st.subj = pre[pre.length - 1];
+    if (pre.length > 1) post.unshift(...pre.slice(0, -1));
+    if (post.length >= 2 && ['gibu', 'dosa', 'seru', 'sage'].includes(st.verb)) { st.goal.push(post[0]); st.objs.push(post[1]); post.splice(0, 2); }
+    st.objs.push(...post);
+  } else if (st.be || st.there) {
+    // copula: subject + predicate
+    const all = pre.concat(post);
+    if (st.there) { st.subj = all[0]; st.verb = 'esuta'; }
+    else if (all.length >= 2) { st.subj = all[0]; st.pred = all[1]; }
+    else if (all.length === 1) {
+      if (st.wh && st.wh !== 'wea' && st.wh !== 'hau' && st.wh !== 'wen' && st.wh !== 'wa') { st.subj = all[0]; st.pred = { pron: st.wh }; st.wh = null; }
+      else if (st.loc.length || st.wh === 'wea') { st.subj = all[0]; st.verb = 'esuta'; }
+      else st.subj = all[0];
+    }
+    if (st.pred && st.pred.adjOnly && st.than) notes.add('Comparison: pusu ADJ dan X = "more ADJ than X".');
+  } else {
+    const all = pre.concat(post);
+    if (all.length === 1 && !st.helpers.length && !st.wh) return [...st.times, ...st.preps.map(([p, np]) => p + ' ' + npRinga(np)), ...st.loc.map(np => 'in-' + npRinga(np)), npRinga(all[0])].join(' ');
+    if (all.length) st.subj = all[0];
+    if (all.length > 1) st.objs.push(...all.slice(1));
+  }
+  // wh-word role
+  if (st.wh === 'wato' || st.wh === 'hu') {
+    const whWord = st.whNP ? npRinga({ ...st.whNP, dem: null, adjs: st.whNP.adjs }).replace(/^/, 'wato ') : st.wh;
+    if (st.verb && st.subj && !auxFirst) { st.objs.unshift({ pron: st.subj === null ? null : null, raw: npRinga(st.subj) }); st.subj = { raw: whWord }; st.objs.shift(); st.objs = [st.objs.length ? st.objs[0] : null].filter(Boolean).concat(); st.subj = { raw: whWord }; st.whAsSubj = true; }
+    else if (st.verb && !st.subj && !auxFirst) { st.subj = { raw: whWord }; }
+    else if (st.verb) st.objs.unshift({ raw: whWord });
+    st.wh = null;
+  }
+  if (st.whAsSubj) {
+    // "who sees the cat": the NP we read as subject is really the object
+    const realObj = nps.map(x => x.np)[0];
+    st.objs = realObj ? [realObj] : [];
+  }
+  // build
+  const out = [];
+  for (const t of st.times) out.push(t);
+  if (st.wh && st.wh !== 'wea') out.push(st.wh);
+  for (const [p, np] of st.preps) out.push(p + ' ' + npRinga(np) + (st.subj || st.objs.length ? ',' : ''));
+  for (const np of st.loc) out.push('in-' + npRinga(np) + (st.subj || st.objs.length ? ',' : ''));
+  for (const o of st.objs) out.push((o.raw || npRinga(o)) + ' obu');
+  if (st.subj) out.push((st.subj.raw || npRinga(st.subj)) + ' su');
+  if (st.wh === 'wea') out.push(st.verb && MOTION.has(st.verb) ? 'wea go' : 'wea');
+  for (const g of st.goal) out.push(npRinga(g) + ' go');
+  for (const g of st.instr) out.push(npRinga(g) + ' bi');
+  if (st.also) out.push('anka');
+  const prefix = (st.neg ? 'nyu' : '') + st.tense;
+  if (st.verb) {
+    const chain = [...st.helpers, st.verb];
+    chain[0] = prefix + chain[0];
+    out.push(chain.join(' '));
+    for (const v of st.verbs) out.push('e ' + v);
+  } else if (st.pred) {
+    let p = st.pred.raw || npRinga(st.pred);
+    if (st.than) p += ' dan ' + npRinga(st.than);
+    if (st.neg) { out.push(p); notes.add('"Not" was left out: nyu- only goes on verbs, and the grammar does not yet say how to negate a description like "is not big". For "that is not so", Ringa uses Dito su difera.'); }
+    else out.push(p);
+    if (st.tense === 'zo') notes.add('Ringa has no "to be", so a description carries no tense. Add gesuta (yesterday) or another time word if the past matters.');
+    if (st.tense === 'zi') notes.add('A description carries no tense in Ringa. Use verude (become): ADJ verude, e.g. guroto ziverude = "will become big".');
+  } else if (st.helpers.length) {
+    st.helpers[0] = prefix + st.helpers[0]; out.push(st.helpers.join(' '));
+  }
+  if (st.please) out.push('po');
+  return out.join(' ').replace(/\s+/g, ' ').replace(/,$/, '').trim();
+}
+
+// ------------------------------------------------------------------ Ringa analysis
+// Split a Ringa word into prefixes, root and dictionary entries.
+function analyze(word) {
+  const w = word.toLowerCase().replace(/[^a-z'-]/g, '');
+  const res = { w: word, root: w, pre: [], suf: '', entries: [], loc: false, func: null, num: null };
+  if (!w) return res;
+  if (FUNC[w]) { res.func = FUNC[w]; res.entries = byRinga[w] || []; return res; }
+  const num = parseRingaNumber(w); if (num !== null && !byRinga[w]?.some(e => e.p !== 'num')) { res.num = num; res.entries = byRinga[w] || []; return res; }
+  if (byRinga[w]) { res.entries = byRinga[w]; return res; }
+  let rest = w;
+  if (/^in-/.test(rest)) { res.loc = true; rest = rest.slice(3); }
+  if (rest.endsWith('esu') && (parseRingaNumber(rest.slice(0, -3)) !== null)) { res.suf = 'esu'; res.num = parseRingaNumber(rest.slice(0, -3)); res.root = rest; return res; }
+  const tryRoot = (r, pres) => {
+    if (byRinga[r]) { res.root = r; res.pre = pres; res.entries = byRinga[r]; return true; }
+    return false;
+  };
+  const steps = [];
+  for (const a of ['', 'nyu']) for (const b of ['', 'zo', 'zi', 'ju']) {
+    if ((a + b) && rest.startsWith(a + b)) steps.push([rest.slice((a + b).length), [a, b].filter(Boolean)]);
+  }
+  if (tryRoot(rest, [])) return res;
+  steps.sort((x, y) => x[0].length - y[0].length);
+  for (const [r, pres] of steps.reverse()) if (r && tryRoot(r, pres)) return res;
+  res.root = rest;
+  return res;
+}
+function isKnown(t) { const a = analyze(t); return !!(a.func || a.num !== null || a.entries.length); }
+function parseRingaNumber(w) {
+  const k = NUM_R.indexOf(w); if (k > 0) return k;
+  if (w === 'sento') return 100; if (w === 'kiro') return 1000;
+  if (!/-/.test(w)) return null;
+  let total = 0, cur = 0;
+  for (const p of w.split('-')) {
+    const n = NUM_R.indexOf(p);
+    if (n > 0) cur = cur ? cur * 10 + n : n;
+    else if (p === 'deka') { total += (cur || 1) * 10; cur = 0; }
+    else if (p === 'sento') { total += (cur || 1) * 100; cur = 0; }
+    else if (p === 'kiro') { total += (cur || 1) * 1000; cur = 0; }
+    else return null;
+  }
+  return total + cur;
+}
+function glossOf(a) {
+  if (a.func) return a.func.g;
+  if (a.num !== null) return (a.suf ? ordinal(a.num) : String(a.num));
+  if (!a.entries.length) return '?';
+  const e = a.entries.find(x => x.p !== 'gram') || a.entries[0];
+  let g = senses(e.m)[0] || e.m;
+  if (e.r === 'onu') g = 'they (one)';
+  if (e.r === 'juonu') g = 'they';
+  if (g === 'i') g = 'I';
+  const tags = a.pre.map(p => ({ nyu: 'NOT', zo: 'PAST', zi: 'FUT', ju: 'PL' })[p]);
+  if (a.loc) tags.unshift('in');
+  return (tags.length ? tags.join('-') + '-' : '') + g;
+}
+function ordinal(n) { return n === 1 ? 'first' : n === 2 ? 'second' : n === 3 ? 'third' : NUM_WORD(n) + 'th'; }
+function posOf(a) {
+  if (a.func) return a.func.p;
+  if (a.num !== null) return 'num';
+  const e = a.entries.find(x => x.p !== 'gram') || a.entries[0];
+  return e ? (e.p === 'adj/v' ? 'adj' : e.p) : '?';
+}
+
+// Ringa text -> tokens with roles, for the word-by-word gloss.
+function ringaGloss(text) {
+  const out = [];
+  for (const sent of (text.match(/[^.!?]+[.!?]*/g) || [])) {
+    const toks = sent.match(/«[^»]*»|[A-Za-z][A-Za-z'-]*|[,.!?]/g) || [];
+    let chunk = [];
+    const flush = role => { for (const c of chunk) if (!c.role) c.role = role; chunk = []; };
+    for (const t of toks) {
+      if (/^[,.!?]$/.test(t)) { flush('other'); continue; }
+      const isName = !t.startsWith('«') && /^[A-Z]/.test(t) && chunk.length + out.length > 0 && !isKnown(t);
+      if (t.startsWith('«') || isName) { const o = { w: t, g: isName ? 'name' : '?', role: '', unknown: !isName, name: isName }; out.push(o); chunk.push(o); continue; }
+      const a = analyze(t);
+      const o = { w: t, g: glossOf(a), role: '', pos: posOf(a), a, unknown: !a.func && a.num === null && !a.entries.length };
+      out.push(o);
+      if (a.func && a.func.p === 'part') {
+        const role = { su: 'subj', obu: 'obj', tema: 'topic', go: 'goal', bi: 'goal', de: '' }[t.toLowerCase()];
+        o.role = 'part';
+        if (role === '') continue;          // "de" keeps building the same phrase
+        flush(role || 'other');
+        continue;
+      }
+      if (a.loc) { o.role = 'goal'; continue; }
+      if (posOf(a) === 'adv' && !['pusu', 'masima'].includes(a.root) || posOf(a) === 'interj' || posOf(a) === 'int' && !chunk.length) { o.role = 'other'; continue; }
+      if (posOf(a) === 'v') { o.role = 'verb'; flush('other'); continue; }
+      chunk.push(o);
+    }
+    flush('other');
+    out.push({ br: true });
+  }
+  out.pop();
+  return out;
+}
+
+// ------------------------------------------------------------------ Ringa -> English
+function ringaToEn(text) {
+  const notes = new Set(), unknown = new Set();
+  const sentences = (text.match(/[^.!?]+[.!?]*/g) || []).map(s => s.trim()).filter(Boolean);
+  const out = sentences.map(s => rSentence(s, notes, unknown)).filter(Boolean);
+  return { english: out.join(' '), notes: [...notes], unknown: [...unknown] };
+}
+function rSentence(s, notes, unknown) {
+  const end = (s.match(/[.!?]+$/) || [''])[0][0] || '.';
+  const toks = (s.replace(/[.!?]+$/, '').match(/«[^»]*»|[A-Za-z][A-Za-z'-]*|,/g) || []).map((t, k) =>
+    k > 0 && /^[A-Z]/.test(t) && !isKnown(t) ? '«' + t + '»' : t.toLowerCase());
+  // interjections up front
+  const pre = [];
+  const INTJ = { hayo: 'Hello', chao: 'Bye', gurashi: 'Thank you', sori: 'Sorry', verukon: 'Welcome', vau: 'Wow', aa: 'Ah', ya: 'Yes', nei: 'No' };
+  while (toks.length && (INTJ[toks[0]] || toks[0] === ',') && !(toks[1] && ['su', 'obu', 'tema'].includes(toks[1]))) {
+    const t = toks.shift(); if (t !== ',') pre.push(INTJ[t]);
+  }
+  const SETR = { 'mogen gudo': 'Good morning', 'nota gudo': 'Good night', 'aben gudo': 'Good evening', 'dia gudo': 'Good day', 'mi anka': 'Me too' };
+  let body = '';
+  if (SETR[toks.join(' ')]) body = SETR[toks.join(' ')];
+  else if (toks.length) body = rClauses(toks, end === '?' || toks[toks.length - 1] === 'kue', notes, unknown);
+  const q = end === '?' || toks.includes('kue');
+  const parts = [];
+  if (pre.length) parts.push(pre.join(', ') + (body ? ',' : '!'));
+  if (body) parts.push((pre.length ? body : cap(body)) + (q ? '?' : end === '!' ? '!' : '.'));
+  return parts.join(' ');
+}
+function rClauses(toks, isQ, notes, unknown) {
+  // "aba" at the start: but
+  if (toks[0] === 'aba') return 'but ' + rClauses(toks.slice(1), isQ, notes, unknown);
+  // subordinate clause ends with kauza / aga / wen (+ optional comma)
+  for (let i = 1; i < toks.length - 1; i++) {
+    const t = toks[i];
+    if ((t === 'kauza' || t === 'aga' || (t === 'wen' && toks[i + 1] === ',')) && i < toks.length - 1) {
+      const sub = rClause(toks.slice(0, i), false, notes, unknown);
+      const rest = toks.slice(toks[i + 1] === ',' ? i + 2 : i + 1);
+      const main = rClauses(rest, isQ, notes, unknown);
+      const link = { kauza: 'because', aga: 'if', wen: 'when' }[t];
+      return t === 'kauza' ? `${main}, because ${sub}` : `${link} ${sub}, ${main}`;
+    }
+  }
+  if (toks[toks.length - 1] === 'kauza' || toks[toks.length - 1] === 'aga') {
+    const link = toks[toks.length - 1] === 'kauza' ? 'because' : 'if';
+    return link + ' ' + rClause(toks.slice(0, -1), false, notes, unknown);
+  }
+  return rClause(toks, isQ, notes, unknown);
+}
+
+const PRON_EN = { mi: ['I', 'me', 'my', '1s'], tu: ['you', 'you', 'your', '2'], onu: ['they', 'them', 'their', '3p'],
+  ono: ['he', 'him', 'his', '3s'], ona: ['she', 'her', 'her', '3s'], eto: ['it', 'it', 'its', '3s'], jumi: ['we', 'us', 'our', '1p'],
+  jutu: ['you', 'you', 'your', '2'], juonu: ['they', 'them', 'their', '3p'], juono: ['they', 'them', 'their', '3p'],
+  juona: ['they', 'them', 'their', '3p'], dito: ['this', 'this', null, '3s'], dato: ['that', 'that', null, '3s'],
+  wato: ['what', 'what', null, '3s'], hu: ['who', 'whom', 'whose', '3s'] };
+
+// One Ringa clause -> English
+function rClause(toks, isQ, notes, unknown) {
+  const st = { subj: null, obj: null, topic: null, goals: [], instr: [], locs: [], preps: [], verbs: [], helpers: [],
+    pre: [], pred: null, times: [], wh: [], also: false, please: false, tag: false, q: isQ };
+  let chunk = [], pendingPrep = null;
+  const words = toks.filter((t, k) => t !== ',' || (k > 0 && PREP_R.some(p => toks.slice(0, k).includes(p))));
+  for (let i = 0; i < words.length; i++) {
+    const t = words[i];
+    if (t === ',') { if (pendingPrep && chunk.length) { st.preps.push([pendingPrep, chunk]); chunk = []; pendingPrep = null; } continue; }
+    if (t === 'dato' && st.verbs.length) notes.add('Relative clauses ([clause] dato NOUN) are not translated yet; the result may be rough.');
+    if (t === 'kue') { st.q = true; continue; }
+    if (t === 'po') { st.please = true; continue; }
+    if (t === 'ya' && i === words.length - 1) { st.tag = true; continue; }
+    if (t === 'anka') { st.also = true; continue; }
+    if (PREP_R.includes(t)) { pendingPrep = t; continue; }
+    if (['nun', 'hoite', 'gesuta', 'tumoro'].includes(t)) { st.times.push(gloss1(t)); continue; }
+    if (['wen', 'wa', 'hau'].includes(t)) { st.wh.push(t); continue; }
+    if (t === 'wea') { st.wh.push('wea'); if (words[i + 1] === 'go') i++; continue; }
+    if (['su', 'obu', 'tema', 'go', 'bi'].includes(t)) {
+      const np = chunk; chunk = [];
+      if (!np.length) continue;
+      const target = pendingPrep ? null : t;
+      if (pendingPrep) { st.preps.push([pendingPrep, np]); pendingPrep = null; if (t === 'su') st.subj = np; else if (t === 'obu') st.obj = np; continue; }
+      if (target === 'su') st.subj = np; else if (target === 'obu') st.obj = np; else if (target === 'tema') st.topic = np;
+      else if (target === 'go') st.goals.push(np); else st.instr.push(np);
+      continue;
+    }
+    const a = t.startsWith('«') ? { w: t, root: t, pre: [], entries: [], func: null, num: null } : analyze(t);
+    if (a.loc) { st.locs.push([a]); continue; }
+    if (pendingPrep && posOf(a) !== 'v') { chunk.push(a); continue; }
+    if (posOf(a) === 'v' && !(chunk.length && chunk[chunk.length - 1].root === 'de')) {
+      if (pendingPrep && chunk.length) { st.preps.push([pendingPrep, chunk]); chunk = []; pendingPrep = null; }
+      if (chunk.length) { st.pre.push(chunk); chunk = []; }
+      if (['kan', 'muse', 'vori', 'nida', 'raiku', 'hasa', 'ribu'].includes(a.root) && words[i + 1] && posOf(analyze(words[i + 1])) === 'v') st.helpers.push(a);
+      else st.verbs.push(a);
+      continue;
+    }
+    if (t === 'e' && st.verbs.length) continue;
+    if (!a.func && a.num === null && !a.entries.length) unknown.add(a.w);
+    chunk.push(a);
+  }
+  if (pendingPrep && chunk.length) { st.preps.push([pendingPrep, chunk]); chunk = []; }
+  if (chunk.length) st.pred = chunk;
+  if (st.tag) st.q = false;
+  if (!st.subj && st.pre.length) st.subj = st.pre.shift();
+  // topic: fills the empty role
+  if (st.topic) {
+    if (!st.subj) st.subj = st.topic;
+    else if (!st.obj) st.obj = st.topic;
+    else st.topicLead = st.topic;
+  }
+  // verb / tense
+  const first = st.helpers[0] || st.verbs[0];
+  const pres = first ? first.pre : [];
+  const tense = pres.includes('zo') ? 'past' : pres.includes('zi') ? 'fut' : 'pres';
+  const neg = pres.includes('nyu');
+  const subjInfo = npEn(st.subj, 'subj');
+  const person = subjInfo ? subjInfo.person : (st.verbs.length || st.helpers.length ? (st.q ? '2' : 'imp') : '3s');
+  let subjText = subjInfo ? subjInfo.text : (person === '2' ? 'you' : '');
+  const objText = st.obj ? npEn(st.obj, 'obj').text : '';
+  const whWord = st.wh.length ? { wen: 'when', wa: 'why', hau: 'how', wea: 'where' }[st.wh[0]] : '';
+  const subjIsWh = subjInfo && /^(who|what)\b/.test(subjText);
+  const objIsWh = objText && /^(what|whom|who)\b/.test(objText);
+  const parts = [];
+  const tail = [];
+  for (const [p, np] of st.preps) tail.push(FUNC[p].g + ' ' + npEn(np, 'obj').text);
+  for (const g of st.goals) tail.push('to ' + npEn(g, 'obj').text);
+  for (const g of st.instr) tail.push('with ' + npEn(g, 'obj').text);
+  for (const l of st.locs) tail.push(l[0].root === 'hausu' ? 'at home' : 'in ' + npEn(l, 'obj').text);
+  if (st.also) tail.push('too');
+  tail.push(...st.times);
+  let clause;
+  if (first) {
+    const vp = verbPhrase(st, tense, neg, person, (st.q && !subjIsWh) || neg);
+    // esuta with no object: "there is"
+    if (!st.helpers.length && st.verbs.length === 1 && st.verbs[0].root === 'esuta' && !objText) {
+      const be = tense === 'past' ? (person === '3s' ? 'was' : 'were') : tense === 'fut' ? 'will be' : (subjInfo && subjInfo.person === '3p' ? 'are' : person === '1s' ? 'am' : person === '3s' ? 'is' : 'are');
+      const definite = subjInfo && (subjInfo.pron || subjInfo.text.startsWith('the '));
+      if (whWord === 'where') clause = `where ${be} ${subjText}`;
+      else if (st.q) clause = `${be} there ${subjText.replace(/^the /, subjInfo && subjInfo.plural ? 'some ' : 'a ')}`;
+      else if (definite && !st.locs.length) clause = `${subjText} ${neg ? be + ' not' : be}`.trim();
+      else clause = `there ${be}${neg ? ' no' : ''} ${subjText.replace(/^the /, subjInfo && subjInfo.plural ? '' : 'a ').replace(/^a ([aeiou])/, 'an $1')}`;
+      if (whWord === 'where') return [clause, ...tail].join(' ').trim();
+      return [clause, ...tail].join(' ').trim();
+    }
+    const [aux, rest, extra] = vp;
+    const ob = objText && !objIsWh ? ' ' + objText : '';
+    const ex = extra ? ' ' + extra : '';
+    if (st.q && !subjIsWh) {
+      // do-support / inversion
+      const lead = objIsWh ? objText + ' ' : whWord ? whWord + ' ' : '';
+      clause = `${lead}${CONTRACT[aux] || aux} ${subjText} ${rest}${ob}${ex}`;
+    } else {
+      const lead = whWord ? whWord + ' ' : '';
+      const v = (aux ? aux + ' ' : '') + rest;
+      if (person === 'imp') clause = `${st.please ? 'please ' : ''}${neg ? "don't " + rest : v}${ob}${ex}`;
+      else clause = `${lead}${subjText} ${v}${ob}${ex}`;
+    }
+  } else {
+    // no verb: identity or quality ("X su Y")
+    const predInfo = npEn(st.pred, 'pred');
+    const predText = predInfo ? predInfo.text : '';
+    if (!subjInfo && st.pred) { subjText = 'it'; }
+    const be = !subjInfo ? 'is' : person === '1s' ? 'am' : (person === '3s' ? 'is' : 'are');
+    if (st.q && st.pred) clause = predInfo && /^(what|who|how)/.test(predText) ? `${predText} ${be} ${subjText}` : `${be} ${subjText} ${predText}`;
+    else if (whWord && !st.pred) clause = `${whWord} ${be} ${subjText}`;
+    else if (st.pred && !subjInfo && !st.q && !predInfo.adj) clause = predText.replace(/^an? /, '');
+    else if (st.pred) clause = `${subjText} ${be} ${predText}`;
+    else if (st.subj && st.obj) clause = `${subjText}, ${objText}`;
+    else clause = [subjText, objText, predText].filter(Boolean).join(' ');
+    if (whWord && st.q && st.pred) clause = `${whWord} ${clause}`;
+  }
+  if (st.topicLead) clause = `as for ${npEn(st.topicLead, 'obj').text}, ${clause}`;
+  let s = [clause, ...tail].join(' ').replace(/\s+/g, ' ').trim();
+  if (st.tag) s += ', right';
+  return s;
+}
+function verbPhrase(st, tense, neg, person, needAux) {
+  // returns [aux, main verb words, words after the object]
+  const helpers = st.helpers.map(vbase);
+  const main = vbase(st.verbs[0] || st.helpers[st.helpers.length - 1]);
+  const extra = st.verbs.slice(1).map(a => 'and ' + vbase(a)).join(' ');
+  const s3 = person === '3s';
+  if (helpers.length && st.verbs.length) {
+    const h = helpers[0];
+    const rest = helpers.slice(1).map(x => x === 'want' ? 'want to' : x).concat(main).join(' ');
+    if (h === 'can') {
+      if (tense === 'past') return neg ? ['could not', rest, extra] : (needAux ? ['could', rest, extra] : ['', 'could ' + rest, extra]);
+      if (tense === 'fut') return [neg ? 'will not be able to' : 'will be able to', rest, extra];
+      return neg ? ['cannot', rest, extra] : (needAux ? ['can', rest, extra] : ['', 'can ' + rest, extra]);
+    }
+    if (h === 'must') {
+      if (tense === 'past') return neg ? ['did not have to', rest, extra] : (needAux ? ['did', 'have to ' + rest, extra] : ['', 'had to ' + rest, extra]);
+      if (tense === 'fut') return [neg ? 'will not have to' : 'will have to', rest, extra];
+      return neg ? ['must not', rest, extra] : (needAux ? ['must', rest, extra] : ['', 'must ' + rest, extra]);
+    }
+    const [aux, v] = finite(h, tense, neg, s3, needAux);
+    return [aux, v + ' to ' + rest, extra];
+  }
+  const [aux, v] = finite(main, tense, neg, s3, needAux);
+  return [aux, v, extra];
+}
+function finite(v, tense, neg, s3, needAux) {
+  if (tense === 'fut') return [neg ? 'will not' : 'will', v];
+  if (needAux || neg) {
+    const aux = tense === 'past' ? 'did' : s3 ? 'does' : 'do';
+    return [aux + (neg ? ' not' : ''), v];
+  }
+  return ['', tense === 'past' ? enPast(v) : s3 ? en3s(v) : v];
+}
+const CONTRACT = { 'will not': "won't", 'do not': "don't", 'does not': "doesn't", 'did not': "didn't", 'cannot': "can't", 'could not': "couldn't", 'must not': "mustn't" };
+function vbase(a) {
+  const e = a.entries.find(x => x.p === 'v') || a.entries[0];
+  if (!e) return a.w;
+  const s = senses(e.m)[0];
+  return { 'be able': 'can' }[s] || s;
+}
+
+// Ringa NP (list of analyzed words) -> English phrase
+function npEn(words, role) {
+  if (!words || !words.length) return null;
+  // split at "de": possessed de possessor
+  const di = words.findIndex(a => a.root === 'de');
+  if (di > 0) {
+    const head = npEn(words.slice(0, di), role), owner = npEn(words.slice(di + 1), 'poss');
+    if (head && owner) {
+      const bare = head.text.replace(/^(the|a|an) /, '');
+      const text = owner.pron ? `${owner.poss} ${bare}` : `${owner.text.replace(/^(a|an) /, 'the ')}'s ${bare}`;
+      return { ...head, text };
+    }
+  }
+  const ei = words.findIndex(a => a.root === 'e' || a.root === 'o');
+  if (ei > 0) {
+    const a = npEn(words.slice(0, ei), role), b = npEn(words.slice(ei + 1), role);
+    if (a && b) return { text: `${a.text} ${words[ei].root === 'e' ? 'and' : 'or'} ${b.text}`, person: '3p', plural: true };
+  }
+  const nums = [], adjs = [], nouns = [], other = [];
+  let plural = false, dem = null, comp = '', pron = null;
+  for (const a of words) {
+    if (a.w && a.w.startsWith('«')) { (other.length ? other : nouns).push(a.w.replace(/[«»]/g, '')); continue; }
+    if (other.length) { const g0 = a.entries.length ? senses((a.entries.find(x => x.p !== 'gram') || a.entries[0]).m)[0] : a.w;
+      other.push(PRON_EN[a.root] ? PRON_EN[a.root][1] : (posOf(a) === 'n' ? 'the ' + g0 : g0)); continue; }
+    if (PRON_EN[a.root] && words.length === 1 + (a.pre.includes('ju') ? 0 : 0)) {
+      if (words.length === 1) { pron = a.root; continue; }
+    }
+    if (a.root === 'dito' || a.root === 'dato') { dem = a.root === 'dito' ? 'this' : 'that'; continue; }
+    if (a.root === 'pusu') { comp = 'more'; continue; }
+    if (a.root === 'masima') { comp = 'most'; continue; }
+    if (a.root === 'dan') { other.push('than'); continue; }
+    if (a.num !== null) { if (a.suf) adjs.push(ordinal(a.num)); else nums.push(a.num); continue; }
+    if (a.pre.includes('ju')) plural = true;
+    const p = posOf(a);
+    const g = a.entries.length ? (senses((a.entries.find(x => x.p !== 'gram') || a.entries[0]).m)[0]) : a.w;
+    if (other.length) { other.push(PRON_EN[a.root] ? PRON_EN[a.root][1] : (p === 'n' ? 'the ' + g : g)); continue; }
+    if (p === 'adj') adjs.push(comp ? (comp + ' ' + g) : g), comp = '';
+    else if (p === 'n' || p === 'pron' || p === '?' || p === 'int') nouns.push(g);
+    else adjs.push(g);
+  }
+  if (pron) {
+    const P = PRON_EN[pron];
+    const t = role === 'obj' ? P[1] : role === 'poss' ? (P[2] || P[0]) : P[0];
+    return { text: t, person: P[3], pron: true, poss: P[2] || P[0] };
+  }
+  if (!nouns.length && dem) return { text: dem, person: '3s' };
+  if (!nouns.length) {
+    const text = adjs.join(' and ') + (other.length ? ' ' + other.join(' ') : '');
+    return { text: comp ? comp + ' ' + text : text, person: '3s', adj: true };
+  }
+  let head = nouns[nouns.length - 1];
+  const mods = nouns.slice(0, -1);
+  const n = nums.reduce((s, x) => s + x, 0);
+  if (n > 1) plural = true;
+  if (plural) head = enPlural(head);
+  let det = '';
+  if (dem) det = plural ? (dem === 'this' ? 'these' : 'those') : dem;
+  else if (n) det = n === 1 ? 'one' : (n <= 10 ? NUM_EN[n] : String(n));
+  else if (!plural && !MASS.has(head) && !/^[A-Z]/.test(head) && head !== 'home') det = role === 'obj' || role === 'pred' ? 'a' : 'the';
+  let text = [det, ...adjs, ...mods, head].filter(Boolean).join(' ');
+  text = text.replace(/^a ([aeiou])/, 'an $1');
+  if (other.length) text += ' ' + other.join(' ');
+  return { text, person: plural ? '3p' : '3s', plural };
+}
+
+// ------------------------------------------------------------------ dictionary search
+function search(q) {
+  q = q.trim().toLowerCase();
+  if (!q) return [];
+  const hits = [];
+  for (const e of LEX) {
+    const sc = e.r === q ? 0 : senses(e.m).includes(q) ? 1 : e.r.startsWith(q) ? 2 : senses(e.m).some(s => s.startsWith(q)) ? 3 : new RegExp('\\b' + q.replace(/[^a-z ]/g, '')).test(e.m.toLowerCase()) ? 4 : -1;
+    if (sc >= 0) hits.push([sc, e]);
+  }
+  for (const [r, f] of Object.entries(FUNC)) {
+    if (LEX.some(e => e.r === r)) continue;
+    const sc = r === q ? 0 : f.m.toLowerCase().split(/[,;() ]+/).includes(q) ? 1 : r.startsWith(q) ? 2 : f.m.toLowerCase().includes(q) ? 4 : -1;
+    if (sc >= 0) hits.push([sc, { r, p: f.p === 'part' ? 'particle' : f.p, m: f.m, e: 'see 02-grammar.md', s: 'Grammar words' }]);
+  }
+  return hits.sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 40);
+}
+
+return { enToRinga, ringaToEn, ringaGloss, analyze, search, size: new Set(LEX.map(e => e.r).concat(Object.keys(FUNC))).size };
+}
+if (typeof module !== 'undefined') module.exports = makeRinga;
+
+</script>
+<script>
+{
+const R = makeRinga(LEX);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]);
+
+// ---- Shibo: romanized Ringa -> Private Use Area text (same rules as tools/shibo.py)
+const V = 'aeiou';
+const C = ['', 'p', 'b', 't', 'd', 'k', 'g', 'f', 'v', 's', 'z', 'sh', 'j', 'h', 'm', 'n', 'ny', 'w', 'r', 'y', 'ts', 'dz', 'ch'];
+const SIGN = { n: 0xEEB8, '.': 0xEEB9, ',': 0xEEBA, '?': 0xEEBB, '!': 0xEEBC };
+const GEMI = { kk: 'k', gg: 'g', ss: 's', zz: 'z', tt: 't', dd: 'd', pp: 'p', bb: 'b', mm: 'm', ff: 'f', vv: 'v', hh: 'h', ww: 'w', rr: 'r', yy: 'y', tts: 'ts', ddz: 'dz', ssh: 'sh', tch: 'ch', nny: 'ny' };
+const GK = Object.keys(GEMI).sort((a, b) => b.length - a.length);
+const CL = C.filter(Boolean).sort((a, b) => b.length - a.length);
+const cp = (c, v) => 0xEE00 + 8 * C.indexOf(c) + (v == null ? 5 : V.indexOf(v));
+function syllabify(word) {
+  const w = word.toLowerCase(); if (!/^[a-z']+$/.test(w)) throw 0;
+  const out = []; let i = 0;
+  while (i < w.length) {
+    const hit = GK.find(g => w.startsWith(g, i) && i + g.length < w.length && V.includes(w[i + g.length]));
+    if (hit) { const b = GEMI[hit]; out.push([b, null, '']); i += hit.length - b.length; continue }
+    const c = CL.find(c => w.startsWith(c, i)) || '';
+    if (!c && !V.includes(w[i])) throw 0;
+    const j = i + c.length;
+    if (j === w.length && c) { out.push([c, null, '']); break }
+    if (j >= w.length || !V.includes(w[j])) throw 0;
+    const v = w[j]; i = j + 1; let n = '';
+    if (w[i] === 'n') {
+      const nx = w[i + 1] || '';
+      if (nx === "'") { n = 'n'; i += 2 }
+      else if (nx === '' || (!V.includes(nx) && nx !== 'y' && nx !== 'n')) { n = 'n'; i += 1 }
+      else if (nx === 'n') { n = 'n'; i += 1 }
+    }
+    out.push([c, v, n]);
+  }
+  return out;
+}
+function wordToShibo(w) {
+  try { return syllabify(w).map(([c, v, n]) => String.fromCodePoint(cp(c, v)) + (n ? String.fromCodePoint(SIGN.n) : '')).join(''); }
+  catch (e) { return null; }
+}
+// returns [{t, plain}] so words that can't be written in Shibo (names, unknown words) stay readable
+function toShibo(text) {
+  const parts = [];
+  for (const tok of text.match(/«[^»]*»|[A-Za-z']+|[.,?!]|\s+|./g) || []) {
+    if (/^\s+$/.test(tok)) parts.push({ t: ' ' });
+    else if (SIGN[tok] && tok !== 'n') parts.push({ t: String.fromCodePoint(SIGN[tok]) });
+    else if (/^[A-Za-z']+$/.test(tok)) { const s = wordToShibo(tok); parts.push(s ? { t: s } : { t: tok, plain: true }); }
+    else if (tok.startsWith('«')) parts.push({ t: tok.slice(1, -1), plain: true });
+  }
+  return parts;
+}
+
+// ---- state
+let dir = 'en';     // 'en' = English -> Ringa, 'ri' = Ringa -> English
+let lastOut = '', lastShibo = '';
+const EX = {
+  en: ['I eat an apple.', 'The black cat ate the fish.', 'Do you drink coffee?', 'Where are you going?', 'I will not come tomorrow.', 'If you come, I will cook.', 'My friend reads three books.', 'Hello! How are you?'],
+  ri: ['Apo obu mi su eda.', 'Vata obu kato su dirinka.', 'Tu su zikomen kue?', 'In-hausu, kato su esuta.', 'Kafe obu mi su vori dirinka.', 'Dito su pusu dure dan dato.', 'Mi tema, kafe obu dirinka.', 'Hayo! Tu su hau kue?'],
+};
+function setDir(d, keep) {
+  dir = d;
+  const en = d === 'en';
+  $('from-lang').textContent = $('in-label').textContent = en ? 'English' : 'Ringa';
+  $('to-lang').textContent = $('out-label').textContent = en ? 'Ringa' : 'English';
+  $('src').placeholder = en ? 'Type an English sentence…' : 'Type Ringa, e.g. Apo obu mi su eda.';
+  $('examples').innerHTML = EX[d].map((e, i) => `<button class="chip" data-i="${i}">${esc(e)}</button>`).join('');
+  if (!keep) render();
+}
+
+function glossHTML(ringa) {
+  return R.ringaGloss(ringa).map(x => {
+    if (x.br) return '<span class="br"></span>';
+    const cls = [x.role || 'other', x.unknown ? 'unk' : ''].join(' ');
+    const entry = x.a && x.a.entries && x.a.entries[0];
+    const tip = x.name ? 'name' : x.unknown ? 'not in the dictionary' : entry ? `${entry.r} (${entry.p}): ${entry.m}${entry.e ? ' — from ' + entry.e : ''}` : x.g;
+    const shown = x.w.replace(/[«»]/g, '');
+    return `<span class="w ${cls}" title="${esc(tip)}"><b>${esc(shown)}</b><i>${esc(x.g)}</i></span>`;
+  }).join('');
+}
+
+function render() {
+  const text = $('src').value;
+  const showSh = $('t-shibo').checked, showGloss = $('t-gloss').checked;
+  const res = $('result');
+  if (!text.trim()) {
+    res.className = 'result empty';
+    res.textContent = dir === 'en' ? 'Apo obu mi su eda.' : 'I eat an apple.';
+    $('shibo').innerHTML = ''; $('gloss').innerHTML = ''; $('back').innerHTML = ''; $('notes').innerHTML = '';
+    $('actions').hidden = true; $('legend').hidden = true; $('shibo').hidden = true;
+    lastOut = '';
+    return;
+  }
+  res.className = 'result';
+  let ringa, notes, unknown;
+  if (dir === 'en') {
+    const r = R.enToRinga(text);
+    ringa = r.ringa; notes = r.notes; unknown = r.unknown;
+    lastOut = ringa.replace(/[«»]/g, '');
+    res.innerHTML = esc(ringa).replace(/«([^»]*)»/g, '<span class="unk" title="not in the dictionary">$1</span>');
+    const back = R.ringaToEn(ringa).english;
+    $('back').innerHTML = back ? `Reads back as: <b>${esc(back)}</b>` : '';
+  } else {
+    ringa = text;
+    const r = R.ringaToEn(text);
+    notes = r.notes; unknown = r.unknown;
+    lastOut = r.english;
+    res.textContent = r.english;
+    $('back').innerHTML = '';
+  }
+  // Shibo line: always of the Ringa side
+  const parts = toShibo(ringa);
+  lastShibo = parts.filter(p => !p.plain).map(p => p.t).join('');
+  $('shibo').innerHTML = parts.map(p => p.plain ? `<span class="plain">${esc(p.t)}</span>` : esc(p.t)).join('');
+  $('shibo').hidden = !showSh;
+  $('copy-sh').hidden = !showSh;
+  $('gloss').innerHTML = showGloss ? glossHTML(ringa) : '';
+  $('legend').hidden = !showGloss;
+  $('actions').hidden = false;
+  const n = [];
+  if (unknown.length) n.push(`<div class="note warn">Not in the dictionary yet: <b>${unknown.map(esc).join(', ')}</b>.</div>`);
+  for (const x of notes) n.push(`<div class="note">${esc(x)}</div>`);
+  $('notes').innerHTML = n.join('');
+  history.replaceState(null, '', '#' + dir + '=' + encodeURIComponent(text));
+}
+
+// ---- dictionary
+function renderDict() {
+  const q = $('q').value;
+  const hits = q.trim() ? R.search(q) : [];
+  if (!q.trim()) { $('dict').innerHTML = `<li class="empty">${R.size} words. Try <i>family</i>, <i>red</i>, <i>go</i> or <i>hausu</i>.</li>`; return; }
+  if (!hits.length) { $('dict').innerHTML = `<li class="empty">No match for “${esc(q)}”. The dictionary has ${R.size} core words; new ones are added in ringa/03-lexicon.md.</li>`; return; }
+  $('dict').innerHTML = hits.map(e => `<li data-r="${esc(e.r)}" data-m="${esc(e.m.split(/[,(;/]/)[0].trim())}" style="cursor:pointer"><span class="r">${esc(e.r)}</span><span class="m">${esc(e.p === 'num' ? e.m + ' (number)' : e.m)}</span><span class="p">${esc(e.p)}</span><span class="s2"><span>${esc(e.e || e.s || '')}</span><span class="sh">${esc(wordToShibo(e.r) || '')}</span></span></li>`).join('');
+}
+
+// ---- events
+let t;
+$('src').addEventListener('input', () => { clearTimeout(t); t = setTimeout(render, 120); });
+$('t-shibo').onchange = render; $('t-gloss').onchange = render;
+$('clear').onclick = () => { $('src').value = ''; render(); $('src').focus(); };
+$('swap').onclick = () => {
+  $('swap').classList.toggle('spin');
+  const out = lastOut;
+  setDir(dir === 'en' ? 'ri' : 'en', true);
+  if (out) $('src').value = out;
+  render();
+};
+$('examples').onclick = e => { const b = e.target.closest('.chip'); if (b) { $('src').value = EX[dir][b.dataset.i]; render(); } };
+$('q').addEventListener('input', renderDict);
+$('dict').onclick = e => {
+  const li = e.target.closest('li[data-r]'); if (!li) return;
+  const word = dir === 'en' ? li.dataset.m : li.dataset.r;
+  const s = $('src'); s.value = (s.value.trim() ? s.value.replace(/\s*$/, ' ') : '') + word; render(); s.focus();
+};
+function toast(m) { const el = $('toast'); el.textContent = m; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 1800); }
+async function copy(s, msg) { try { await navigator.clipboard.writeText(s); toast(msg); } catch (e) { toast('Copying is blocked here'); } }
+$('copy').onclick = () => copy(lastOut, 'Copied');
+$('copy-sh').onclick = () => copy(lastShibo, 'Copied Shibo text (needs the Shibo font to display)');
+$('share').onclick = () => copy(location.href, 'Link copied');
+
+// ---- start
+$('title-sh').textContent = wordToShibo('ringa');
+$('seal-n').textContent = R.size;
+const m = location.hash.match(/^#(en|ri)=(.*)$/);
+setDir(m ? m[1] : 'en', true);
+$('src').value = m ? decodeURIComponent(m[2]) : EX.en[0];
+render(); renderDict();
+}
+</script>
+</body>
+</html>

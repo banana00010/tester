@@ -26,6 +26,7 @@
 | `tools/build_shibo_font.py` | Builds the font from `shibo.py` |
 | `tools/generate_shibo.py` | Draws the code chart of all 142 signs (`shibo-chart.svg` / `.png`) |
 | `tools/render_shibo_text.py` | Converts romanized Ringa to Shibo text (Unicode) or a picture, and back |
+| [../docs/translator.html](../docs/translator.html) | English ↔ Ringa translator with word-by-word breakdown and Shibo output. Rebuild with `python3 tools/build_translator.py` after any lexicon edit; test with `node tools/test_translator.js` |
 
 ## The script
 
