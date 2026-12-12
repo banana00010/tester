@@ -12,6 +12,12 @@ Checks, and exits non-zero on any failure:
      reference and script docs is in the dictionary (after removing the
      prefixes zo- zi- nyu- ju- in- and the ordinal suffix -esu).
 Prints the dictionary size so the docs can quote a real number.
+
+Candidate mode, for proposing new words:
+  python3 tools/check_ringa.py --candidate WORD [WORD ...]
+checks each proposed word against the phonology and the current dictionary
+(exact clash, one-letter neighbours, prefix/suffix look-alikes) and exits
+non-zero if any candidate is illegal or already taken.
 """
 import os, re, sys
 
@@ -126,7 +132,59 @@ def example_sentences():
     return out
 
 
+def neighbours(a, b):
+    """True if a and b differ by one substitution, insertion or deletion."""
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b):
+        a, b = b, a
+    return any(b[:i] + b[i + 1:] == a for i in range(len(b)))
+
+
+def check_candidates(cands):
+    words = lexicon()
+    bad = 0
+    for raw in cands:
+        w = raw.strip().lower()
+        fails, warns = [], []
+        why = shape_error(w)
+        if why:
+            fails.append(f'breaks the phonology ({why})')
+        elif morae(w) > 4:
+            fails.append(f'{morae(w)} morae (max 4)')
+        if w in words:
+            fails.append(f'already in the dictionary: {"; ".join(words[w])}')
+        for p in PREFIXES:
+            if w.startswith(p) and len(w) > len(p) and known(w[len(p):], words):
+                fails.append(f'reads as {p}- + {w[len(p):]!r} (a grammar prefix on an existing word)')
+        if w.endswith('esu') and w[:-3] in words:
+            fails.append(f'reads as {w[:-3]!r} + ordinal -esu')
+        for p in PREFIXES + ('in',):
+            if w.startswith(p) and not any(f.startswith('reads as') for f in fails):
+                warns.append(f'starts with {p}-, which learners may parse as a prefix')
+        if not why and w[-1] not in VOWELS + 'n':
+            warns.append('ends in a bare consonant: loans and interjections only, not core words')
+        near = sorted(x for x in words if neighbours(w, x))
+        if near:
+            warns.append('one letter from: ' + ', '.join(f'{x} ({words[x][0]})' for x in near))
+        status = 'FAIL' if fails else ('WARN' if warns else 'OK')
+        bad += bool(fails)
+        print(f'{status} {w} ({morae(w) if not why else "?"} morae)')
+        for f in fails:
+            print(f'  - fail: {f}')
+        for x in warns:
+            print(f'  - warn: {x}')
+    return 1 if bad else 0
+
+
 def main():
+    if len(sys.argv) > 1:
+        if sys.argv[1] != '--candidate' or len(sys.argv) < 3:
+            print(__doc__)
+            return 2
+        return check_candidates(sys.argv[2:])
     words = lexicon()
     errors = []
 
