@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dictionary · Ringa</title>
+<meta name="description" content="Search the Ringa core dictionary in English or Ringa, with etymologies and Shibo spellings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<section class="pagehead" data-shibo="buku">
+  <div class="wrap">
+    <p class="eyebrow">Dictionary</p>
+    <h1>Every Ringa word</h1>
+    <p class="lede">Search in English or in Ringa. Each word shows where it comes from and how to write it in Shibo. Click a Shibo spelling to copy it.</p>
+  </div>
+</section>
+
+<div class="searchbar">
+  <div class="wrap">
+    <div class="search">
+      <input type="search" id="q" placeholder="Try “water”, “kato” or “German”…" autocomplete="off" spellcheck="false" aria-label="Search the dictionary">
+      <div class="seg" role="group" aria-label="Layout">
+        <button id="vGrid" class="on" aria-pressed="true">Cards</button>
+        <button id="vList" aria-pressed="false">List</button>
+      </div>
+      <button class="btn ghost" id="rand" style="padding:12px 16px">Random word</button>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</div>
+
+<main class="wrap" id="main" style="padding-bottom:70px">
+  <p class="count" id="count"></p>
+  <div class="entries" id="list"></div>
+</main>
+
+<script src="assets/shibo.js"></script>
+<script src="data/lexicon.js"></script>
+<script src="assets/site.js"></script>
+<script>
+(() => {
+  const S = window.Shibo, L = window.RINGA_LEXICON || [];
+  const $ = id => document.getElementById(id);
+  const strip = h => h.replace(/<[^>]+>/g, '');
+  const norm = s => strip(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const esc = s => s.replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]);
+  L.forEach((e, i) => { e.i = i; e.sh = S.convert(e.word.replace(/-$/, '')); e.hay = [norm(e.word), norm(e.meaning), norm(e.etym)]; });
+
+  const sections = [...new Set(L.map(e => e.section))];
+  let sec = 'All', q = '';
+  $('chips').innerHTML = ['All', ...sections].map(s =>
+    `<button class="chip${s === 'All' ? ' on' : ''}" data-s="${esc(s)}">${esc(s)}<i>${s === 'All' ? L.length : L.filter(e => e.section === s).length}</i></button>`).join('');
+  $('chips').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; sec = b.dataset.s; [...$('chips').children].forEach(c => c.classList.toggle('on', c === b)); draw(); };
+
+  function hl(html, term) {
+    if (!term) return html;
+    // highlight outside tags only
+    return html.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, txt) => tag || txt.replace(new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), x => `<mark>${x}</mark>`));
+  }
+  function score(e, t) {
+    if (!t) return 1;
+    const [w, m, et] = e.hay;
+    if (w === t) return 100;
+    if (w.startsWith(t)) return 80;
+    if (new RegExp(`(^|[^a-z])${t}([^a-z]|$)`).test(m)) return 70;
+    if (m.includes(t)) return 50;
+    if (w.includes(t)) return 40;
+    if (et.includes(t)) return 20;
+    return 0;
+  }
+  function card(e, t) {
+    const rel = e.related && e.related.length ? `<div class="rel">See also: ${e.related.map(r => `<a data-go="${r}">${r}</a>`).join(', ')}</div>` : '';
+    return `<article class="entry" id="w-${e.i}">
+      <div class="w">${hl(esc(e.word), t)}<span class="pos">${esc(e.posName || '')}</span></div>
+      <button class="g" title="Copy the Shibo spelling" data-copy="${e.sh}" style="background:none;border:0;cursor:copy;padding:0">${e.sh}</button>
+      <div class="body"><div class="m">${hl(e.meaning, t)}</div>${e.etym ? `<div class="e">from ${hl(e.etym.replace(/^from /, ''), t)}</div>` : ''}</div>
+      ${rel}
+    </article>`;
+  }
+  function draw() {
+    const t = norm(q.trim());
+    let rows = L.filter(e => sec === 'All' || e.section === sec).map(e => [score(e, t), e]).filter(r => r[0] > 0);
+    if (t) rows.sort((a, b) => b[0] - a[0] || a[1].word.localeCompare(b[1].word));
+    $('count').textContent = `${rows.length} ${rows.length === 1 ? 'word' : 'words'}${t ? ` matching “${q.trim()}”` : ''}${sec !== 'All' ? ` in ${sec}` : ''}`;
+    $('list').innerHTML = rows.length ? rows.map(r => card(r[1], t)).join('')
+      : `<div class="empty"><span class="sh">${S.convert('nyu')}</span>No word for that yet. Ringa coins new words by running an international root through the sound filter: see <a href="learn.html#l1">lesson 1</a>.</div>`;
+  }
+  $('q').addEventListener('input', e => { q = e.target.value; history.replaceState(null, '', q ? '#' + encodeURIComponent(q) : location.pathname); draw(); });
+  $('list').addEventListener('click', async e => {
+    const go = e.target.closest('[data-go]');
+    if (go) { $('q').value = q = go.dataset.go; draw(); window.scrollTo({ top: 0 }); return; }
+    const c = e.target.closest('[data-copy]');
+    if (c) { try { await navigator.clipboard.writeText(c.dataset.copy); c.style.opacity = .4; setTimeout(() => c.style.opacity = 1, 400); } catch (_) {} }
+  });
+  const view = list => { document.body.classList.toggle('view-list', list); $('vList').classList.toggle('on', list); $('vGrid').classList.toggle('on', !list); $('vList').setAttribute('aria-pressed', list); $('vGrid').setAttribute('aria-pressed', !list); };
+  $('vGrid').onclick = () => view(false); $('vList').onclick = () => view(true);
+  $('rand').onclick = () => { const e = L[Math.floor(Math.random() * L.length)]; $('q').value = q = e.word; draw(); };
+  if (location.hash) { q = decodeURIComponent(location.hash.slice(1)); $('q').value = q; }
+  draw();
+})();
+</script>
+</body>
+</html>

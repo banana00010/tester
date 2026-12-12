@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ringa Translator</title>
+<meta name="description" content="Translate between English and Ringa, the constructed language, and see the result in the Shibo script.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Same paper-and-ink look as the Shibo specimen (ringa/font/specimen.html):
+   washi ground, sumi ink, vermilion seal, indigo support; Shippori Mincho + Zen Kaku Gothic New. */
+@font-face{font-family:"Shibo";src:url(data:font/woff2;base64,/*SHIBO-WOFF2*/) format("woff2");font-display:block}
+:root{color-scheme:light dark;--bg:light-dark(#f4eee2,#15130f);--paper:light-dark(#fbf8f1,#1e1b16);--ink:light-dark(#1d1a16,#efe8da);--muted:light-dark(#6f665a,#a89f90);--line:light-dark(#e3dac8,#332e26);--grid:light-dark(#efe2d6,#2c2520);--seal:light-dark(#c8402c,#e86a52);--indigo:light-dark(#3d4a86,#97a3e0);--teal:light-dark(#23807a,#5cc2b8);--ochre:light-dark(#a8761c,#e0b55a);--soft:light-dark(#efe7d7,#26221c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.sh{font-family:"Shibo";font-feature-settings:normal}
+a{color:var(--seal)}
+header.wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.kicker{font:500 13px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--seal);margin:0 0 10px}
+h1{font:700 clamp(34px,5vw,52px)/1.05 "Shippori Mincho",Georgia,serif;letter-spacing:-.02em;margin:0}
+h1 .sh{color:var(--seal);font-size:.85em;margin-left:.25em;font-weight:400}
+.lede{color:var(--muted);margin:.6em 0 0;max-width:62ch}
+.seal{border:2px solid var(--seal);color:var(--seal);border-radius:6px;padding:8px 12px;font:500 13px/1.3 "Zen Kaku Gothic New",sans-serif;text-align:right;white-space:nowrap;transform:rotate(-1.5deg)}
+.seal b{display:block;font-size:18px}
+
+/* the translator sheet */
+.sheet{margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -28px rgba(60,40,20,.35)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:12px clamp(14px,2.4vw,24px);border-bottom:1px solid var(--line)}
+.dir{display:flex;align-items:center;gap:6px}
+.lang{font:700 17px "Shippori Mincho",serif;padding:6px 4px;min-width:84px;text-align:center}
+.swap{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:transform .25s,border-color .15s}
+.swap:hover{border-color:var(--seal);color:var(--seal)}
+.swap.spin{transform:rotate(180deg)}
+.toggles{display:flex;gap:16px;flex-wrap:wrap}
+.tg{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);cursor:pointer;user-select:none}
+.tg input{appearance:none;width:38px;height:22px;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .15s;margin:0}
+.tg input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--paper);transition:left .15s;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.tg input:checked{background:var(--seal)}
+.tg input:checked::after{left:19px}
+.tg input:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+.panes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.pane{padding:18px clamp(14px,2.4vw,26px) 18px;display:flex;flex-direction:column;gap:12px}
+.pane+.pane{border-left:1px solid var(--line)}
+.label{font:500 12px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+textarea{width:100%;min-height:190px;resize:vertical;font:500 21px/1.5 "Zen Kaku Gothic New",sans-serif;padding:0;border:0;background:transparent;color:var(--ink)}
+textarea:focus{outline:none}
+textarea::placeholder{color:var(--muted);opacity:.6}
+.examples{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 13px "Zen Kaku Gothic New",sans-serif;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--seal);color:var(--seal)}
+.out-pane{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:40px 40px;background-position:-1px -1px}
+.result{font:700 clamp(24px,2.8vw,32px)/1.35 "Shippori Mincho",Georgia,serif;letter-spacing:-.005em;min-height:1.35em;overflow-wrap:anywhere}
+.result .unk{color:var(--seal);border-bottom:2px dotted var(--seal)}
+.result.empty{color:var(--muted);font-weight:500;opacity:.55}
+.shibo{font-family:"Shibo";font-size:clamp(40px,5.4vw,64px);line-height:1.35;color:var(--ink);overflow-wrap:anywhere;word-break:break-all;padding:4px 0 0}
+.shibo .plain{font:500 .4em "Zen Kaku Gothic New",sans-serif;color:var(--muted);vertical-align:middle;margin:0 .2em}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:500 14px "Zen Kaku Gothic New",sans-serif;min-height:38px;padding:0 14px;border-radius:10px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{filter:brightness(1.15)}.btn.ghost:hover{border-color:var(--ink)}
+.back{font-size:14.5px;color:var(--muted)}
+.back b{color:var(--ink);font-weight:500}
+.gloss{display:flex;flex-wrap:wrap;gap:6px 6px;align-items:flex-start}
+.w{display:flex;flex-direction:column;align-items:center;padding:5px 9px 4px;border-radius:9px;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--muted);cursor:help}
+.w b{font:700 16px/1.2 "Shippori Mincho",serif}
+.w i{font:400 11.5px/1.3 "Zen Kaku Gothic New",sans-serif;font-style:normal;color:var(--muted);white-space:nowrap}
+.w.subj{border-top-color:var(--indigo)}.w.subj b{color:var(--indigo)}
+.w.obj{border-top-color:var(--seal)}.w.obj b{color:var(--seal)}
+.w.verb{border-top-color:var(--teal)}.w.verb b{color:var(--teal)}
+.w.goal,.w.topic{border-top-color:var(--ochre)}.w.goal b,.w.topic b{color:var(--ochre)}
+.w.part{background:transparent;border-style:dashed;border-top-style:solid;border-top-color:var(--line)}
+.w.part b{color:var(--muted)}
+.w.unk{border-color:var(--seal);border-style:dotted}
+.br{flex-basis:100%;height:0}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.notes{display:grid;gap:6px;font-size:14px}
+.note{background:color-mix(in srgb,var(--ochre) 12%,var(--paper));border:1px solid color-mix(in srgb,var(--ochre) 35%,transparent);border-radius:10px;padding:8px 12px}
+.note.warn{background:color-mix(in srgb,var(--seal) 10%,var(--paper));border-color:color-mix(in srgb,var(--seal) 35%,transparent)}
+[hidden]{display:none!important}
+
+/* lower band */
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+h2{font:700 clamp(24px,3vw,30px)/1.15 "Shippori Mincho",Georgia,serif;letter-spacing:-.01em;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:15px}
+.search{width:100%;font:500 17px "Zen Kaku Gothic New",sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.search:focus{outline:none;border-color:var(--seal)}
+.dict{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-height:520px;overflow:auto}
+.dict li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:9px 12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}
+.dict .r{font:700 18px "Shippori Mincho",serif}
+.dict .m{color:var(--ink)}
+.dict .p{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.dict .s2{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}
+.dict .s2 .sh{font-size:28px;line-height:1;color:var(--ink)}
+.dict .empty{color:var(--muted);background:transparent;border-style:dashed;display:block}
+.cards{display:grid;gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card h3{margin:0 0 10px;font:700 18px "Shippori Mincho",serif}
+.card p{margin:0;font-size:14.5px;color:var(--muted)}
+.tpl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 10px;font:700 15px "Shippori Mincho",serif}
+.tpl span{padding:6px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.tpl .o{color:var(--seal)}.tpl .s{color:var(--indigo)}.tpl .v{color:var(--teal)}.tpl .p{color:var(--muted);border-style:dashed;background:transparent}
+.pref{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center}
+.pref div{background:var(--bg);border-radius:8px;padding:8px 4px}
+.pref b{display:block;font:700 18px "Shippori Mincho",serif;color:var(--seal)}
+.pref small{color:var(--muted);font-size:12px}
+footer{color:var(--muted);font-size:13px}
+footer code,.card code{font:12.5px ui-monospace,Menlo,monospace;color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:14px;z-index:5}
+@media(max-width:860px){.panes,.split{grid-template-columns:minmax(0,1fr)}.pane+.pane{border-left:0;border-top:1px solid var(--line)}textarea{min-height:120px}}
+@media(max-width:560px){.seal{display:none}.lang{min-width:0;font-size:15px}.out-pane{background-size:32px 32px}}
+</style>
+</head>
+<body>
+<div class="band">
+  <header class="wrap">
+    <div>
+      <p class="kicker">Ringa · English</p>
+      <h1>Translator <span class="sh" id="title-sh" aria-hidden="true"></span></h1>
+      <p class="lede">Type English to get Ringa, or Ringa to get English. Every result comes with a word-by-word breakdown, so you can see how the object, subject and verb line up, and you can show it in the Shibo script.</p>
+    </div>
+    <div class="seal"><b id="seal-n">—</b>dictionary words · OSV</div>
+  </header>
+
+  <section class="wrap sheet" aria-label="Translator">
+    <div class="bar">
+      <div class="dir">
+        <span class="lang" id="from-lang">English</span>
+        <button class="swap" id="swap" title="Swap languages" aria-label="Swap languages">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></svg>
+        </button>
+        <span class="lang" id="to-lang">Ringa</span>
+      </div>
+      <div class="toggles">
+        <label class="tg"><input type="checkbox" id="t-shibo" checked> Shibo script</label>
+        <label class="tg"><input type="checkbox" id="t-gloss" checked> Word by word</label>
+      </div>
+    </div>
+    <div class="panes">
+      <div class="pane">
+        <div class="label"><span id="in-label">English</span><button class="btn ghost" id="clear" style="min-height:30px;padding:0 10px;font-size:13px">Clear</button></div>
+        <textarea id="src" spellcheck="false" autocomplete="off" aria-label="Text to translate"></textarea>
+        <div class="examples" id="examples"></div>
+      </div>
+      <div class="pane out-pane" aria-live="polite">
+        <div class="label"><span id="out-label">Ringa</span></div>
+        <div class="result" id="result"></div>
+        <div class="shibo" id="shibo"></div>
+        <div class="actions" id="actions">
+          <button class="btn" id="copy">Copy</button>
+          <button class="btn ghost" id="copy-sh">Copy Shibo text</button>
+          <button class="btn ghost" id="share">Copy link</button>
+        </div>
+        <div class="back" id="back"></div>
+        <div class="gloss" id="gloss"></div>
+        <div class="legend" id="legend">
+          <span style="--c:var(--seal)">object · obu</span><span style="--c:var(--indigo)">subject · su</span><span style="--c:var(--teal)">verb</span><span style="--c:var(--ochre)">place · topic</span>
+        </div>
+        <div class="notes" id="notes"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="band" style="padding-top:0">
+  <div class="wrap split">
+    <section>
+      <h2>Dictionary</h2>
+      <p class="sub">Search in either language. Click a word to add it to the translator.</p>
+      <input class="search" id="q" type="search" placeholder="cat, kato, water, eat…" autocomplete="off" spellcheck="false" aria-label="Search the dictionary">
+      <ul class="dict" id="dict"></ul>
+    </section>
+    <aside class="cards">
+      <div class="card">
+        <h3>How a Ringa sentence is built</h3>
+        <div class="tpl"><span class="o">apo</span><span class="p">obu</span><span class="s">mi</span><span class="p">su</span><span class="v">eda</span></div>
+        <p>Object first, then the subject, then the verb. The particle <b>obu</b> marks the object and <b>su</b> marks the subject, so <i>Apo obu mi su eda</i> is "I eat an apple". Adjectives follow their noun (<i>kato suvato</i>, black cat). Prepositions and numbers come before it (<i>in-hausu</i>, at home; <i>tiri kato</i>, three cats).</p>
+      </div>
+      <div class="card">
+        <h3>Four prefixes, no conjugation</h3>
+        <div class="pref">
+          <div><b>zo-</b><small>past</small></div><div><b>zi-</b><small>future</small></div><div><b>nyu-</b><small>not</small></div><div><b>ju-</b><small>plural</small></div>
+        </div>
+        <p style="margin-top:10px"><i>nyu-zo-eda</i> → <b>nyuzoeda</b>, "did not eat". Questions end in <b>kue</b>; <b>po</b> makes anything polite.</p>
+      </div>
+      <div class="card">
+        <h3>What it can and can't do</h3>
+        <p>This is a rule-based translator built from the grammar and the dictionary in the repository, with no AI. It handles everyday sentences: statements, questions, commands, tense, negation, plurals, possession, "if", "because" and "but". Words that are not in the dictionary yet are marked in red, and names are kept as they are. Ringa doesn't mark "a" vs "the", so English output picks one.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<div class="band" style="padding-top:0"><footer class="wrap">Ringa translator. The dictionary is read from <code>ringa/03-lexicon.md</code> by <code>tools/build_translator.py</code>; the grammar rules follow <code>ringa/02-grammar.md</code>. Shibo text uses the Shibo font (Private Use Area U+EE00–EEFF).</footer></div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const LEX = /*RINGA-LEXICON*/[];
+/*ENGINE*/
+</script>
+<script>
+{
+const R = makeRinga(LEX);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]);
+
+// ---- Shibo: romanized Ringa -> Private Use Area text (same rules as tools/shibo.py)
+const V = 'aeiou';
+const C = ['', 'p', 'b', 't', 'd', 'k', 'g', 'f', 'v', 's', 'z', 'sh', 'j', 'h', 'm', 'n', 'ny', 'w', 'r', 'y', 'ts', 'dz', 'ch'];
+const SIGN = { n: 0xEEB8, '.': 0xEEB9, ',': 0xEEBA, '?': 0xEEBB, '!': 0xEEBC };
+const GEMI = { kk: 'k', gg: 'g', ss: 's', zz: 'z', tt: 't', dd: 'd', pp: 'p', bb: 'b', mm: 'm', ff: 'f', vv: 'v', hh: 'h', ww: 'w', rr: 'r', yy: 'y', tts: 'ts', ddz: 'dz', ssh: 'sh', tch: 'ch', nny: 'ny' };
+const GK = Object.keys(GEMI).sort((a, b) => b.length - a.length);
+const CL = C.filter(Boolean).sort((a, b) => b.length - a.length);
+const cp = (c, v) => 0xEE00 + 8 * C.indexOf(c) + (v == null ? 5 : V.indexOf(v));
+function syllabify(word) {
+  const w = word.toLowerCase(); if (!/^[a-z']+$/.test(w)) throw 0;
+  const out = []; let i = 0;
+  while (i < w.length) {
+    const hit = GK.find(g => w.startsWith(g, i) && i + g.length < w.length && V.includes(w[i + g.length]));
+    if (hit) { const b = GEMI[hit]; out.push([b, null, '']); i += hit.length - b.length; continue }
+    const c = CL.find(c => w.startsWith(c, i)) || '';
+    if (!c && !V.includes(w[i])) throw 0;
+    const j = i + c.length;
+    if (j === w.length && c) { out.push([c, null, '']); break }
+    if (j >= w.length || !V.includes(w[j])) throw 0;
+    const v = w[j]; i = j + 1; let n = '';
+    if (w[i] === 'n') {
+      const nx = w[i + 1] || '';
+      if (nx === "'") { n = 'n'; i += 2 }
+      else if (nx === '' || (!V.includes(nx) && nx !== 'y' && nx !== 'n')) { n = 'n'; i += 1 }
+      else if (nx === 'n') { n = 'n'; i += 1 }
+    }
+    out.push([c, v, n]);
+  }
+  return out;
+}
+function wordToShibo(w) {
+  try { return syllabify(w).map(([c, v, n]) => String.fromCodePoint(cp(c, v)) + (n ? String.fromCodePoint(SIGN.n) : '')).join(''); }
+  catch (e) { return null; }
+}
+// returns [{t, plain}] so words that can't be written in Shibo (names, unknown words) stay readable
+function toShibo(text) {
+  const parts = [];
+  for (const tok of text.match(/«[^»]*»|[A-Za-z']+|[.,?!]|\s+|./g) || []) {
+    if (/^\s+$/.test(tok)) parts.push({ t: ' ' });
+    else if (SIGN[tok] && tok !== 'n') parts.push({ t: String.fromCodePoint(SIGN[tok]) });
+    else if (/^[A-Za-z']+$/.test(tok)) { const s = wordToShibo(tok); parts.push(s ? { t: s } : { t: tok, plain: true }); }
+    else if (tok.startsWith('«')) parts.push({ t: tok.slice(1, -1), plain: true });
+  }
+  return parts;
+}
+
+// ---- state
+let dir = 'en';     // 'en' = English -> Ringa, 'ri' = Ringa -> English
+let lastOut = '', lastShibo = '';
+const EX = {
+  en: ['I eat an apple.', 'The black cat ate the fish.', 'Do you drink coffee?', 'Where are you going?', 'I will not come tomorrow.', 'If you come, I will cook.', 'My friend reads three books.', 'Hello! How are you?'],
+  ri: ['Apo obu mi su eda.', 'Vata obu kato su dirinka.', 'Tu su zikomen kue?', 'In-hausu, kato su esuta.', 'Kafe obu mi su vori dirinka.', 'Dito su pusu dure dan dato.', 'Mi tema, kafe obu dirinka.', 'Hayo! Tu su hau kue?'],
+};
+function setDir(d, keep) {
+  dir = d;
+  const en = d === 'en';
+  $('from-lang').textContent = $('in-label').textContent = en ? 'English' : 'Ringa';
+  $('to-lang').textContent = $('out-label').textContent = en ? 'Ringa' : 'English';
+  $('src').placeholder = en ? 'Type an English sentence…' : 'Type Ringa, e.g. Apo obu mi su eda.';
+  $('examples').innerHTML = EX[d].map((e, i) => `<button class="chip" data-i="${i}">${esc(e)}</button>`).join('');
+  if (!keep) render();
+}
+
+function glossHTML(ringa) {
+  return R.ringaGloss(ringa).map(x => {
+    if (x.br) return '<span class="br"></span>';
+    const cls = [x.role || 'other', x.unknown ? 'unk' : ''].join(' ');
+    const entry = x.a && x.a.entries && x.a.entries[0];
+    const tip = x.name ? 'name' : x.unknown ? 'not in the dictionary' : entry ? `${entry.r} (${entry.p}): ${entry.m}${entry.e ? ' — from ' + entry.e : ''}` : x.g;
+    const shown = x.w.replace(/[«»]/g, '');
+    return `<span class="w ${cls}" title="${esc(tip)}"><b>${esc(shown)}</b><i>${esc(x.g)}</i></span>`;
+  }).join('');
+}
+
+function render() {
+  const text = $('src').value;
+  const showSh = $('t-shibo').checked, showGloss = $('t-gloss').checked;
+  const res = $('result');
+  if (!text.trim()) {
+    res.className = 'result empty';
+    res.textContent = dir === 'en' ? 'Apo obu mi su eda.' : 'I eat an apple.';
+    $('shibo').innerHTML = ''; $('gloss').innerHTML = ''; $('back').innerHTML = ''; $('notes').innerHTML = '';
+    $('actions').hidden = true; $('legend').hidden = true; $('shibo').hidden = true;
+    lastOut = '';
+    return;
+  }
+  res.className = 'result';
+  let ringa, notes, unknown;
+  if (dir === 'en') {
+    const r = R.enToRinga(text);
+    ringa = r.ringa; notes = r.notes; unknown = r.unknown;
+    lastOut = ringa.replace(/[«»]/g, '');
+    res.innerHTML = esc(ringa).replace(/«([^»]*)»/g, '<span class="unk" title="not in the dictionary">$1</span>');
+    const back = R.ringaToEn(ringa).english;
+    $('back').innerHTML = back ? `Reads back as: <b>${esc(back)}</b>` : '';
+  } else {
+    ringa = text;
+    const r = R.ringaToEn(text);
+    notes = r.notes; unknown = r.unknown;
+    lastOut = r.english;
+    res.textContent = r.english;
+    $('back').innerHTML = '';
+  }
+  // Shibo line: always of the Ringa side
+  const parts = toShibo(ringa);
+  lastShibo = parts.filter(p => !p.plain).map(p => p.t).join('');
+  $('shibo').innerHTML = parts.map(p => p.plain ? `<span class="plain">${esc(p.t)}</span>` : esc(p.t)).join('');
+  $('shibo').hidden = !showSh;
+  $('copy-sh').hidden = !showSh;
+  $('gloss').innerHTML = showGloss ? glossHTML(ringa) : '';
+  $('legend').hidden = !showGloss;
+  $('actions').hidden = false;
+  const n = [];
+  if (unknown.length) n.push(`<div class="note warn">Not in the dictionary yet: <b>${unknown.map(esc).join(', ')}</b>.</div>`);
+  for (const x of notes) n.push(`<div class="note">${esc(x)}</div>`);
+  $('notes').innerHTML = n.join('');
+  history.replaceState(null, '', '#' + dir + '=' + encodeURIComponent(text));
+}
+
+// ---- dictionary
+function renderDict() {
+  const q = $('q').value;
+  const hits = q.trim() ? R.search(q) : [];
+  if (!q.trim()) { $('dict').innerHTML = `<li class="empty">${R.size} words. Try <i>family</i>, <i>red</i>, <i>go</i> or <i>hausu</i>.</li>`; return; }
+  if (!hits.length) { $('dict').innerHTML = `<li class="empty">No match for “${esc(q)}”. The dictionary has ${R.size} core words; new ones are added in ringa/03-lexicon.md.</li>`; return; }
+  $('dict').innerHTML = hits.map(e => `<li data-r="${esc(e.r)}" data-m="${esc(e.m.split(/[,(;/]/)[0].trim())}" style="cursor:pointer"><span class="r">${esc(e.r)}</span><span class="m">${esc(e.p === 'num' ? e.m + ' (number)' : e.m)}</span><span class="p">${esc(e.p)}</span><span class="s2"><span>${esc(e.e || e.s || '')}</span><span class="sh">${esc(wordToShibo(e.r) || '')}</span></span></li>`).join('');
+}
+
+// ---- events
+let t;
+$('src').addEventListener('input', () => { clearTimeout(t); t = setTimeout(render, 120); });
+$('t-shibo').onchange = render; $('t-gloss').onchange = render;
+$('clear').onclick = () => { $('src').value = ''; render(); $('src').focus(); };
+$('swap').onclick = () => {
+  $('swap').classList.toggle('spin');
+  const out = lastOut;
+  setDir(dir === 'en' ? 'ri' : 'en', true);
+  if (out) $('src').value = out;
+  render();
+};
+$('examples').onclick = e => { const b = e.target.closest('.chip'); if (b) { $('src').value = EX[dir][b.dataset.i]; render(); } };
+$('q').addEventListener('input', renderDict);
+$('dict').onclick = e => {
+  const li = e.target.closest('li[data-r]'); if (!li) return;
+  const word = dir === 'en' ? li.dataset.m : li.dataset.r;
+  const s = $('src'); s.value = (s.value.trim() ? s.value.replace(/\s*$/, ' ') : '') + word; render(); s.focus();
+};
+function toast(m) { const el = $('toast'); el.textContent = m; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 1800); }
+async function copy(s, msg) { try { await navigator.clipboard.writeText(s); toast(msg); } catch (e) { toast('Copying is blocked here'); } }
+$('copy').onclick = () => copy(lastOut, 'Copied');
+$('copy-sh').onclick = () => copy(lastShibo, 'Copied Shibo text (needs the Shibo font to display)');
+$('share').onclick = () => copy(location.href, 'Link copied');
+
+// ---- start
+$('title-sh').textContent = wordToShibo('ringa');
+$('seal-n').textContent = R.size;
+const m = location.hash.match(/^#(en|ri)=(.*)$/);
+setDir(m ? m[1] : 'en', true);
+$('src').value = m ? decodeURIComponent(m[2]) : EX.en[0];
+render(); renderDict();
+}
+</script>
+</body>
+</html>

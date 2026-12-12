@@ -28,6 +28,7 @@
 | `tools/render_shibo_text.py` | Converts romanized Ringa to Shibo text (Unicode) or a picture, and back |
 | `tools/check_ringa.py` | Checks the whole dictionary and docs; `--candidate WORD ...` checks proposed new words |
 | [`../prompts/ringa-word-suggester.md`](../prompts/ringa-word-suggester.md) | Agent prompt that suggests new Ringa words by the rules and checks them for clashes |
+| [../docs/translator.html](../docs/translator.html) | English ↔ Ringa translator with word-by-word breakdown and Shibo output. Rebuild with `python3 tools/build_translator.py` after any lexicon edit; test with `node tools/test_translator.js` |
 
 ## The script
 
@@ -40,7 +41,7 @@ Ringa is written in **Shibo** — a flowing, brush-written featural syllabary wi
 1. **Grid:** every consonant (p b t d k g f v s z sh j h m n ny w r y ts dz ch) × every vowel (a e i o u) — 110 syllables + 5 bare vowels, no gaps, no allophony, no /l/.
 2. **Order:** Object–Subject–Verb. *Apo obu mi su eda.* — "I eat an apple."
 3. **Particles:** su (subj), obu (obj), tema (topic), de (of), go (to), bi (at/with), kue (?), anka (also), e (and), ya (right?).
-4. **Prefixes:** pa- past, fu- future, ne- not, mu- plural. Verbs never conjugate; nouns never decline.
+4. **Prefixes:** zo- past, zi- future, nyu- not, ju- plural. Verbs never conjugate; nouns never decline.
 5. **Adjuncts:** adjectives *after* nouns (*kato suvato* — black cat), prepositions *before* nouns (*in-hausu* — at home), numbers *before* nouns (*tiri kato* — three cats).
 
 ## What it takes to learn it

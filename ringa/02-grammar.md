@@ -179,8 +179,8 @@ Ringa has **prepositions**: they come *before* the noun phrase — a deliberate 
 | **in-** | *in* | at/in (locative prefix on the noun) | *in-hausu* — at home; *in-tokio* — in Tokyo |
 | **poru** | *por/for* | for (benefit) | *poru tu* — for you |
 | **kontora** | *contra* | against | *kontora vindo* — against the wind |
-| **minu** | *sin/sine* | without | *minu mone* — without money |
-| **bifo** | *ante* | before (time) | *bifo nota* — before night |
+| **minu** | *minus* | without | *minu mone* — without money |
+| **bifo** | *before/vor/voor* | before (time) | *bifo nota* — before night |
 | **posu** | *post* | after | *posu nota* — after night |
 | **supura** | *super* | above | *supura tabu* — above the table |
 | **subu** | *sub* | under | *subu tabu* — under the table |

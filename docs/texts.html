@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Ringa · sample texts · Ringa</title>
+<meta name="description" content="Short Ringa texts with word-by-word glosses, English translations and the Shibo spelling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<section class="pagehead" data-shibo="rese">
+  <div class="wrap">
+    <p class="eyebrow">Texts</p>
+    <h1>Read real Ringa</h1>
+    <p class="lede">Short texts, from first greetings to the course's graduation text. Turn on the word-by-word gloss to see how each sentence is built, switch on Shibo to read it in the native script, or hide the English and test yourself.</p>
+  </div>
+</section>
+
+<div class="searchbar">
+  <div class="wrap">
+    <div class="toggles" id="toggles">
+      <button class="toggle" data-c="show-gloss" aria-pressed="false">Word-by-word gloss</button>
+      <button class="toggle" data-c="show-shibo" aria-pressed="false">Shibo script</button>
+      <button class="toggle" data-c="hide-en" aria-pressed="false">Hide English (hover to peek)</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap narrow" style="padding-block:34px 80px" id="texts"></main>
+
+<script src="assets/shibo.js"></script>
+<script src="assets/site.js"></script>
+<script>
+(() => {
+  const S = window.Shibo;
+  /* Each line: [Ringa, gloss (word:GLOSS|...), English]. Every word is in the dictionary. */
+  const TEXTS = [
+    { id: 'hello', title: 'First meeting', level: ['Beginner', ''], intro: 'Two people meet in the morning.', lines: [
+      ['Hayo! Mogen gudo!', 'Hayo:hello|Mogen:morning|gudo:good', 'Hello! Good morning!'],
+      ['Hayo! Verukon po!', 'Hayo:hello|Verukon:welcome|po:POLITE', 'Hello! Welcome!'],
+      ['Ringa obu tu su taruku kue?', 'Ringa:Ringa|obu:OBJ|tu:you|su:SUBJ|taruku:speak|kue:Q', 'Do you speak Ringa?'],
+      ['Ya! Ringa su izi.', 'Ya:yes|Ringa:Ringa|su:SUBJ|izi:easy', 'Yes! Ringa is easy.'],
+      ['Sori, mi su nyukapi.', 'Sori:sorry|mi:I|su:SUBJ|nyukapi:NOT-understand', 'Sorry, I don\'t understand.'],
+      ['Gurashi! Chao!', 'Gurashi:thanks|Chao:bye', 'Thanks! Bye!'],
+    ]},
+    { id: 'cafe', title: 'At the café', level: ['Beginner', ''], intro: 'Ordering is easy when the object comes first: you name what you want, then who wants it.', lines: [
+      ['Hayo! Kafe o cha?', 'Hayo:hello|Kafe:coffee|o:or|cha:tea', 'Hello! Coffee or tea?'],
+      ['Cha obu mi su vori dirinka po.', 'Cha:tea|obu:OBJ|mi:I|su:SUBJ|vori:want|dirinka:drink|po:POLITE', 'I would like to drink tea, please.'],
+      ['Piza anka kue?', 'Piza:pizza|anka:also|kue:Q', 'Pizza too?'],
+      ['Ya! Kafe su dure kue?', 'Ya:yes|Kafe:coffee|su:SUBJ|dure:expensive|kue:Q', 'Yes! Is coffee expensive?'],
+      ['Nei, kafe su chipu.', 'Nei:no|kafe:coffee|su:SUBJ|chipu:cheap', 'No, coffee is cheap.'],
+      ['Piza su gusuta ya?', 'Piza:pizza|su:SUBJ|gusuta:delicious|ya:RIGHT?', 'The pizza is delicious, right?'],
+    ]},
+    { id: 'cat', title: 'The cat and the bird', level: ['Intermediate', 'mid'], intro: 'A tiny story. Notice the place phrases at the start of the sentence, and how “is” is never needed.', lines: [
+      ['In-hausu, kato suvato su esuta.', 'In-hausu:at-house|kato:cat|suvato:black|su:SUBJ|esuta:exist', 'In the house there is a black cat.'],
+      ['Supura tabu, fogu su esuta.', 'Supura:above|tabu:table|fogu:bird|su:SUBJ|esuta:exist', 'On the table there is a bird.'],
+      ['Fogu obu kato su veda.', 'Fogu:bird|obu:OBJ|kato:cat|su:SUBJ|veda:see', 'The cat sees the bird.'],
+      ['Aba fogu su rapa!', 'Aba:but|fogu:bird|su:SUBJ|rapa:fast', 'But the bird is fast!'],
+      ['Kato su sadu. Kato su pura.', 'Kato:cat|su:SUBJ|sadu:sad|Kato:cat|su:SUBJ|pura:cry', 'The cat is sad. The cat cries.'],
+      ['Aben tema, fisu obu kato su eda.', 'Aben:evening|tema:TOPIC|fisu:fish|obu:OBJ|kato:cat|su:SUBJ|eda:eat', 'In the evening, the cat eats fish.'],
+      ['Kato su hapi!', 'Kato:cat|su:SUBJ|hapi:happy', 'The cat is happy!'],
+    ]},
+    { id: 'graduation', title: 'Graduation text', level: ['After lesson 10', 'adv'], intro: 'The last text of the ten-lesson course. It uses every rule in the grammar.', lines: [
+      ['Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka.', 'Gesuta:yesterday|tema:TOPIC|in-kafe:at-café|piza:pizza|obu:OBJ|mi:I|su:SUBJ|zoeda:PAST-eat|e:and|cha:tea|obu:OBJ|furen:friend|su:SUBJ|zodirinka:PAST-drink', 'Yesterday at the café I ate pizza and my friend drank tea.'],
+      ['Gusuta po ya!', 'Gusuta:delicious|po:POLITE|ya:RIGHT?', 'Tasty, right?'],
+      ['Hoite tema, in-hausu, jukato su esuta.', 'Hoite:today|tema:TOPIC|in-hausu:at-house|jukato:PL-cat|su:SUBJ|esuta:exist', 'Today the cats are at home.'],
+      ['Gesuta fisu obu zoeda dato kato suvato su pura ya?', 'Gesuta:yesterday|fisu:fish|obu:OBJ|zoeda:PAST-eat|dato:that|kato:cat|suvato:black|su:SUBJ|pura:cry|ya:RIGHT?', 'The black cat that ate the fish yesterday is crying, right?'],
+      ['Dito su buku de furen.', 'Dito:this|su:SUBJ|buku:book|de:OF|furen:friend', 'This is my friend\'s book.'],
+      ['Kato suvato su subu sutoru doma.', 'Kato:cat|suvato:black|su:SUBJ|subu:under|sutoru:chair|doma:sleep', 'The black cat sleeps under the chair.'],
+      ['Venta! Tumoro anka, kafe go mi su zikomen.', 'Venta:wait|Tumoro:tomorrow|anka:also|kafe:café|go:TO|mi:I|su:SUBJ|zikomen:FUT-come', 'Wait! Tomorrow too, I\'ll come to the café.'],
+      ['Gurashi, chao!', 'Gurashi:thanks|chao:bye', 'Thanks, bye!'],
+    ]},
+  ];
+  const esc = s => s.replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]);
+  document.getElementById('texts').innerHTML = TEXTS.map(t => `
+    <article class="textcard reveal" id="${t.id}">
+      <header><div><h2 style="margin-bottom:4px">${t.title}</h2><p class="muted" style="margin:0">${t.intro}</p></div><span class="level ${t.level[1]}">${t.level[0]}</span></header>
+      ${t.lines.map(([r, g, e]) => `<div class="line">
+        <div class="shibo" aria-hidden="true">${S.convert(r)}</div>
+        <div class="ro">${esc(r)}</div>
+        <div class="ilg" data-g="${esc(g)}"></div>
+        <div class="en">${esc(e)}</div>
+      </div>`).join('')}
+    </article>`).join('');
+  renderGloss();
+  document.querySelectorAll('#texts .reveal').forEach(el => el.classList.add('in'));
+  const saved = JSON.parse(localStorage.getItem('ringa-text-toggles') || '{}');
+  document.querySelectorAll('.toggle').forEach(b => {
+    const set = on => { document.body.classList.toggle(b.dataset.c, on); b.setAttribute('aria-pressed', on); saved[b.dataset.c] = on; localStorage.setItem('ringa-text-toggles', JSON.stringify(saved)); };
+    set(!!saved[b.dataset.c]);
+    b.onclick = () => set(b.getAttribute('aria-pressed') !== 'true');
+  });
+})();
+</script>
+</body>
+</html>
