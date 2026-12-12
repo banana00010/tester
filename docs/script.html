@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shibo, the Ringa script · Ringa</title>
+<meta name="description" content="Shibo is Ringa's brush-written featural syllabary: 4 heads, 4 changes, a voicing mark and 5 stem endings. Full chart and live converter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<section class="pagehead" data-shibo="shibo">
+  <div class="wrap">
+    <p class="eyebrow">The script</p>
+    <h1>Shibo: the shape is the sound</h1>
+    <p class="lede">Shibo is a flowing, brush-written syllabary. Each sign is a small <b>head</b> for the consonant and a falling <b>stem</b> whose ending is the vowel. Learn 4 heads, 4 changes, 1 voicing mark and 5 endings, and you can read all 137 signs.</p>
+  </div>
+</section>
+
+<section class="band tight" style="padding-top:0">
+  <div class="wrap">
+    <div class="converter">
+      <div class="page">
+        <div class="out" id="out" aria-live="polite"></div>
+        <div class="gl" id="gl"></div>
+        <div class="err" id="err" hidden></div>
+      </div>
+      <div class="controls">
+        <input id="src" value="Hayo! Ringa shibo." aria-label="Type romanized Ringa" autocomplete="off" spellcheck="false">
+        <div class="presets" id="presets">Try:</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">Step 1 · The head</p><h2>Where the sound is made</h2></div>
+      <p class="muted">The head's shape is a picture of the place in the mouth. One regular change shows how the air comes out. All signs below are shown with the vowel <i>a</i>.</p>
+    </div>
+    <div class="matrix" id="matrix"></div>
+    <div class="tip" style="margin-top:22px"><b>Voicing is always the same mark.</b> Every voiced sound is its voiceless sign plus two short marks at the top right, like Japanese <i>dakuten</i> but with no exceptions: p→b, t→d, k→g, f→v, s→z, sh→j, ts→dz.
+      <div style="display:flex;gap:28px;flex-wrap:wrap;margin-top:10px" id="voicing"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">Step 2 · The stem</p><h2>How the stem ends is the vowel</h2></div>
+      <p class="muted">The stem falls from the top right. A small ring in place of the head means “no consonant”, so these are the five bare vowels.</p>
+    </div>
+    <div class="feature-grid" id="vowels"></div>
+  </div>
+</section>
+
+<section class="band paper">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">The full chart</p><h2>All 137 syllable signs</h2></div>
+      <p class="muted">Rows are consonants, columns are vowels. The last column is the bare consonant, written small on the line, like the small Japanese っ. Click any sign to add it to the converter above.</p>
+    </div>
+    <div class="chart-wrap"><table class="chart" id="chart"></table></div>
+    <div class="legend">
+      <span><i style="background:var(--seal)"></i>lips (bowl)</span>
+      <span><i style="background:var(--teal)"></i>tongue tip (dash)</span>
+      <span><i style="background:var(--indigo)"></i>palate (curl)</span>
+      <span><i style="background:var(--gold)"></i>back of the tongue (angle)</span>
+      <span><i style="background:var(--muted)"></i>no consonant (ring)</span>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">Extra signs</p><h2>Final -n and punctuation</h2></div>
+      <p class="muted">Final <i>-n</i> is its own hook that follows the syllable it closes: <i>pan</i> = <i>pa</i> + hook. Spaces between words are optional, because particles already mark where words end.</p>
+    </div>
+    <div class="feature-grid" id="signs"></div>
+  </div>
+</section>
+
+<section class="band ink">
+  <div class="wrap narrow">
+    <p class="eyebrow">For the technically curious</p>
+    <h2>Shibo in Unicode</h2>
+    <p>Shibo lives in the Private Use Area at <b>U+EE00–U+EEFF</b>, a range that the ConScript registries leave free. Each sign's code point is <code>U+EE00 + 8 × row + column</code>, where row is the consonant (0 = none) and column is the vowel (a e i o u, then 5 = bare). The <a href="https://github.com/pastelrbx/tester/tree/main/ringa/font">Shibo font</a> (TTF and WOFF2) is free to use, and the text you type above can be copied as real Shibo characters.</p>
+    <p style="margin:0"><button class="btn seal" id="copy">Copy the converter's Shibo text</button> <span id="copied" class="muted" style="margin-left:10px"></span></p>
+  </div>
+</section>
+
+<script src="assets/shibo.js"></script>
+<script src="assets/site.js"></script>
+<script>
+(() => {
+  const S = window.Shibo, { V, C, cp, ch, SIGN } = S;
+  const $ = id => document.getElementById(id);
+  const esc = s => s.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m]);
+  const COLOR = { none: 'var(--muted)', lips: 'var(--seal)', tip: 'var(--teal)', palate: 'var(--indigo)', back: 'var(--gold)' };
+  let last = '';
+
+  function render() {
+    const t = $('src').value;
+    try {
+      const u = S.units(t);
+      last = u.map(x => x.s).join('');
+      $('out').innerHTML = u.filter(x => x.s).map(x => x.l == null ? ' ' :
+        `<span class="mora" title="${esc(x.l)} · U+${x.s.codePointAt(0).toString(16).toUpperCase()}">${x.s}</span>`).join('');
+      $('gl').innerHTML = u.filter(x => x.l).map(x => `<span>${esc(x.l)}</span>`).join('');
+      $('err').hidden = true;
+    } catch (e) { $('err').textContent = e; $('err').hidden = false; }
+  }
+  $('src').addEventListener('input', render);
+  const P = ['Hayo! Ringa shibo.', 'Pan obu kindu su eda!', 'Apo obu mi su eda.', 'Kafe o cha?', 'Gurashi, chao!'];
+  $('presets').insertAdjacentHTML('beforeend', P.map((p, i) => `<button data-i="${i}">${esc(p)}</button>`).join(''));
+  $('presets').onclick = e => { const b = e.target.closest('button'); if (b) { $('src').value = P[b.dataset.i]; render(); } };
+  $('copy').onclick = async () => { try { await navigator.clipboard.writeText(last); $('copied').textContent = 'Copied.'; } catch (e) { $('copied').textContent = 'Copying is blocked here.'; } };
+
+  // heads x manners
+  const places = [['lips', 'bowl'], ['tongue tip', 'dash'], ['palate', 'curl'], ['back', 'angle']];
+  const rows = [['Stop', 'plain head', ['p', 't', '', 'k']], ['Fricative', 'tick beside', ['f', 's', 'sh', 'h']], ['Nasal', 'head closes into a loop', ['m', 'n', 'ny', '']],
+    ['Approximant', 'head becomes a wave', ['w', 'r', 'y', '']], ['Affricate', 'tick across the head', ['', 'ts', 'ch', '']]];
+  $('matrix').innerHTML = '<span></span>' + places.map(([p, s]) => `<span class="h">${p}<br><span style="text-transform:none;letter-spacing:0;font-weight:500">${s}</span></span>`).join('') +
+    rows.map(([m, d, cs]) => `<span class="m"><span><b>${m}</b>${d}</span></span>` + cs.map(c => c ?
+      `<span class="s"><span class="sh">${ch(cp(c, 'a'))}</span><small>${c}a</small></span>` : '<span class="s none"></span>').join('')).join('');
+  $('voicing').innerHTML = [['p', 'b'], ['t', 'd'], ['k', 'g'], ['s', 'z'], ['sh', 'j']].map(([a, b]) =>
+    `<span style="display:flex;align-items:center;gap:8px"><span class="sh" style="font-size:40px">${ch(cp(a, 'a'))}</span><span class="muted">→</span><span class="sh" style="font-size:40px">${ch(cp(b, 'a'))}</span><small class="muted">${a}a → ${b}a</small></span>`).join('');
+
+  const endings = [['hook', 'turns back up to the left'], ['zig', 'a zig, then a long sweep right'], ['tick', 'plain stem, a short tick low beside it'], ['loop', 'a round loop crossing the stem'], ['curl', 'swings right and back in over itself']];
+  $('vowels').innerHTML = [...V].map((v, i) => `<div class="feat"><span class="sh">${ch(cp('', v))}</span><b>${v} · ${endings[i][0]}</b><small>${endings[i][1]}</small></div>`).join('');
+
+  const head = '<tr><th></th>' + [...V, 'bare'].map(v => `<th>${v}</th>`).join('') + '</tr>';
+  $('chart').innerHTML = head + C.map(c => `<tr><th class="row"><i style="background:${COLOR[S.PLACE[c]]}"></i>${c || 'Ø'}</th>` +
+    [...V, null].map(v => (v == null && !c) ? '<td></td>' :
+      `<td${v == null ? ' class="bare"' : ''}><button class="cell" data-r="${v == null ? c : c + v}" title="U+${cp(c, v).toString(16).toUpperCase()}"><span class="g">${ch(cp(c, v))}</span><span class="l">${v == null ? c : c + v}</span></button></td>`).join('') + '</tr>').join('');
+  $('chart').onclick = e => { const b = e.target.closest('.cell'); if (!b) return; $('src').value += b.dataset.r; render(); $('src').scrollIntoView({ behavior: 'smooth', block: 'center' }); };
+
+  $('signs').innerHTML = [['n', 'final -n hook'], ['.', 'full stop'], [',', 'comma'], ['?', 'question'], ['!', 'exclamation']].map(([k, l]) =>
+    `<div class="feat"><span class="sh">${ch(SIGN[k])}</span><b>${k === 'n' ? '-n' : k}</b><small>${l} · U+${SIGN[k].toString(16).toUpperCase()}</small></div>`).join('');
+  render();
+})();
+</script>
+</body>
+</html>
