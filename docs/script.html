@@ -14,7 +14,6 @@
 
 <section class="pagehead" data-shibo="shibo">
   <div class="wrap">
-    <p class="eyebrow">The script</p>
     <h1>Shibo: the shape is the sound</h1>
     <p class="lede">Shibo is a flowing, brush-written syllabary. Each sign is a small <b>head</b> for the consonant and a falling <b>stem</b> whose ending is the vowel. Learn 4 heads, 4 changes, 1 voicing mark and 5 endings, and you can read all 137 signs.</p>
   </div>
@@ -62,7 +61,7 @@
 <section class="band paper">
   <div class="wrap">
     <div class="section-head">
-      <div><p class="eyebrow">The full chart</p><h2>All 137 syllable signs</h2></div>
+      <div><h2>All 137 syllable signs</h2></div>
       <p class="muted">Rows are consonants, columns are vowels. The last column is the bare consonant, written small on the line, like the small Japanese っ. Click any sign to add it to the converter above.</p>
     </div>
     <div class="chart-wrap"><table class="chart" id="chart"></table></div>
@@ -79,7 +78,7 @@
 <section class="band">
   <div class="wrap">
     <div class="section-head">
-      <div><p class="eyebrow">Extra signs</p><h2>Final -n and punctuation</h2></div>
+      <div><h2>Final -n and punctuation</h2></div>
       <p class="muted">Final <i>-n</i> is its own hook that follows the syllable it closes: <i>pan</i> = <i>pa</i> + hook. Spaces between words are optional, because particles already mark where words end.</p>
     </div>
     <div class="feature-grid" id="signs"></div>
@@ -88,7 +87,7 @@
 
 <section class="band ink">
   <div class="wrap narrow">
-    <p class="eyebrow">For the technically curious</p>
+    
     <h2>Shibo in Unicode</h2>
     <p>Shibo lives in the Private Use Area at <b>U+EE00–U+EEFF</b>, a range that the ConScript registries leave free. Each sign's code point is <code>U+EE00 + 8 × row + column</code>, where row is the consonant (0 = none) and column is the vowel (a e i o u, then 5 = bare). The <a href="https://github.com/pastelrbx/tester/tree/main/ringa/font">Shibo font</a> (TTF and WOFF2) is free to use, and the text you type above can be copied as real Shibo characters.</p>
     <p style="margin:0"><button class="btn seal" id="copy">Copy the converter's Shibo text</button> <span id="copied" class="muted" style="margin-left:10px"></span></p>

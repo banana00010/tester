@@ -15,88 +15,69 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow">A constructed language</p>
-      <h1>Sounds like Japanese.<br><span class="accent">Speaks to everyone.</span></h1>
-      <p class="lede">Ringa takes the clean, even rhythm of Japanese and fills it with words the whole world already half-knows: <i>vata</i> water, <i>buku</i> book, <i>muzika</i> music. About thirty grammar rules, nothing conjugates, and it has its own brush script, Shibo.</p>
+      <h1>A small language that sounds like Japanese and borrows from everyone.</h1>
+      <p class="lede">Ringa keeps the even rhythm of Japanese but fills it with words much of the world already half-knows: <i>vata</i> water, <i>buku</i> book, <i>muzika</i> music. There are about thirty grammar rules, nothing conjugates, and it has its own brush script, Shibo.</p>
       <div class="cta">
-        <a class="btn seal" href="learn.html">Start lesson 1 →</a>
+        <a class="btn seal" href="learn.html">Start lesson 1</a>
         <a class="btn ghost" href="dictionary.html">Browse the dictionary</a>
       </div>
     </div>
-    <figure class="scroll-card" style="margin:0" aria-live="polite">
-      <span class="hanko" aria-hidden="true" data-shibo="ri"></span>
-      <div class="big" id="heroShibo"></div>
-      <div class="roman" id="heroRoman"></div>
-      <p class="trans" id="heroTrans"></p>
-      <div class="dots" id="heroDots"></div>
+    <figure class="sample" aria-live="polite">
+      <div class="sample-sheet"><div class="big" id="heroShibo"></div></div>
+      <figcaption>
+        <div class="roman" id="heroRoman"></div>
+        <p class="trans" id="heroTrans"></p>
+        <div class="sample-nav">
+          <button class="step" id="heroPrev" aria-label="Previous example">‹</button>
+          <span id="heroCount"></span>
+          <button class="step" id="heroNext" aria-label="Next example">›</button>
+        </div>
+      </figcaption>
     </figure>
-  </div>
-</section>
-
-<section class="band tight">
-  <div class="wrap">
-    <div class="stats reveal">
-      <div><b id="statWords">350+</b><span>core words, every one with its international roots</span></div>
-      <div><b>115</b><span>syllables, a complete grid with no gaps</span></div>
-      <div><b>~30</b><span>grammar items in total. That is the whole grammar.</span></div>
-      <div><b>0</b><span>words taken from Japanese. It only sounds that way.</span></div>
-    </div>
   </div>
 </section>
 
 <section class="band paper">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <p class="eyebrow">Explore</p>
-        <h2>Everything you need, in one place</h2>
-      </div>
-      <p class="muted">Ringa is small on purpose. You can read the whole grammar in an afternoon and hold a simple conversation after a weekend.</p>
-    </div>
-    <div class="cards">
-      <a class="card reveal" href="dictionary.html"><div class="glyph" data-shibo="buku"></div><h3>Dictionary</h3><p>Search every word in English or Ringa, see where it comes from, and how it looks in Shibo.</p><span class="more">Look up a word →</span></a>
-      <a class="card reveal" href="learn.html"><div class="glyph" data-shibo="apuna"></div><h3>Learn</h3><p>Ten short lessons, from the sound grid to relative clauses, each with a quick self-check.</p><span class="more">Begin →</span></a>
-      <a class="card reveal" href="script.html"><div class="glyph" data-shibo="shibo"></div><h3>Shibo script</h3><p>A flowing syllabary where the shape is the sound. Learn 4 heads, 4 changes and 5 endings.</p><span class="more">See the chart →</span></a>
-      <a class="card reveal" href="texts.html"><div class="glyph" data-shibo="rese"></div><h3>Texts</h3><p>Read real Ringa: greetings, a day at the café, a short story, with word-by-word glosses.</p><span class="more">Start reading →</span></a>
-      <a class="card reveal" href="translator.html"><div class="glyph" data-shibo="taruku"></div><h3>Translator</h3><p>Type English or Ringa and see it the other way round, with the Shibo spelling.</p><span class="more">Try it →</span></a>
-    </div>
+    <h2 class="reveal">Where to go next</h2>
+    <p class="muted intro reveal">The whole grammar fits in an afternoon. <span id="statWords">350+</span> words, 115 syllables, and not one word taken from Japanese.</p>
+    <nav class="index" aria-label="Sections">
+      <a class="row reveal" href="dictionary.html"><span class="glyph" data-shibo="buku"></span><span><b>Dictionary</b><small>Every word in English and Ringa, where it comes from, and how it looks in Shibo.</small></span></a>
+      <a class="row reveal" href="learn.html"><span class="glyph" data-shibo="apuna"></span><span><b>Learn</b><small>Ten short lessons, from the sound grid to relative clauses, each with a self-check.</small></span></a>
+      <a class="row reveal" href="script.html"><span class="glyph" data-shibo="shibo"></span><span><b>Shibo script</b><small>A brush syllabary where the shape is the sound: 4 heads, 4 changes, 5 endings.</small></span></a>
+      <a class="row reveal" href="texts.html"><span class="glyph" data-shibo="rese"></span><span><b>Texts</b><small>Greetings, a day at the café and a short story, glossed word by word.</small></span></a>
+      <a class="row reveal" href="translator.html"><span class="glyph" data-shibo="taruku"></span><span><b>Translator</b><small>Type English or Ringa and get the other, with the Shibo spelling.</small></span></a>
+    </nav>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap narrow">
-    <p class="eyebrow reveal">The language in five rules</p>
-    <h2 class="reveal">Learn these, and the rest is words</h2>
-    <p class="lede reveal" style="margin-bottom:28px">Every noun wears a small tag that says what it does in the sentence. Because of that, Ringa can use the world's rarest word order, object first, and never get confusing.</p>
-    <div class="rules">
-      <div class="rule reveal"><div><h3>Object, then subject, then verb</h3><p><span class="ex"><b>Apo obu mi su eda.</b></span> “I eat an apple.” Literally: <i>an apple, I, eat</i>.</p></div></div>
-      <div class="rule reveal"><div><h3>Particles label every noun</h3><p><b class="r">su</b> marks the doer, <b class="r">obu</b> the thing done to, <b class="r">tema</b> what we are talking about, <b class="r">de</b> “of”. Ten particles in all.</p></div></div>
-      <div class="rule reveal"><div><h3>Four prefixes do all the bending</h3><p><b class="r">zo-</b> past, <b class="r">zi-</b> future, <b class="r">nyu-</b> not, <b class="r">ju-</b> plural. <span class="ex"><b>nyuzoveda</b></span> “did not see”. Verbs never conjugate.</p></div></div>
-      <div class="rule reveal"><div><h3>Adjectives come after the noun</h3><p><span class="ex"><b>kato suvato</b></span> “black cat”. Numbers come before: <span class="ex"><b>tiri kato suvato</b></span> “three black cats”.</p></div></div>
-      <div class="rule reveal"><div><h3>Prepositions come before</h3><p><span class="ex"><b>in-hausu</b></span> “at home”, <span class="ex"><b>poru tu</b></span> “for you”, <span class="ex"><b>subu tabu</b></span> “under the table”.</p></div></div>
-    </div>
+    <h2 class="reveal">The grammar in five rules</h2>
+    <p class="lede reveal">Every noun carries a small tag that says what it does in the sentence. That is why Ringa can put the object first and still never be confusing.</p>
+    <dl class="rules">
+      <div class="reveal"><dt>Object, then subject, then verb.</dt><dd><div class="ilg" data-g="Apo:apple|obu:OBJ|mi:I|su:SUBJ|eda:eat"></div><p class="free">I eat an apple.</p></dd></div>
+      <div class="reveal"><dt>Particles label every noun.</dt><dd><p><b class="r">su</b> marks the doer, <b class="r">obu</b> the thing done to, <b class="r">tema</b> the topic, <b class="r">de</b> “of”. There are ten particles.</p></dd></div>
+      <div class="reveal"><dt>Four prefixes do all the bending.</dt><dd><div class="ilg" data-g="nyu-zo-veda:NOT-PAST-see"></div><p class="free">did not see. <b class="r">zo-</b> past, <b class="r">zi-</b> future, <b class="r">nyu-</b> not, <b class="r">ju-</b> plural.</p></dd></div>
+      <div class="reveal"><dt>Adjectives follow the noun, numbers go before it.</dt><dd><div class="ilg" data-g="tiri:three|kato:cat|suvato:black"></div><p class="free">three black cats</p></dd></div>
+      <div class="reveal"><dt>Prepositions go first.</dt><dd><p><b>in-hausu</b> at home, <b>poru tu</b> for you, <b>subu tabu</b> under the table.</p></dd></div>
+    </dl>
   </div>
 </section>
 
 <section class="band ink">
   <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <p class="eyebrow">Where the words come from</p>
-        <h2>Roots you already know</h2>
-      </div>
-      <p class="muted">Every word starts as an international root, then passes through Ringa's sound filter: <i>l</i> becomes <i>r</i>, clusters get a vowel, and words stay short.</p>
-    </div>
-    <div class="cards" id="roots" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))"></div>
+    <h2 class="reveal">Roots you already know</h2>
+    <p class="muted intro reveal">Each word starts as a root several languages share, then goes through Ringa's sound filter: <i>l</i> becomes <i>r</i>, clusters get a vowel, and words stay short.</p>
+    <div class="roots reveal" id="roots"></div>
   </div>
 </section>
 
 <section class="band">
-  <div class="wrap narrow" style="text-align:center">
-    <p class="eyebrow reveal">First words</p>
-    <h2 class="reveal">Say hello</h2>
-    <div class="cards reveal" style="margin-top:26px;text-align:left" id="hello"></div>
-    <p style="margin-top:34px" class="reveal"><a class="btn" href="learn.html">Take the ten lessons →</a></p>
+  <div class="wrap narrow">
+    <h2 class="reveal">First words</h2>
+    <ul class="phrases reveal" id="hello"></ul>
+    <p class="reveal" style="margin-top:34px"><a class="btn" href="learn.html">Take the ten lessons</a></p>
   </div>
 </section>
 
@@ -113,19 +94,28 @@
     ['Pan obu kindu su eda!', 'The child eats bread!'],
     ['Tumoro ya! Chao!', 'See you tomorrow! Bye!'],
   ];
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fig = document.querySelector('.sample');
   let i = 0, timer;
-  const dots = document.getElementById('heroDots');
-  dots.innerHTML = lines.map((_, k) => `<button aria-label="Example ${k + 1}"></button>`).join('');
   function show(k) {
     i = (k + lines.length) % lines.length;
     const [r, t] = lines[i];
-    document.getElementById('heroShibo').textContent = S.convert(r, { spaces: false });
+    // one span per word, one per glyph, so a long sentence wraps between words and each glyph can be "written" in turn
+    let n = 0;
+    document.getElementById('heroShibo').innerHTML = r.split(' ').map(w =>
+      '<span class="w">' + [...S.convert(w, { spaces: false })].map(g =>
+        `<span class="g" style="--d:${(n++) * 70}ms">${g}</span>`).join('') + '</span>').join(' ');
     document.getElementById('heroRoman').textContent = r;
-    document.getElementById('heroTrans').textContent = '“' + t + '”';
-    [...dots.children].forEach((b, n) => b.classList.toggle('on', n === i));
-    clearTimeout(timer); timer = setTimeout(() => show(i + 1), 4800);
+    document.getElementById('heroTrans').textContent = t;
+    document.getElementById('heroCount').textContent = `${i + 1} / ${lines.length}`;
+    fig.classList.remove('play'); void fig.offsetWidth; fig.classList.add('play');
+    clearTimeout(timer);
+    if (!still) timer = setTimeout(() => show(i + 1), 5200);
   }
-  dots.onclick = e => { const b = e.target.closest('button'); if (b) show([...dots.children].indexOf(b)); };
+  document.getElementById('heroPrev').onclick = () => show(i - 1);
+  document.getElementById('heroNext').onclick = () => show(i + 1);
+  fig.addEventListener('mouseenter', () => clearTimeout(timer));
+  fig.addEventListener('mouseleave', () => { if (!still) timer = setTimeout(() => show(i + 1), 2600); });
   show(0);
 
   const L = window.RINGA_LEXICON || [];
@@ -133,12 +123,13 @@
 
   const pick = ['vata', 'buku', 'hausu', 'muzika', 'furen', 'runa', 'oko', 'danku'];
   document.getElementById('roots').innerHTML = pick.map(w => L.find(e => e.word === w)).filter(Boolean).map(e =>
-    `<div class="card reveal in"><div class="glyph" data-shibo="${e.word}"></div><h3>${e.word}</h3><p style="color:inherit">${e.meaning}</p><p style="margin-top:6px">${e.etym}</p></div>`).join('');
+    `<div class="root"><span class="glyph" data-shibo="${e.word}"></span><b>${e.word}</b><span class="mean">${e.meaning}</span><span class="from">${e.etym}</span></div>`).join('');
 
-  const hello = [['Hayo!', 'Hello!'], ['Mogen gudo!', 'Good morning!'], ['Danku!', 'Thanks!'], ['Sori!', 'Sorry / excuse me!'], ['Ya · Nei', 'Yes · No'], ['Chao!', 'Bye!']];
+  const hello = [['Hayo!', 'Hello!'], ['Mogen gudo!', 'Good morning!'], ['Danku!', 'Thanks!'], ['Sori!', 'Sorry, excuse me!'], ['Ya. Nei.', 'Yes. No.'], ['Chao!', 'Bye!']];
   document.getElementById('hello').innerHTML = hello.map(([r, t]) =>
-    `<div class="card"><div class="glyph" data-shibo="${r}" style="font-size:38px"></div><h3>${r}</h3><p>${t}</p></div>`).join('');
+    `<li><span class="glyph" data-shibo="${r}"></span><b>${r}</b><span>${t}</span></li>`).join('');
   renderShibo();
+  renderGloss();
 })();
 </script>
 </body>
