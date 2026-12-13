@@ -3,6 +3,7 @@
    remember, red pencil only for grammar (particles, objects), green for verbs.
    Type: Dela Gothic One for headings (a heavy poster gothic), Zen Kaku Gothic New for text. */
 @font-face{font-family:"Shibo";src:url(Shibo-Regular.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Shibo Sans";src:url(Shibo-Sans.woff2) format("woff2");font-display:block}
 
 :root{
   color-scheme:light dark;
@@ -20,11 +21,13 @@
   --ochre:light-dark(#9c6700,#e4b44e);
   --display:"Dela Gothic One","Zen Kaku Gothic New",system-ui,sans-serif;
   --text:"Zen Kaku Gothic New",system-ui,sans-serif;
+  --shibo:"Shibo";
   /* names the page scripts still use */
   --bg:var(--paper);--soft:var(--faint);--seal:var(--red);--indigo:var(--pen);--teal:var(--green);--gold:var(--ochre);--grid:var(--faint);
 }
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
+:root[data-shibo-font=sans]{--shibo:"Shibo Sans"}
 
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
@@ -34,7 +37,7 @@ a:hover{text-decoration-color:var(--marker);text-decoration-thickness:5px;text-u
 ::selection{background:var(--marker);color:var(--on-marker)}
 :focus-visible{outline:3px solid var(--pen);outline-offset:2px}
 img{max-width:100%}
-.sh{font-family:"Shibo";font-feature-settings:normal;font-style:normal;font-weight:400;letter-spacing:.02em}
+.sh{font-family:var(--shibo);font-feature-settings:normal;font-style:normal;font-weight:400;letter-spacing:.02em}
 .wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,18px)}
 .narrow{max-width:800px}
 .muted{color:var(--muted)}
@@ -53,7 +56,7 @@ b.r,.r{color:var(--red)}
 .top .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:28px/1 var(--display);margin-right:auto}
 .brand:hover{color:var(--ink);text-decoration:none}
-.brand .stamp{font:30px/1 "Shibo";color:var(--pen);transform:translateY(-2px)}
+.brand .stamp{font:30px/1 var(--shibo);color:var(--pen);transform:translateY(-2px)}
 .nav{display:flex;gap:4px;align-items:center}
 .nav a{color:var(--ink);text-decoration:none;font:500 15.5px/1 var(--text);padding:10px 10px;white-space:nowrap;position:relative}
 .nav a::after{content:"";position:absolute;left:8px;right:8px;bottom:3px;height:5px;background:var(--marker);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
@@ -62,6 +65,9 @@ b.r,.r{color:var(--red)}
 .nav a[aria-current=page]{font-weight:700}
 .iconbtn{border:1.5px solid var(--line);background:transparent;color:var(--ink);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;cursor:pointer;flex:none}
 .iconbtn:hover{border-color:var(--ink)}
+.fontbtn{border:1.5px solid var(--line);background:transparent;color:var(--ink);font:700 13px/1 var(--text);padding:0 12px;height:38px;border-radius:999px;cursor:pointer;flex:none;white-space:nowrap}
+.fontbtn:hover{border-color:var(--ink)}
+.fontbtn[aria-pressed=true]{background:var(--marker);border-color:var(--ink);color:var(--on-marker)}
 .menu{display:none}
 @media (max-width:860px){
   .top .wrap{flex-wrap:wrap;gap:0 12px;padding-top:10px}
@@ -123,7 +129,7 @@ b.r,.r{color:var(--red)}
 .tile{grid-column:span 2;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:190px;padding:22px 22px 20px;background:var(--sheet);border:2px solid var(--ink);border-radius:4px;color:var(--ink);text-decoration:none;overflow:hidden;transition:transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s cubic-bezier(.2,.7,.2,1)}
 .tile.big{grid-column:span 4;grid-row:span 2;min-height:300px;background:var(--marker);color:var(--on-marker)}
 .tile.wide{grid-column:span 3}
-.tile .glyph{position:absolute;top:10px;right:16px;font:64px/1.1 "Shibo";color:var(--pen);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tile .glyph{position:absolute;top:10px;right:16px;font:64px/1.1 var(--shibo);color:var(--pen);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .tile.big .glyph{font-size:clamp(90px,12vw,150px);color:var(--on-marker);top:6px}
 .tile h3{font-size:24px;margin:0 0 6px;position:relative;display:inline-block;align-self:flex-start}
 .tile.big h3{font-size:clamp(30px,4vw,44px)}
@@ -157,7 +163,7 @@ b.r,.r{color:var(--red)}
 .roots th{font:500 14px var(--text);color:var(--muted);text-align:left;padding:0 12px 10px 0;border-bottom:1.5px solid currentColor}
 .roots td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
 .roots td.w{font:700 20px var(--text);white-space:nowrap}
-.roots td.g{font:32px/1 "Shibo";color:var(--pen);white-space:nowrap}
+.roots td.g{font:32px/1 var(--shibo);color:var(--pen);white-space:nowrap}
 .roots td.e{color:var(--muted);font-size:15px}
 .roots tr{transition:background .15s}
 .roots tbody tr:hover{background:var(--faint)}
@@ -193,7 +199,7 @@ b.r,.r{color:var(--red)}
 /* ---------- page header ---------- */
 .pagehead{padding-block:clamp(36px,5vw,64px) clamp(20px,3vw,32px)}
 .pagehead h1{font-size:clamp(36px,5.2vw,60px);display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em}
-.pagehead h1::after{content:var(--g,"");font:.7em/1 "Shibo";color:var(--pen)}
+.pagehead h1::after{content:var(--g,"");font:.7em/1 var(--shibo);color:var(--pen)}
 .pagehead .lede{margin:0}
 
 /* ---------- dictionary ---------- */
@@ -215,7 +221,7 @@ b.r,.r{color:var(--red)}
 .entry{border-top:1.5px solid var(--ink);padding:14px 0 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:start}
 .entry .w{font:700 23px/1.2 var(--text);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .entry .pos{font:500 12.5px/1 var(--text);color:var(--pen)}
-.entry .g{grid-row:span 3;font:38px/1.1 "Shibo";color:var(--pen);text-align:right;max-width:min(240px,55vw);overflow-wrap:anywhere;padding-top:2px;cursor:copy}
+.entry .g{grid-row:span 3;font:38px/1.1 var(--shibo);color:var(--pen);text-align:right;max-width:min(240px,55vw);overflow-wrap:anywhere;padding-top:2px;cursor:copy}
 .entry .m{font-size:16.5px;margin:4px 0 2px}
 .entry .e{font-size:14.5px;color:var(--muted);line-height:1.5}
 .entry .rel{grid-column:1/-1;font-size:13.5px;color:var(--muted);margin-top:6px}
@@ -268,7 +274,7 @@ b.r,.r{color:var(--red)}
 /* ---------- script ---------- */
 .converter{background:var(--sheet);border:2px solid var(--ink);border-radius:4px;overflow:hidden;box-shadow:8px 8px 0 var(--pen)}
 .converter .page{padding:26px clamp(18px,3vw,36px) 20px;min-height:200px;background-image:linear-gradient(var(--faint) 1.5px,transparent 1.5px);background-size:100% 52px;background-position:0 40px}
-.converter .out{font:clamp(44px,8vw,84px)/1.45 "Shibo";overflow-wrap:anywhere;word-break:break-all;min-height:1.45em}
+.converter .out{font:clamp(44px,8vw,84px)/1.45 var(--shibo);overflow-wrap:anywhere;word-break:break-all;min-height:1.45em}
 .converter .out .mora{display:inline-block;transition:background .15s}
 .converter .out .mora:hover{background:var(--marker)}
 .converter .gl{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
@@ -288,7 +294,7 @@ table.chart{border-collapse:separate;border-spacing:3px;width:100%;min-width:560
 .chart td{padding:0}
 .chart .cell{width:100%;background:var(--paper);color:var(--ink);border:1.5px solid transparent;border-radius:3px;padding:6px 0 4px;display:flex;flex-direction:column;align-items:center;cursor:pointer;font:inherit;transition:transform .12s}
 .chart .cell:hover{border-color:var(--ink);background:var(--marker);color:var(--on-marker);transform:scale(1.08)}
-.chart .cell .g{font:30px/1.15 "Shibo"}
+.chart .cell .g{font:30px/1.15 var(--shibo)}
 .chart .cell .l{font:500 12px/1 var(--text);color:inherit;opacity:.7;margin-top:2px}
 .chart td.bare .cell .g{font-size:22px;height:34.5px;display:flex;align-items:flex-end}
 .legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--muted);margin:14px 4px 0}
@@ -317,7 +323,7 @@ table.chart{border-collapse:separate;border-spacing:3px;width:100%;min-width:560
 .line{padding:14px 0;border-top:1px solid var(--line)}
 .line:first-of-type{border-top:0}
 .line .ro{font:700 clamp(19px,2vw,22px)/1.45 var(--text)}
-.line .shibo{font:clamp(30px,3.6vw,40px)/1.5 "Shibo";display:none;color:var(--pen);overflow-wrap:anywhere}
+.line .shibo{font:clamp(30px,3.6vw,40px)/1.5 var(--shibo);display:none;color:var(--pen);overflow-wrap:anywhere}
 .line .en{color:var(--muted);margin-top:2px}
 .line .ilg{display:none}
 .show-shibo .line .shibo{display:block}
