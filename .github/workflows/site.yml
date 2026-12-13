@@ -1,0 +1,76 @@
+# Builds the Ringa website and checks the language on every pull request,
+# and publishes docs/ to GitHub Pages on every push to main.
+#
+# Generated files (translator page, dictionary data, font copies) are not kept
+# in git: this workflow makes them fresh from ringa/ and tools/ each time.
+# Pages must be set to Settings > Pages > Source: GitHub Actions.
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Check and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Check the lexicon and grammar
+        run: python3 tools/check_ringa.py
+
+      - name: Test the Shibo ligature fonts
+        run: |
+          pip install fonttools uharfbuzz
+          python3 tools/test_shibo_ligatures.py
+
+      - name: Build dictionary data and fonts
+        run: python3 tools/build_site.py
+
+      - name: Build the translator page
+        run: python3 tools/build_translator.py
+
+      - name: Test the translator
+        run: node tools/test_translator.js
+
+      - name: Upload the site
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

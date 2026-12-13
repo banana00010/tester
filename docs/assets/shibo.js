@@ -80,5 +80,38 @@
     return s;
   }
 
-  root.Shibo = { V, C, BASE, SIGN, PLACE, LETTERS, SEP, cp, ch, syllabify, units, convert, toLetters };
+  /* Shibo (Private Use Area) -> romanized Ringa, the reverse of convert().
+     Lets search boxes accept Shibo text (issues 16 and 20). Non-Shibo characters pass through. */
+  const SIGN_R = Object.fromEntries(Object.entries(SIGN).map(([k, v]) => [v, k]));
+  const GEM_LEAD = { sh: 's', ch: 't', ts: 't', dz: 'd', ny: 'n' };
+  const hasShibo = t => /[\uEE00-\uEEFF]/.test(t);
+  function toLatin(text) {
+    const cps = Array.from(text);
+    const at = i => (cps[i] ? cps[i].codePointAt(0) : 0);
+    let out = '';
+    for (let i = 0; i < cps.length; i++) {
+      const n = at(i);
+      if (n < BASE || n > BASE + 0xFF) { out += cps[i]; continue; }
+      if (n >= LETTERS && n < SEP) { out += String.fromCharCode(97 + n - LETTERS); continue; }   // Shibo letters
+      if (n === SEP) { out += "'"; continue; }
+      if (SIGN_R[n] === 'n') {                 // -n hook; before a vowel or y-syllable write n' so it is not read as na/ya...
+        const nx = at(i + 1), row = (nx - BASE) >> 3, col = (nx - BASE) & 7;
+        out += (nx >= BASE && nx < SIGN.n && (row === 0 || C[row] === 'y') && col < 5) ? "n'" : 'n';
+        continue;
+      }
+      if (SIGN_R[n]) { out += SIGN_R[n]; continue; }
+      const row = (n - BASE) >> 3, col = (n - BASE) & 7, c = C[row];
+      if (c === undefined || col > 5) continue;
+      if (col === 5) {                         // bare consonant: geminate before the same consonant, else word-final
+        const nx = at(i + 1);
+        const same = nx >= BASE && nx < SIGN.n && C[(nx - BASE) >> 3] === c && ((nx - BASE) & 7) < 5;
+        out += same ? (GEM_LEAD[c] || c) : c;
+        continue;
+      }
+      out += c + V[col];
+    }
+    return out;
+  }
+
+  root.Shibo = { V, C, BASE, SIGN, PLACE, LETTERS, SEP, cp, ch, syllabify, units, convert, toLetters, toLatin, hasShibo };
 })(window);
