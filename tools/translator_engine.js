@@ -66,7 +66,7 @@ for (const e of LEX) if (e.p === 'det') senses(e.m).forEach(s => { s = s.replace
 // English words the dictionary spells differently, or that have one clear Ringa choice
 const EN_EXTRA = {
   mom: 'mama', mum: 'mama', dad: 'papa', kid: 'kindu', boyfriend: 'patonu', girlfriend: 'patonu',
-  husband: 'patonu', wife: 'patonu', people: 'peson', grandma: 'oma', grandpa: 'opa', home: 'hausu',
+  husband: 'patonu', wife: 'patonu', people: 'peso', grandma: 'oma', grandpa: 'opa', home: 'hausu',
   love: 'ribu', hello: 'hayo', hi: 'hayo', hey: 'hayo', goodbye: 'chao', bye: 'chao', thanks: 'gurashi',
   sorry: 'padon', pardon: 'padon', welcome: 'verukon', wow: 'vau', ah: 'aa', phone: 'terefon', tv: 'tivi', plane: 'avion',
   ship: 'boto', street: 'ruta', town: 'dorupu', village: 'dorupu', listen: 'hore', talk: 'tara',

@@ -14,7 +14,7 @@ non-zero on any failure:
      code from data/languages.json;
   4. gender (data/gender.json, ringa/07-gender.md): gendered forms only inside a
      declared set of an allowed kind, every set has one neutral member plus male and
-     female ones, family sets use -o/-a/-u unless listed as irregular, and every
+     female ones (the -o/-a/-u endings are a habit, not a rule), and every
      meaning that uses a gendered English word (king, wife, ...) says how it handles
      gender;
   5. examples: every word in the bold example sentences of the hand-written docs
@@ -203,7 +203,7 @@ def check_etymology(lex, errors):
 
 def check_gender(lex, errors):
     pol = rd.load('gender.json')
-    sets, kinds, irregular = pol['sets'], pol['kinds'], pol['irregular']
+    sets, kinds = pol['sets'], pol['kinds']
     audit = re.compile(r'\b(' + '|'.join(map(re.escape, pol['auditWords'])) + r')\b', re.I)
     members = {}
     for e in lex.entries:
@@ -232,17 +232,6 @@ def check_gender(lex, errors):
             errors.append(f'gender: set {sid!r} needs exactly one neutral (n) member, has {by["n"] or "none"}')
         if not by['m'] or not by['f']:
             errors.append(f'gender: set {sid!r} needs a male and a female member, has m={by["m"]} f={by["f"]}')
-        if spec['kind'] == 'family':
-            for m in ms:
-                want = {'m': 'o', 'f': 'a', 'n': 'u'}[m['gender']]
-                if m['word'][-1] != want and m['word'] not in irregular:
-                    errors.append(f'gender: {m["word"]!r} ({m["gender"]}) in family set {sid!r} should end in -{want}, '
-                                  'or be listed under "irregular" with a reason')
-    for w in irregular:
-        if w not in lex.by_word:
-            errors.append(f'gender: irregular word {w!r} is not in the dictionary')
-        elif not lex.by_word[w][0].get('genderSet'):
-            errors.append(f'gender: irregular word {w!r} is not in any gender set')
 
 
 def main():

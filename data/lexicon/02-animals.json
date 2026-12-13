@@ -12,7 +12,7 @@
         {"word": "fogu", "pos": "n", "meaning": "bird", "etymology": {"de": "Vogel", "nl": "vogel", "da": "fugl", "no": "fugl", "en": "fowl"}},
         {"word": "fisu", "pos": "n", "meaning": "fish", "etymology": {"en": "fish", "de": "Fisch", "nl": "vis", "sv": "fisk", "da": "fisk", "no": "fisk"}},
         {"word": "kava", "pos": "n", "meaning": "horse", "etymology": {"es": "caballo", "it": "cavallo"}},
-        {"word": "vaka", "pos": "n", "meaning": "cow", "etymology": {"es": "vaca"}},
+        {"word": "vaka", "pos": "n", "meaning": "cow, cattle (any sex: the everyday word for the animal)", "etymology": {"es": "vaca"}},
         {"word": "poka", "pos": "n", "meaning": "pig", "etymology": {"fr": "porc", "it": "porco", "pt": "porco", "la": "porcus", "en": "pork", "comment": "Nl *varken* and Ru *porosyonok* \"piglet\" share the root"}},
         {"word": "baru", "pos": "n", "meaning": "bear", "etymology": {"en": "bear", "de": "Bär", "nl": "beer", "sv": "björn"}},
         {"word": "apa", "pos": "n", "meaning": "monkey, ape", "etymology": {"sv": "apa", "no": "ape", "da": "abe", "nl": "aap", "de": "Affe", "en": "ape"}},

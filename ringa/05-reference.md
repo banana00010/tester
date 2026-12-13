@@ -33,7 +33,7 @@ Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vow
 
 ## The 37 power words (survival kit)
 
-**peson** person · **kindu** child · **furen** friend · **mesutoro** teacher · **dokuta** doctor · **hausu** house · **kafe** coffee · **cha** tea · **vata** water · **pan** bread · **rizu** rice · **koke** cook · **eda** eat · **dirinka** drink · **mone** money · **kave** key · **buku** book · **takusi** taxi · **hotere** hotel · **ruta** road · **weruto** world · **veda** see · **hore** hear · **tara** speak · **va** go · **komen** come · **maka** do · **esuta** exist · **kapi** understand · **kena** know · **herupu** help · **ya** yes · **nei** no · **mi su nyukapi** I don't understand · **wi/wato/wara/wen** who/what/where/when · **gusuta** delicious · **po** please
+**peso** person · **kindu** child · **furen** friend · **mesutoro** teacher · **dokuta** doctor · **hausu** house · **kafe** coffee · **cha** tea · **vata** water · **pan** bread · **rizu** rice · **koke** cook · **eda** eat · **dirinka** drink · **mone** money · **kave** key · **buku** book · **takusi** taxi · **hotere** hotel · **ruta** road · **weruto** world · **veda** see · **hore** hear · **tara** speak · **va** go · **komen** come · **maka** do · **esuta** exist · **kapi** understand · **kena** know · **herupu** help · **ya** yes · **nei** no · **mi su nyukapi** I don't understand · **wi/wato/wara/wen** who/what/where/when · **gusuta** delicious · **po** please
 
 ## Courtesy phrases
 

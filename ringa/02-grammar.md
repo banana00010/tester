@@ -206,7 +206,7 @@ Ringa has **prepositions**: they come *before* the noun phrase — a deliberate 
 
 ### 8.1 The gender vowel system: o / a / u
 
-Third-person pronouns, and every family word that has gendered forms, are built on one stem with a gender vowel:
+Third-person pronouns and most family words with gendered forms share one stem and change only the last vowel. This is a habit, not a rule: *papa*, *opa*, *man*, *fura*, *yungen* and *meida* do not follow it, and new words need not.
 
 - **u** = neutral: *onu*, pl. *juonu*; *paren* parent, *burudu* sibling, *kindu* child, *gurandu* grandparent
 - **o** = male: *ono*, pl. *juono*; *burudo* brother, *kindo* son, *gurando* grandfather
@@ -281,7 +281,7 @@ From the numerals that Germanic, Romance and Slavic share (*two/duo/dva, three/t
 | "because" | clause + **kauza** (causa) | *Regen su fare kauza* — because it rains |
 | "if" | clause + **aga** (*agar/eğer*) | *Tu su komen aga...* — if you come... |
 | "when" | clause + **wen** | *doma wen* — when sleeping |
-| relative clause | **[clause] dato NOUN**, clause before noun | *mi su veda dato peson* — the person whom I see |
+| relative clause | **[clause] dato NOUN**, clause before noun | *mi su veda dato peso* — the person whom I see |
 
 The relative clause is the one structure where material precedes a noun besides quantifiers — it's a *clause*, and **dato** (the same word as "that", exactly as English *that* and Dutch *dat* do double duty) marks its attachment. The gap inside the clause is left empty, and the clause itself keeps OSV:
 

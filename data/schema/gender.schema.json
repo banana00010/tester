@@ -4,7 +4,7 @@
   "title": "Ringa gender policy",
   "description": "Which words may have gendered forms. The rules are explained in ringa/07-gender.md and enforced by tools/check_ringa.py.",
   "type": "object",
-  "required": ["kinds", "sets", "irregular", "auditWords"],
+  "required": ["kinds", "sets", "auditWords"],
   "additionalProperties": false,
   "properties": {
     "$schema": {"type": "string"},
@@ -26,11 +26,6 @@
           "about": {"type": "string"}
         }
       }
-    },
-    "irregular": {
-      "type": "object",
-      "description": "Set members that do not follow the -o/-a/-u vowel pattern, with the reason.",
-      "additionalProperties": {"type": "string"}
     },
     "auditWords": {
       "type": "array",
