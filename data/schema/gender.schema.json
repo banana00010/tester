@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pastelrbx/tester/data/schema/gender.schema.json",
+  "title": "Ringa gender policy",
+  "description": "Which words may have gendered forms. The rules are explained in ringa/07-gender.md and enforced by tools/check_ringa.py.",
+  "type": "object",
+  "required": ["kinds", "sets", "auditWords"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "description": {"type": "string"},
+    "kinds": {
+      "type": "object",
+      "description": "The only kinds of words allowed to have gendered forms, with a description.",
+      "additionalProperties": {"type": "string"}
+    },
+    "sets": {
+      "type": "object",
+      "description": "Every gender set: a group of words that differ only by gender. Each needs exactly one neutral (n) member and at least one m and one f member (checked against the dictionary).",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["kind", "about"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {"type": "string"},
+          "about": {"type": "string"}
+        }
+      }
+    },
+    "auditWords": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true,
+      "description": "English words that signal a gendered meaning. An entry whose meaning uses one must carry a gender field."
+    },
+    "auditNote": {"type": "string"}
+  }
+}

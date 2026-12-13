@@ -1,0 +1,24 @@
+{
+  "$schema": "schema/gender.schema.json",
+  "description": "Ringa gender policy (written out in ringa/07-gender.md). tools/check_ringa.py enforces it against every dictionary entry.",
+  "kinds": {
+    "family": "kinship words (parent, sibling, child, ...): one stem with -o male, -a female, -u neutral",
+    "pronoun": "third-person pronouns: onu/ono/ona and their plurals",
+    "person": "the plain words for a person: peso person (the everyday word), man man, fura woman (only to make gender clear)"
+  },
+  "sets": {
+    "parent": {"kind": "family", "about": "parent"},
+    "child": {"kind": "family", "about": "child; boy or girl"},
+    "sibling": {"kind": "family", "about": "sibling"},
+    "grandparent": {"kind": "family", "about": "grandparent"},
+    "grandchild": {"kind": "family", "about": "grandchild"},
+    "auntuncle": {"kind": "family", "about": "aunt or uncle"},
+    "cousin": {"kind": "family", "about": "cousin"},
+    "nibling": {"kind": "family", "about": "sibling's child (nephew, niece)"},
+    "they": {"kind": "pronoun", "about": "third person singular"},
+    "they-plural": {"kind": "pronoun", "about": "third person plural"},
+    "adult": {"kind": "person", "about": "adult person"}
+  },
+  "auditWords": ["man", "men", "woman", "women", "boy", "girl", "king", "queen", "prince", "princess", "husband", "wife", "boyfriend", "girlfriend", "bride", "groom", "widow", "widower", "waiter", "waitress", "actor", "actress", "steward", "stewardess", "lady", "gentleman", "sir", "madam", "lord", "duke", "duchess", "emperor", "empress", "monk", "nun", "priest", "priestess", "hero", "heroine", "god", "goddess", "wizard", "witch", "mother", "father", "mom", "dad", "son", "daughter", "brother", "sister", "uncle", "aunt", "nephew", "niece", "grandfather", "grandmother", "grandson", "granddaughter", "grandpa", "grandma", "he", "she", "male", "female", "lesbian", "spouse", "monarch", "policeman", "fireman", "chairman", "businessman", "host", "hostess", "masculine", "feminine"],
+  "auditNote": "An entry whose meaning uses one of these English words must say how it handles gender: \"gender\": \"m\" or \"f\" inside a set, or \"gender\": \"n\" for a deliberately neutral word (partner, monarch, hero, ...)."
+}

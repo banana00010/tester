@@ -1,17 +1,26 @@
 #!/usr/bin/env python3
-"""Consistency checker for the Ringa docs.
+"""Consistency checker for the Ringa data and docs.
 
 Usage: python3 tools/check_ringa.py
 
-Checks, and exits non-zero on any failure:
-  1. every dictionary word in ringa/03-lexicon.md obeys the phonology
-     (01-phonology.md: (C)V(n) syllables from the 22-consonant grid, no /l/,
-     no clusters, core words end in a vowel or -n, 1-4 morae);
-  2. no word form is listed twice with unrelated meanings (allowlist below);
-  3. every word in the bold example sentences of the grammar, lessons,
-     reference and script docs is in the dictionary (after removing the
-     prefixes zo- zi- nyu- ju- in- and the ordinal suffix -esu).
-Prints the dictionary size so the docs can quote a real number.
+Reads the dictionary from data/lexicon/ (see tools/ringa_data.py) and checks, exiting
+non-zero on any failure:
+  1. phonology: every word is built from the grid in data/phonology.json ((C)V(n)
+     syllables, no /l/, no clusters, 1-4 morae; core words end in a vowel or -n);
+  2. one entry per word: a word is listed in full once; other sections use a
+     {"see": word} cross-reference, and every reference points at a real word.
+     Words spelled alike with unrelated senses must be numbered with "homonym";
+  3. etymology: every entry has one, and every key is "comment" or a language
+     code from data/languages.json;
+  4. gender (data/gender.json, ringa/07-gender.md): gendered forms only inside a
+     declared set of an allowed kind, every set has one neutral member plus male and
+     female ones (the -o/-a/-u endings are a habit, not a rule), and every
+     meaning that uses a gendered English word (king, wife, ...) says how it handles
+     gender;
+  5. examples: every word in the bold example sentences of the hand-written docs
+     (ringa/*.md) is in the dictionary (after removing the prefixes zo- zi- nyu- ju-
+     in- and the ordinal suffix -esu).
+Prints the dictionary size.
 
 Candidate mode, for proposing new words:
   python3 tools/check_ringa.py --candidate WORD [WORD ...]
@@ -21,25 +30,22 @@ non-zero if any candidate is illegal or already taken.
 """
 import os, re, sys
 
-ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ringa')
-CONS = sorted('p b t d k g f v s z sh j h m n ny w r y ts dz ch'.split(), key=len, reverse=True)
-VOWELS = 'aeiou'
+import ringa_data as rd
 
-# Same spelling, two meanings, on purpose (documented in the lexicon).
-HOMOPHONES_OK = {'ya', 'dato', 'kafe'}
-# Interjections allowed outside the core shape rules.
-SHAPE_OK = {'aa'}
-
-
-def read(name):
-    with open(os.path.join(ROOT, name), encoding='utf-8') as fh:
-        return fh.read()
+DOCS = os.path.join(rd.ROOT, 'ringa')
+PHON = rd.phonology()
+CONS = sorted(rd.consonants(), key=len, reverse=True)
+VOWELS = rd.vowels()
+RULES = PHON['rules']
+SHAPE_OK = set(RULES.get('interjectionsOutsideShape', []))
+PREFIXES = ('nyu', 'zo', 'zi', 'ju')
 
 
 def shape_error(word):
     """Return a reason string if `word` breaks Ringa phonotactics, else None."""
-    if 'l' in word:
-        return 'contains /l/'
+    for bad in RULES['forbiddenLetters']:
+        if bad in word:
+            return f'contains /{bad}/'
     i = 0
     while i < len(word):
         if word[i] in VOWELS:
@@ -51,7 +57,7 @@ def shape_error(word):
             j = i + len(c)
             if j < len(word) and word[j] in VOWELS:
                 i = j + 1
-            elif c == 'n' and i > 0:
+            elif c in RULES['syllableFinal'] and i > 0:
                 i = j            # syllable-final n (pan, rinpa)
                 continue
             else:
@@ -64,68 +70,41 @@ def shape_error(word):
 
 def morae(word):
     """Each vowel is one mora; a syllable-final n is one more."""
-    return len(re.findall('[aeiou]', word)) + len(re.findall('n(?![aeiouy])', word))
+    return len(re.findall(f'[{VOWELS}]', word)) + len(re.findall(f'n(?![{VOWELS}y])', word))
 
 
-def lexicon():
-    """Return {word: [meaning, ...]} from 03-lexicon.md."""
-    text = read('03-lexicon.md')
-    words = {}
-
-    def add(w, meaning):
-        w = w.strip().lower()
-        if re.fullmatch(r'[a-z]+', w):
-            words.setdefault(w, []).append(meaning.strip())
-
-    for line in text.splitlines():
-        cells = [c.strip() for c in line.strip().strip('|').split('|')]
-        if len(cells) >= 3 and re.fullmatch(r'[a-z][a-z ,/]*', cells[0]) and cells[0] not in ('word', 'form'):
-            if ' ' in cells[0].replace(', ', ',').replace(' / ', '/'):
-                continue          # compounds like "kato negu"
-            meaning = cells[2] if len(cells) >= 4 else cells[1]
-            forms = re.split(r'\s*[,/]\s*', cells[0])
-            parts = re.split(r'\s*/\s*', meaning)
-            for k, w in enumerate(forms):
-                add(w, parts[k] if len(parts) == len(forms) else meaning)
-    # adjective lists: **Label (n):** word gloss · word gloss
-    for line in re.findall(r'^\*\*[A-Z][^*]*\(\d+\):\*\* (.*)$', text, re.M):
-        for item in line.split(' · '):
-            w, _, gloss = item.partition(' ')
-            add(w, gloss)
-    # grammar-word summary: - Label: **w** gloss, **w w w**
-    sec = text[text.index('## 11.'):text.index('## 12.')]
-    for bold in re.findall(r'\*\*([^*]+)\*\*', sec):
-        for w in re.split(r'[\s/]+', bold.replace('-', ' ')):
-            if w and w not in ('nyu', 'zo', 'zi', 'ju', 'in'):
-                add(w, 'grammar word')
-    return words
+def words():
+    """{word without hyphens: [meaning, ...]} for every dictionary word."""
+    out = {}
+    for e in rd.lexicon().entries:
+        out.setdefault(e['word'].strip('-'), []).append(e['meaning'])
+    return out
 
 
-STOP = {'a', 'an', 'the', 'to', 'up', 'be', 'of'}
-PREFIXES = ('nyu', 'zo', 'zi', 'ju')
-
-
-def known(tok, words):
-    if tok in words:
+def known(tok, ws):
+    if tok in ws:
         return True
-    if tok.startswith('in-') and known(tok[3:], words):
+    if tok.startswith('in-') and known(tok[3:], ws):
         return True
-    if tok.endswith('esu') and tok[:-3] in words:
+    if tok.endswith('esu') and tok[:-3] in ws:
         return True
     for p in PREFIXES:
-        if tok.startswith(p) and len(tok) > len(p) and known(tok[len(p):], words):
+        if tok.startswith(p) and len(tok) > len(p) and known(tok[len(p):], ws):
             return True
     return False
 
 
 def example_sentences():
-    """Bold spans that look like Ringa sentences (contain a particle)."""
+    """Bold spans in the hand-written docs that look like Ringa sentences (contain a particle)."""
     out = []
-    for name in ('02-grammar.md', '04-lessons.md', '05-reference.md', '06-script.md', 'README.md'):
-        for span in re.findall(r'\*\*([^*\n]+)\*\*', read(name)):
+    for name in sorted(os.listdir(DOCS)):
+        if not name.endswith('.md') or name == 'PLAN.md':
+            continue
+        text = open(os.path.join(DOCS, name), encoding='utf-8').read()
+        for span in re.findall(r'\*\*([^*\n]+)\*\*', text):
             toks = re.findall(r"[A-Za-z][A-Za-z'\-]*", span)
             low = [t.lower() for t in toks]
-            if '`' in span or any(len(t) > 1 and t.isupper() for t in toks):
+            if '`' in span or '{{' in span or any(len(t) > 1 and t.isupper() for t in toks):
                 continue      # templates and English rules, not Ringa
             if any(p in low for p in ('su', 'obu', 'tema', 'kue', 'ya', 'po')) and len(toks) >= 2:
                 out.append((name, span, low))
@@ -144,7 +123,7 @@ def neighbours(a, b):
 
 
 def check_candidates(cands):
-    words = lexicon()
+    ws = words()
     bad = 0
     for raw in cands:
         w = raw.strip().lower()
@@ -152,23 +131,23 @@ def check_candidates(cands):
         why = shape_error(w)
         if why:
             fails.append(f'breaks the phonology ({why})')
-        elif morae(w) > 4:
-            fails.append(f'{morae(w)} morae (max 4)')
-        if w in words:
-            fails.append(f'already in the dictionary: {"; ".join(words[w])}')
+        elif morae(w) > RULES['maxMorae']:
+            fails.append(f'{morae(w)} morae (max {RULES["maxMorae"]})')
+        if w in ws:
+            fails.append(f'already in the dictionary: {"; ".join(ws[w])}')
         for p in PREFIXES:
-            if w.startswith(p) and len(w) > len(p) and known(w[len(p):], words):
+            if w.startswith(p) and len(w) > len(p) and known(w[len(p):], ws):
                 fails.append(f'reads as {p}- + {w[len(p):]!r} (a grammar prefix on an existing word)')
-        if w.endswith('esu') and w[:-3] in words:
+        if w.endswith('esu') and w[:-3] in ws:
             fails.append(f'reads as {w[:-3]!r} + ordinal -esu')
         for p in PREFIXES + ('in',):
             if w.startswith(p) and not any(f.startswith('reads as') for f in fails):
                 warns.append(f'starts with {p}-, which learners may parse as a prefix')
         if not why and w[-1] not in VOWELS + 'n':
             warns.append('ends in a bare consonant: loans and interjections only, not core words')
-        near = sorted(x for x in words if neighbours(w, x))
+        near = sorted(x for x in ws if neighbours(w, x))
         if near:
-            warns.append('one letter from: ' + ', '.join(f'{x} ({words[x][0]})' for x in near))
+            warns.append('one letter from: ' + ', '.join(f'{x} ({ws[x][0]})' for x in near))
         status = 'FAIL' if fails else ('WARN' if warns else 'OK')
         bad += bool(fails)
         print(f'{status} {w} ({morae(w) if not why else "?"} morae)')
@@ -179,35 +158,101 @@ def check_candidates(cands):
     return 1 if bad else 0
 
 
+# ------------------------------------------------------------------ the checks
+def check_phonology(lex, errors):
+    for w in lex.words:
+        bare = w.strip('-')
+        if bare in SHAPE_OK:
+            continue
+        why = shape_error(bare) or (morae(bare) > RULES['maxMorae'] and f'{morae(bare)} morae (max {RULES["maxMorae"]})')
+        if why:
+            errors.append(f'lexicon: {w!r} breaks the phonology ({why})')
+
+
+def check_structure(lex, errors):
+    for sec in lex.sections:
+        if not sec['file'].startswith(f'{sec["number"]:02d}-'):
+            errors.append(f'{sec["file"]}: "number" is {sec["number"]}, the file name says otherwise')
+        for e in lex.section_entries(sec):
+            if 'see' in e:
+                try:
+                    lex.resolve(e)
+                except (KeyError, StopIteration):
+                    errors.append(f'{sec["file"]}: cross-reference to {e["see"]!r}, which has no entry')
+    for w, es in lex.by_word.items():
+        if len(es) > 1:
+            nums = sorted(e.get('homonym', 0) for e in es)
+            if nums != list(range(1, len(es) + 1)):
+                where = ', '.join(f'§{e["section"]}' for e in es)
+                errors.append(f'lexicon: {w!r} has {len(es)} full entries ({where}); keep one and use {{"see": "{w}"}} '
+                              f'elsewhere, or number true homonyms "homonym": 1, 2, ...')
+        elif 'homonym' in es[0]:
+            errors.append(f'lexicon: {w!r} has "homonym" but only one entry')
+
+
+def check_etymology(lex, errors):
+    langs = rd.languages()
+    for e in lex.entries:
+        ety = e.get('etymology') or {}
+        if not ety:
+            errors.append(f'lexicon: {e["word"]!r} has no etymology')
+        for k in ety:
+            if k != 'comment' and k not in langs:
+                errors.append(f'lexicon: {e["word"]!r} etymology uses unknown language code {k!r} (add it to data/languages.json)')
+
+
+def check_gender(lex, errors):
+    pol = rd.load('gender.json')
+    sets, kinds = pol['sets'], pol['kinds']
+    audit = re.compile(r'\b(' + '|'.join(map(re.escape, pol['auditWords'])) + r')\b', re.I)
+    members = {}
+    for e in lex.entries:
+        g, s = e.get('gender'), e.get('genderSet')
+        if s:
+            if s not in sets:
+                errors.append(f'gender: {e["word"]!r} names unknown set {s!r} (add it to data/gender.json)')
+                continue
+            if not g:
+                errors.append(f'gender: {e["word"]!r} is in set {s!r} but has no "gender"')
+            members.setdefault(s, []).append(e)
+        elif g in ('m', 'f'):
+            errors.append(f'gender: {e["word"]!r} is gendered ({g}) outside a gender set; '
+                          'only family words, pronouns and man/woman may be gendered')
+        if not g:
+            hit = audit.search(e['meaning'])
+            if hit:
+                errors.append(f'gender: {e["word"]!r} means "{e["meaning"]}" ({hit.group(1)!r} is a gendered word): '
+                              'mark it "gender": "n" if it is one neutral word, or put it in a gender set')
+    for sid, spec in sets.items():
+        if spec['kind'] not in kinds:
+            errors.append(f'gender: set {sid!r} has kind {spec["kind"]!r}, which data/gender.json does not allow')
+        ms = members.get(sid, [])
+        by = {k: [m['word'] for m in ms if m.get('gender') == k] for k in 'mfn'}
+        if len(by['n']) != 1:
+            errors.append(f'gender: set {sid!r} needs exactly one neutral (n) member, has {by["n"] or "none"}')
+        if not by['m'] or not by['f']:
+            errors.append(f'gender: set {sid!r} needs a male and a female member, has m={by["m"]} f={by["f"]}')
+
+
 def main():
     if len(sys.argv) > 1:
         if sys.argv[1] != '--candidate' or len(sys.argv) < 3:
             print(__doc__)
             return 2
         return check_candidates(sys.argv[2:])
-    words = lexicon()
+    lex = rd.lexicon()
     errors = []
-
-    for w in sorted(words):
-        if w in SHAPE_OK:
-            continue
-        why = shape_error(w) or (morae(w) > 4 and f'{morae(w)} morae (max 4)')
-        if why:
-            errors.append(f'lexicon: {w!r} breaks the phonology ({why})')
-
-    for w, meanings in sorted(words.items()):
-        senses = [set(re.findall(r'[a-z]+', m.lower().split('(')[0])) - STOP
-                  for m in meanings if m != 'grammar word']
-        clash = any(not (a & b) for i, a in enumerate(senses) for b in senses[i + 1:])
-        if clash and w not in HOMOPHONES_OK:
-            errors.append(f'lexicon: {w!r} has unrelated meanings: {meanings}')
-
+    check_phonology(lex, errors)
+    check_structure(lex, errors)
+    check_etymology(lex, errors)
+    check_gender(lex, errors)
+    ws = words()
     for name, span, toks in example_sentences():
         for t in toks:
-            if not known(t, words):
-                errors.append(f'{name}: {t!r} (in "{span[:60]}") is not in the dictionary')
+            if not known(t, ws):
+                errors.append(f'ringa/{name}: {t!r} (in "{span[:60]}") is not in the dictionary')
 
-    print(f'dictionary: {len(words)} distinct words')
+    print(f'dictionary: {lex.count()} distinct words')
     for e in errors:
         print('FAIL', e)
     print('OK' if not errors else f'{len(errors)} problem(s)')

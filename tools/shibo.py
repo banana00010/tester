@@ -30,10 +30,15 @@ from shapely.geometry import LineString, Point
 from shapely.ops import unary_union
 
 # ------------------------------------------------------------------ inventory
-VOWELS = 'aeiou'
-# Row order of the code chart (the null consonant first, then the doc's order)
-CONSONANTS = ['', 'p', 'b', 't', 'd', 'k', 'g', 'f', 'v', 's', 'z', 'sh', 'j',
-              'h', 'm', 'n', 'ny', 'w', 'r', 'y', 'ts', 'dz', 'ch']
+import ringa_data
+
+# The inventory comes from data/phonology.json, so the script and the phonology can never drift apart.
+VOWELS = ringa_data.vowels()
+# Row order of the code chart (the null consonant first, then the grid order of data/phonology.json).
+# The code points depend on this order: changing it re-encodes every sign.
+CONSONANTS = [''] + ringa_data.consonants()
+assert CONSONANTS == ['', 'p', 'b', 't', 'd', 'k', 'g', 'f', 'v', 's', 'z', 'sh', 'j', 'h', 'm', 'n', 'ny',
+                      'w', 'r', 'y', 'ts', 'dz', 'ch'], 'data/phonology.json changed the consonant order: Shibo code points would move'
 
 # --------------------------------------------------------------- Unicode map
 # U+EE00-U+EEFF lies in the BMP Private Use Area. The ConScript registries

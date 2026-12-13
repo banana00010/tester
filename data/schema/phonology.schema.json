@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pastelrbx/tester/data/schema/phonology.schema.json",
+  "title": "Ringa phonology",
+  "type": "object",
+  "required": ["vowels", "places", "manners", "consonants", "rules"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "description": {"type": "string"},
+    "vowels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["letter", "ipa", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "letter": {"type": "string", "pattern": "^[a-z]$"},
+          "ipa": {"type": "string"},
+          "description": {"type": "string"}
+        }
+      }
+    },
+    "places": {"$ref": "#/$defs/labelled"},
+    "manners": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "voicing"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "label": {"type": "string"},
+          "voicing": {
+            "type": "boolean",
+            "description": "true if the manner has voiceless/voiced pairs (two rows in the inventory table)."
+          }
+        }
+      }
+    },
+    "consonants": {
+      "type": "array",
+      "minItems": 1,
+      "description": "In grid order.",
+      "items": {
+        "type": "object",
+        "required": ["letter", "ipa", "place", "manner", "voiced"],
+        "additionalProperties": false,
+        "properties": {
+          "letter": {"type": "string", "pattern": "^[a-z]{1,2}$"},
+          "ipa": {"type": "string"},
+          "place": {"type": "string"},
+          "manner": {"type": "string"},
+          "voiced": {"type": "boolean"}
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "required": ["maxMorae", "forbiddenLetters", "syllableFinal"],
+      "additionalProperties": false,
+      "properties": {
+        "maxMorae": {"type": "integer", "minimum": 1},
+        "forbiddenLetters": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "syllableFinal": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Consonants that may close a syllable."
+        },
+        "interjectionsOutsideShape": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "prefixRows": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Consonant rows no root may start with (kept for the grammar prefixes)."
+        },
+        "note": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "labelled": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "label": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 25,
+  "title": "More qualities",
+  "subtitle": "adjectives",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "saure", "pos": "adj", "meaning": "sour", "etymology": {"de": "sauer", "nl": "zuur", "sv": "sur", "en": "sour"}},
+        {"word": "bitere", "pos": "adj", "meaning": "bitter", "etymology": {"en": "bitter", "de": "bitter", "nl": "bitter", "sv": "bitter"}},
+        {"word": "tife", "pos": "adj", "meaning": "deep", "etymology": {"de": "tief", "nl": "diep", "sv": "djup", "en": "deep"}},
+        {"word": "buraite", "pos": "adj", "meaning": "wide, broad", "etymology": {"de": "breit", "nl": "breed", "sv": "bred", "en": "broad"}},
+        {"word": "enge", "pos": "adj", "meaning": "narrow, tight", "etymology": {"de": "eng", "nl": "eng (scary)", "ru": "uzkiy (same root)", "la": "angustus"}},
+        {"word": "rihuti", "pos": "adj", "meaning": "right, correct", "etymology": {"de": "richtig", "sv": "riktig", "nl": "recht", "en": "right"}},
+        {"word": "faruse", "pos": "adj", "meaning": "false, wrong", "etymology": {"de": "falsch", "nl": "vals", "sv": "falsk", "en": "false"}},
+        {"word": "kuroku", "pos": "adj", "meaning": "clever, smart", "etymology": {"nl": "klok (old)", "sv": "klok", "no": "klok", "de": "klug"}},
+        {"word": "dumu", "pos": "adj", "meaning": "stupid, silly", "etymology": {"de": "dumm", "nl": "dom", "sv": "dum", "en": "dumb"}},
+        {"word": "miri", "pos": "adj", "meaning": "kind, nice, dear", "etymology": {"ru": "milyy", "pl": "miły", "cs": "milý", "uk": "mylyy", "sr": "mio (a Slavic word, all branches)"}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 16,
+  "title": "Land, sea & weather",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "erude", "pos": "n", "meaning": "earth, ground, soil; the Earth", "etymology": {"de": "Erde", "nl": "aarde", "sv": "jord", "en": "earth"}},
+        {"word": "akuru", "pos": "n", "meaning": "field (farmland)", "etymology": {"de": "Acker", "nl": "akker", "sv": "åker", "en": "acre", "la": "ager"}},
+        {"word": "hugeru", "pos": "n", "meaning": "hill", "etymology": {"de": "Hügel", "nl": "heuvel", "en": "hill", "sv": "hög \"mound\""}},
+        {"word": "doru", "pos": "n", "meaning": "valley", "etymology": {"ru": "dol \"vale\"", "de": "Tal", "nl": "dal", "sv": "dal", "en": "dale"}},
+        {"word": "rako", "pos": "n", "meaning": "lake", "etymology": {"la": "lacus", "en": "lake", "it": "lago", "es": "lago", "fr": "lac", "comment": "Ru *ozero* is the other branch"}},
+        {"word": "kusuto", "pos": "n", "meaning": "coast, shore, beach", "etymology": {"de": "Küste", "nl": "kust", "sv": "kust", "en": "coast", "la": "costa"}},
+        {"word": "eiran", "pos": "n", "meaning": "island", "etymology": {"nl": "eiland", "en": "island", "is": "eyland"}},
+        {"word": "okean", "pos": "n", "meaning": "ocean", "etymology": {"de": "Ozean", "nl": "oceaan", "ru": "okean", "pl": "ocean", "comment": "international *ocean*"}},
+        {"word": "beke", "pos": "n", "meaning": "stream, brook", "etymology": {"nl": "beek", "de": "Bach", "sv": "bäck", "en": "beck"}},
+        {"word": "kuvere", "pos": "n", "meaning": "spring (of water), source", "etymology": {"de": "Quelle", "sv": "källa", "nl": "wel", "en": "well"}},
+        {"word": "kuripe", "pos": "n", "meaning": "cliff, rock face", "etymology": {"de": "Klippe", "nl": "klip", "sv": "klippa", "en": "cliff"}},
+        {"word": "wusute", "pos": "n", "meaning": "desert", "etymology": {"de": "Wüste", "nl": "woestijn", "en": "waste", "la": "vastus"}},
+        {"word": "sando", "pos": "n", "meaning": "sand", "etymology": {"en": "sand/Sand/zand", "de": "sand/Sand/zand", "nl": "sand/Sand/zand", "sv": "sand/Sand/zand"}},
+        {"word": "rufuto", "pos": "n", "meaning": "air", "etymology": {"de": "Luft", "nl": "lucht", "sv": "luft", "en": "loft"}},
+        {"word": "voruke", "pos": "n", "meaning": "cloud", "etymology": {"de": "Wolke", "nl": "wolk", "en": "welkin (old)", "comment": "Ru *oblako* is the other branch"}},
+        {"word": "sutorumu", "pos": "n", "meaning": "storm", "etymology": {"en": "storm", "de": "Sturm", "nl": "storm", "sv": "storm", "ru": "shtorm"}},
+        {"word": "donaru", "pos": "n", "meaning": "thunder", "etymology": {"de": "Donner", "nl": "donder", "sv": "dunder", "en": "thunder"}},
+        {"word": "buritsu", "pos": "n", "meaning": "lightning", "etymology": {"de": "Blitz", "nl": "bliksem", "sv": "blixt"}},
+        {"word": "nebe", "pos": "n", "meaning": "fog, mist", "etymology": {"de": "Nebel", "nl": "nevel", "la": "nebula", "ru": "nebo \"sky\""}},
+        {"word": "veteru", "pos": "n", "meaning": "weather", "etymology": {"de": "Wetter", "nl": "weer", "sv": "väder", "en": "weather"}},
+        {"word": "shaten", "pos": "n", "meaning": "shadow, shade", "etymology": {"de": "Schatten", "nl": "schaduw", "en": "shadow"}},
+        {"word": "hitse", "pos": "n", "meaning": "heat", "etymology": {"de": "Hitze", "nl": "hitte", "sv": "hetta", "en": "heat"}},
+        {"word": "natura", "pos": "n", "meaning": "nature", "etymology": {"de": "Natur", "nl": "natuur", "ru": "natura", "la": "natura", "comment": "international *nature*"}},
+        {"word": "puraneto", "pos": "n", "meaning": "planet", "etymology": {"comment": "international *planet*"}},
+        {"word": "kosumosu", "pos": "n", "meaning": "outer space, the cosmos", "etymology": {"ru": "kosmos", "de": "Kosmos", "el": "kosmos", "comment": "international *cosmos*"}},
+        {"word": "aisu", "pos": "n", "meaning": "ice; ice cream", "etymology": {"de": "Eis", "nl": "ijs", "sv": "is", "en": "ice"}},
+        {"word": "metaru", "pos": "n", "meaning": "metal", "etymology": {"de": "Metall", "nl": "metaal", "ru": "metall", "comment": "international *metal*"}},
+        {"word": "aizen", "pos": "n", "meaning": "iron", "etymology": {"de": "Eisen", "nl": "ijzer", "en": "iron", "sv": "järn"}},
+        {"word": "gorudo", "pos": "n", "meaning": "gold", "etymology": {"en": "gold", "de": "Gold", "nl": "goud", "sv": "guld", "ru": "zoloto"}},
+        {"word": "siruba", "pos": "n", "meaning": "silver", "etymology": {"en": "silver", "de": "Silber", "nl": "zilver", "sv": "silver", "ru": "serebro"}},
+        {"word": "guraze", "pos": "n", "meaning": "glass (material and drinking glass)", "etymology": {"de": "Glas", "nl": "glas", "sv": "glas", "en": "glass"}},
+        {"word": "purasuti", "pos": "n", "meaning": "plastic", "etymology": {"de": "Plastik", "ru": "plastik", "comment": "international *plastic*"}},
+        {"word": "sutofu", "pos": "n", "meaning": "material, fabric, stuff", "etymology": {"de": "Stoff", "nl": "stof", "sv": "stoff", "en": "stuff"}}
+      ]
+    }
+  ]
+}

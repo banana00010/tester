@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pastelrbx/tester/data/schema/lexicon-section.schema.json",
+  "title": "Ringa dictionary section",
+  "description": "One section of the Ringa dictionary (data/lexicon/NN-name.json). The docs, the website dictionary and the translator are all generated from these files.",
+  "type": "object",
+  "required": ["number", "title", "part", "blocks"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "number": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Section number (§N); must match the file name prefix."
+    },
+    "title": {"type": "string", "minLength": 1},
+    "subtitle": {"type": "string", "description": "Shown in brackets after the title."},
+    "part": {"type": "integer", "minimum": 1, "description": "Which part of the dictionary (see index.json)."},
+    "blocks": {
+      "type": "array",
+      "description": "The section body, in order: prose, sub-headings and lists of entries.",
+      "items": {"$ref": "#/$defs/block"}
+    }
+  },
+  "$defs": {
+    "block": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["text"],
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "description": "Markdown. {{words}} is replaced by the dictionary size, {{section.POS}} by the number of entries with that part of speech in this section."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": ["heading"],
+          "additionalProperties": false,
+          "properties": {
+            "heading": {"type": "string", "minLength": 1}
+          }
+        },
+        {
+          "type": "object",
+          "required": ["entries"],
+          "additionalProperties": false,
+          "properties": {
+            "entries": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "oneOf": [
+                  {"$ref": "#/$defs/entry"},
+                  {"$ref": "#/$defs/ref"}
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "description": "One dictionary word. A word appears as a full entry exactly once in the whole dictionary (homonyms aside); other sections point to it with a {\"see\": word} reference.",
+      "required": ["word", "pos", "meaning", "etymology"],
+      "additionalProperties": false,
+      "properties": {"word": {"type": "string", "pattern": "^-?[a-z]+-?$", "description": "The Ringa word in romanization. Prefixes end in a hyphen (zo-), suffixes start with one (-esu)."}, "homonym": {"type": "integer", "minimum": 1, "description": "Only for words spelled the same with unrelated senses (ya, dato): 1, 2, ..."}, "pos": {"description": "Part of speech, or a list when the word works as more than one (siku: adj and v).", "oneOf": [{"$ref": "#/$defs/pos"}, {"type": "array", "items": {"$ref": "#/$defs/pos"}, "minItems": 2, "uniqueItems": true}]}, "meaning": {"type": "string", "minLength": 1, "description": "English meaning. Senses separated by commas or semicolons; notes in brackets. Markdown italics allowed."}, "etymology": {"$ref": "#/$defs/etymology"}, "gender": {"enum": ["m", "f", "n"], "description": "Only on words about people. m/f: a gendered member of a gender set (genderSet required). n: the neutral member of a set, or a deliberately neutral word for people (partner, monarch, hero). See data/gender.json and ringa/07-gender.md."}, "genderSet": {"type": "string", "description": "Id of the gender set in data/gender.json (parent, sibling, they, ...)."}, "gloss": {"type": "string", "description": "Short interlinear gloss for grammar words (SUBJ, OBJ, PAST, ...). The translator uses it."}, "example": {"type": "object", "required": ["ringa", "english"], "additionalProperties": false, "properties": {"ringa": {"type": "string"}, "english": {"type": "string"}}}, "note": {"type": "string", "description": "Extra usage note (Markdown)."}},
+      "if": {
+        "required": ["gender"],
+        "properties": {
+          "gender": {
+            "enum": ["m", "f"]
+          }
+        }
+      },
+      "then": {
+        "required": ["genderSet"]
+      }
+    },
+    "ref": {
+      "type": "object",
+      "description": "A cross-reference: show the entry for this word again here.",
+      "required": ["see"],
+      "additionalProperties": false,
+      "properties": {"see": {"type": "string", "pattern": "^-?[a-z]+-?$"}, "homonym": {"type": "integer", "minimum": 1}, "meaning": {"type": "string", "description": "Optional: the sense that matters in this section."}, "pos": {"$ref": "#/$defs/pos", "description": "Optional: the part of speech that matters in this section (a verb used as a noun)."}}
+    },
+    "pos": {
+      "enum": ["n", "v", "adj", "adv", "int", "interj", "num", "pron", "prep", "conj", "part", "det", "pfx", "suf"]
+    },
+    "etymology": {
+      "type": "object",
+      "description": "Where the word comes from. Keys are language codes from data/languages.json (ISO 639-1 such as \"es\", \"no\"; ISO 639-3/639-5 for old languages and families such as \"non\", \"sla\") with the source word as the value, plus an optional \"comment\". A value may add a short gloss in quotes or brackets: \"eda \\\"food\\\"\". Order matters: it is the order printed in the docs.",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "^(comment|[a-z]{2,3})$"},
+      "additionalProperties": {"type": "string", "minLength": 1},
+      "properties": {
+        "comment": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Further notes in Markdown: sound changes (l→r), cognates, related Ringa words."
+        }
+      }
+    }
+  }
+}

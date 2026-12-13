@@ -1,8 +1,9 @@
-# Builds the Ringa website and checks the language on every pull request,
+# Checks the Ringa data and builds the website on every pull request,
 # and publishes docs/ to GitHub Pages on every push to main.
 #
-# Generated files (translator page, dictionary data, font copies) are not kept
-# in git: this workflow makes them fresh from ringa/ and tools/ each time.
+# data/ is the source of truth. Generated files (the reference docs in docs/ringa/,
+# the dictionary data, the translator page, font copies) are not kept in git:
+# this workflow makes them fresh from data/, ringa/ and tools/ each time.
 # Pages must be set to Settings > Pages > Source: GitHub Actions.
 name: Build and deploy site
 
@@ -34,13 +35,23 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Check the lexicon and grammar
+      - name: Install Python tools
+        run: pip install jsonschema markdown fonttools uharfbuzz shapely
+
+      - name: Check data formatting
+        run: python3 tools/format_data.py --check
+
+      - name: Validate data against the JSON Schemas
+        run: python3 tools/validate_data.py
+
+      - name: Check the language (phonology, etymology, gender, examples)
         run: python3 tools/check_ringa.py
 
       - name: Test the Shibo ligature fonts
-        run: |
-          pip install fonttools uharfbuzz shapely
-          python3 tools/test_shibo_ligatures.py
+        run: python3 tools/test_shibo_ligatures.py
+
+      - name: Build the reference docs (docs/ringa/)
+        run: python3 tools/build_docs.py
 
       - name: Build dictionary data and fonts
         run: python3 tools/build_site.py

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pastelrbx/tester/data/schema/languages.schema.json",
+  "title": "Languages used in Ringa etymologies",
+  "type": "object",
+  "required": ["languages"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "description": {"type": "string"},
+    "languages": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[a-z]{2,3}$"},
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "abbr": {
+            "type": "string",
+            "pattern": "^[A-Z][a-z]$",
+            "description": "Two-letter label used in the docs (En, De, ...)."
+          }
+        }
+      }
+    }
+  }
+}

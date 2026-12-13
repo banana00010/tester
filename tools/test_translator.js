@@ -46,6 +46,8 @@ const R2EN = [
   ['Herupu obu mi su nodi.', 'I need help.'],
 ];
 let fail = 0;
+// every grammar word the engine knows must be in the dictionary (data/lexicon/)
+for (const w of Object.keys(R.FUNC)) if (!LEX.some(e => e.r === w)) { fail++; console.log(`FAIL engine grammar word ${w} is not in data/lexicon/`); }
 for (const [en, want] of EN2R) { const got = R.enToRinga(en).ringa; if (got !== want) { fail++; console.log(`FAIL en→ringa  ${en}\n  want ${want}\n  got  ${got}`); } }
 for (const [ri, want] of R2EN) { const got = R.ringaToEn(ri).english; if (got !== want) { fail++; console.log(`FAIL ringa→en  ${ri}\n  want ${want}\n  got  ${got}`); } }
 console.log(fail ? `${fail} failed` : `OK: ${EN2R.length + R2EN.length} sentences`);

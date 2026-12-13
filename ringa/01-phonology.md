@@ -8,13 +8,7 @@
 
 Five vowels, exactly like Japanese — and unlike Japanese, **no high-vowel devoicing, no centralized "u"**.
 
-| Vowel | IPA | Description | Letter |
-|---|---|---|---|
-| a | /a/ | open central — as in *father* | **a** |
-| e | /e/ | close-mid front — as in *bed*, but pure (no glide) | **e** |
-| i | /i/ | close front — as in *machine* | **i** |
-| o | /o/ | close-mid back, rounded — as in *note*, pure | **o** |
-| u | /u/ | close back rounded — **rounded** (Japanese う is unrounded [ɯ]; Ringa's u is a true [u], as in *boot*, short) | **u** |
+{{table:vowels}}
 
 **Rules:**
 
@@ -32,16 +26,7 @@ Because every consonant fills every vowel slot (§3), the vowel-only syllables e
 
 ## 2. Consonant inventory
 
-| | Labial | Dental/Alveolar | Palatal | Velar |
-|---|---|---|---|---|
-| **Plosive voiceless** | p | t | — | k |
-| **Plosive voiced** | b | d | — | g |
-| **Fricative voiceless** | f | s | sh /ʃ/ | h |
-| **Fricative voiced** | v | z | j /ʒ/ | — |
-| **Nasal** | m | n | ny /ɲ/ | — |
-| **Approximant** | w | r /ɾ/ | y /j/ | — |
-| **Affricate voiceless** | — | ts | ch /tʃ/ | — |
-| **Affricate voiced** | — | dz | — | — |
+{{table:consonants}}
 
 **22 consonants: p b t d k g f v s z sh j h m n ny w r y ts dz ch**
 
@@ -84,31 +69,7 @@ Because every consonant fills every vowel slot (§3), the vowel-only syllables e
 
 Every consonant × every vowel. 22 consonants × 5 vowels = **110 consonant syllables**, plus 5 bare vowels = **115 syllables**, plus **22 bare-consonant morae** (§4a) = **137 signs total**. Every single cell is a legal, pronounceable, distinct syllable.
 
-| | a | e | i | o | u |
-|---|---|---|---|---|---|
-| (Ø) | a | e | i | o | u |
-| p | pa | pe | pi | po | pu |
-| b | ba | be | bi | bo | bu |
-| t | ta | te | ti | to | tu |
-| d | da | de | di | do | du |
-| k | ka | ke | ki | ko | ku |
-| g | ga | ge | gi | go | gu |
-| f | fa | fe | fi | fo | fu |
-| v | va | ve | vi | vo | vu |
-| s | sa | se | si | so | su |
-| z | za | ze | zi | zo | zu |
-| sh | sha | she | shi | sho | shu |
-| j | ja | je | ji | jo | ju |
-| h | ha | he | hi | ho | hu |
-| m | ma | me | mi | mo | mu |
-| n | na | ne | ni | no | nu |
-| ny | nya | nye | nyi | nyo | nyu |
-| w | wa | we | wi | wo | wu |
-| r | ra | re | ri | ro | ru |
-| y | ya | ye | yi | yo | yu |
-| ts | tsa | tse | tsi | tso | tsu |
-| dz | dza | dze | dzi | dzo | dzu |
-| ch | cha | che | chi | cho | chu |
+{{table:grid}}
 
 **Read this table like a kana chart:** rows are consonants, columns are vowels. Unlike the real gojūon, there is not a single missing, merged, or repurposed entry. If you learn 22 consonants and 5 vowels, you can pronounce — and later write — every word in the language. This grid is the entire orthographic commitment of Ringa.
 

@@ -1,0 +1,60 @@
+{
+  "$schema": "schema/phonology.schema.json",
+  "description": "Ringa sounds. The order of consonants is the order of the syllable grid, the Shibo code chart (tools/shibo.py) and the docs. Tables in 01-phonology.md and 05-reference.md are generated from this file.",
+  "vowels": [
+    {"letter": "a", "ipa": "a", "description": "open central — as in *father*"},
+    {"letter": "e", "ipa": "e", "description": "close-mid front — as in *bed*, but pure (no glide)"},
+    {"letter": "i", "ipa": "i", "description": "close front — as in *machine*"},
+    {"letter": "o", "ipa": "o", "description": "close-mid back, rounded — as in *note*, pure"},
+    {
+      "letter": "u",
+      "ipa": "u",
+      "description": "close back rounded — **rounded** (Japanese う is unrounded [ɯ]; Ringa's u is a true [u], as in *boot*, short)"
+    }
+  ],
+  "places": [
+    {"id": "labial", "label": "Labial"},
+    {"id": "alveolar", "label": "Dental/Alveolar"},
+    {"id": "palatal", "label": "Palatal"},
+    {"id": "velar", "label": "Velar"}
+  ],
+  "manners": [
+    {"id": "plosive", "label": "Plosive", "voicing": true},
+    {"id": "fricative", "label": "Fricative", "voicing": true},
+    {"id": "nasal", "label": "Nasal", "voicing": false},
+    {"id": "approximant", "label": "Approximant", "voicing": false},
+    {"id": "affricate", "label": "Affricate", "voicing": true}
+  ],
+  "consonants": [
+    {"letter": "p", "ipa": "p", "place": "labial", "manner": "plosive", "voiced": false},
+    {"letter": "b", "ipa": "b", "place": "labial", "manner": "plosive", "voiced": true},
+    {"letter": "t", "ipa": "t", "place": "alveolar", "manner": "plosive", "voiced": false},
+    {"letter": "d", "ipa": "d", "place": "alveolar", "manner": "plosive", "voiced": true},
+    {"letter": "k", "ipa": "k", "place": "velar", "manner": "plosive", "voiced": false},
+    {"letter": "g", "ipa": "g", "place": "velar", "manner": "plosive", "voiced": true},
+    {"letter": "f", "ipa": "f", "place": "labial", "manner": "fricative", "voiced": false},
+    {"letter": "v", "ipa": "v", "place": "labial", "manner": "fricative", "voiced": true},
+    {"letter": "s", "ipa": "s", "place": "alveolar", "manner": "fricative", "voiced": false},
+    {"letter": "z", "ipa": "z", "place": "alveolar", "manner": "fricative", "voiced": true},
+    {"letter": "sh", "ipa": "ʃ", "place": "palatal", "manner": "fricative", "voiced": false},
+    {"letter": "j", "ipa": "ʒ", "place": "palatal", "manner": "fricative", "voiced": true},
+    {"letter": "h", "ipa": "h", "place": "velar", "manner": "fricative", "voiced": false},
+    {"letter": "m", "ipa": "m", "place": "labial", "manner": "nasal", "voiced": true},
+    {"letter": "n", "ipa": "n", "place": "alveolar", "manner": "nasal", "voiced": true},
+    {"letter": "ny", "ipa": "ɲ", "place": "palatal", "manner": "nasal", "voiced": true},
+    {"letter": "w", "ipa": "w", "place": "labial", "manner": "approximant", "voiced": true},
+    {"letter": "r", "ipa": "ɾ", "place": "alveolar", "manner": "approximant", "voiced": true},
+    {"letter": "y", "ipa": "j", "place": "palatal", "manner": "approximant", "voiced": true},
+    {"letter": "ts", "ipa": "ts", "place": "alveolar", "manner": "affricate", "voiced": false},
+    {"letter": "dz", "ipa": "dz", "place": "alveolar", "manner": "affricate", "voiced": true},
+    {"letter": "ch", "ipa": "tʃ", "place": "palatal", "manner": "affricate", "voiced": false}
+  ],
+  "rules": {
+    "maxMorae": 4,
+    "forbiddenLetters": ["l", "q", "x"],
+    "syllableFinal": ["n"],
+    "interjectionsOutsideShape": ["aa"],
+    "prefixRows": ["z", "j", "ny"],
+    "note": "Roots never start with the z, j or ny rows: those rows are kept for the grammar prefixes zo-, zi-, ju-, nyu-."
+  }
+}

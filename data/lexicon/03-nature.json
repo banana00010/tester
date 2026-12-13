@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 3,
+  "title": "Nature",
+  "part": 1,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "vata", "pos": "n", "meaning": "water", "etymology": {"en": "water", "de": "Wasser", "sv": "vatten", "sla": "voda"}},
+        {"word": "soru", "pos": "n", "meaning": "sun", "etymology": {"la": "sol", "es": "sol", "sv": "sol", "da": "sol", "no": "sol", "it": "sole", "ru": "solntse", "comment": "l→r"}},
+        {"word": "runa", "pos": "n", "meaning": "moon, month", "etymology": {"la": "luna", "es": "luna", "it": "luna", "comment": "l→r; \"month\" is the moon-month calque"}},
+        {"word": "suta", "pos": "n", "meaning": "star", "etymology": {"en": "star", "de": "Stern", "nl": "ster", "da": "stjerne", "no": "stjerne"}},
+        {"word": "himeru", "pos": "n", "meaning": "sky, heaven", "etymology": {"de": "Himmel", "nl": "hemel", "sv": "himmel (each means both \"sky\" and \"heaven\")", "da": "himmel (each means both \"sky\" and \"heaven\")", "no": "himmel (each means both \"sky\" and \"heaven\")", "is": "himinn"}},
+        {"word": "monta", "pos": "n", "meaning": "mountain", "etymology": {"es": "monte, montaña", "it": "monte"}},
+        {"word": "riva", "pos": "n", "meaning": "river", "etymology": {"nl": "rivier", "fr": "rivière", "en": "river (from La *ripa* \"bank\")"}},
+        {"word": "mare", "pos": "n", "meaning": "sea", "etymology": {"la": "mare", "it": "mare", "es": "mar", "pt": "mar", "fr": "mer", "ru": "more", "pl": "morze", "de": "Meer", "nl": "meer (lake)"}},
+        {"word": "tere", "pos": "n", "meaning": "tree", "etymology": {"en": "tree", "no": "tre", "da": "tre", "sv": "trä", "sla": "derevo"}},
+        {"word": "furi", "pos": "n", "meaning": "flower", "etymology": {"es": "flor", "it": "fiore"}},
+        {"word": "fore", "pos": "n", "meaning": "forest", "etymology": {"en": "forest", "fr": "forêt", "it": "foresta"}},
+        {"word": "suten", "pos": "n", "meaning": "stone", "etymology": {"en": "stone", "de": "Stein", "nl": "steen", "sv": "sten", "da": "sten"}},
+        {"word": "fuya", "pos": "n", "meaning": "fire", "etymology": {"en": "fire", "de": "Feuer", "nl": "vuur"}},
+        {"word": "dagu", "pos": "n", "meaning": "day", "etymology": {"nl": "dag", "sv": "dag", "da": "dag", "no": "dag", "de": "Tag", "is": "dagur", "en": "day"}},
+        {"word": "nota", "pos": "n", "meaning": "night", "etymology": {"en": "night", "de": "Nacht", "sv": "natt", "sla": "noch'", "es": "noche"}},
+        {"word": "mogen", "pos": "n", "meaning": "morning", "etymology": {"en": "morning", "de": "Morgen", "nl": "morgen"}},
+        {"word": "aben", "pos": "n", "meaning": "evening", "etymology": {"de": "Abend", "nl": "avond", "da": "aften", "no": "aften"}},
+        {"word": "regen", "pos": "n", "meaning": "rain", "etymology": {"de": "Regen", "nl": "regen", "sv": "regn", "da": "regn", "no": "regn", "en": "rain"}},
+        {"word": "sunegu", "pos": "n", "meaning": "snow", "etymology": {"en": "snow", "de": "Schnee", "nl": "sneeuw", "no": "snø", "sla": "sneg"}},
+        {"word": "vindo", "pos": "n", "meaning": "wind", "etymology": {"en": "wind / Wind", "de": "wind / Wind", "sv": "vind", "da": "vind", "no": "vind"}},
+        {"word": "vesuna", "pos": "n", "meaning": "spring (season)", "etymology": {"sla": "vesna", "comment": "same root as Latin *ver*"}},
+        {"word": "soma", "pos": "n", "meaning": "summer", "etymology": {"en": "summer", "de": "Sommer", "nl": "zomer", "sv": "sommar"}},
+        {"word": "oton", "pos": "n", "meaning": "autumn", "etymology": {"es": "otoño"}},
+        {"word": "vinta", "pos": "n", "meaning": "winter", "etymology": {"en": "winter", "de": "Winter", "sv": "vinter", "da": "vinter", "no": "vinter"}},
+        {"word": "weruto", "pos": "n", "meaning": "world", "etymology": {"en": "world", "de": "Welt", "nl": "wereld"}},
+        {"word": "nashon", "pos": "n", "meaning": "country", "etymology": {"en": "nation", "fr": "nation", "es": "nación"}},
+        {"word": "sutado", "pos": "n", "meaning": "city", "etymology": {"de": "Stadt", "nl": "stad", "sv": "stad"}},
+        {"word": "dorupu", "pos": "n", "meaning": "town, village", "etymology": {"de": "Dorf", "nl": "dorp", "en": "-thorpe (in place names)"}},
+        {"word": "ruta", "pos": "n", "meaning": "road", "etymology": {"es": "ruta", "fr": "route"}},
+        {"word": "wara", "pos": "int", "meaning": "where", "etymology": {"nl": "waar", "sv": "var", "da": "hvor", "no": "hvor", "is": "hvar", "en": "where"}},
+        {"word": "hu", "pos": "int", "meaning": "how", "etymology": {"nl": "hoe [hu]", "sv": "hur", "ang": "hū", "osx": "hū"}},
+        {"word": "wato", "pos": "int", "meaning": "what, which", "etymology": {"en": "what", "de": "was", "nl": "wat", "da": "hvad"}}
+      ]
+    }
+  ]
+}

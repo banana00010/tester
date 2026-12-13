@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 11,
+  "title": "Grammar words",
+  "subtitle": "particles, prefixes, prepositions and other closed-class words",
+  "part": 1,
+  "blocks": [
+    {
+      "text": "The closed-class words. The particle, prefix and preposition tables in 02-grammar.md and 05-reference.md are generated from this section, so the two can never disagree."
+    },
+    {"heading": "Particles"},
+    {
+      "entries": [
+        {"word": "su", "pos": "part", "meaning": "subject marker: marks the doer/subject", "gloss": "SUBJ", "etymology": {"en": "subject"}, "example": {"ringa": "Mi su veda.", "english": "I see."}},
+        {"word": "obu", "pos": "part", "meaning": "object marker: marks the patient/object", "gloss": "OBJ", "etymology": {"en": "object"}, "example": {"ringa": "Apo obu eda.", "english": "Eat an apple."}},
+        {"word": "tema", "pos": "part", "meaning": "topic marker: marks old/known information; replaces *su*/*obu*", "gloss": "TOPIC", "etymology": {"en": "theme", "es": "tema"}, "example": {"ringa": "Apo tema...", "english": "As for the apple..."}},
+        {"word": "de", "pos": "part", "meaning": "of (possessed *de* possessor)", "gloss": "of", "etymology": {"fr": "de", "es": "de", "it": "di", "en": "of"}, "example": {"ringa": "noma de kato", "english": "the cat's name (name of cat)"}},
+        {"word": "na", "pos": "part", "meaning": "to, toward (goal of motion), at (goal-like location)", "gloss": "to", "etymology": {"ru": "na \"onto, to\"", "pl": "na \"onto, to\"", "cs": "na \"onto, to\"", "nl": "naar", "de": "nach"}, "example": {"ringa": "hausu na va", "english": "go to the house"}},
+        {"word": "bi", "pos": "part", "meaning": "at (place of action), by means of, with", "gloss": "with/at", "etymology": {"en": "by"}, "example": {"ringa": "foruka bi eda", "english": "eat with a fork"}},
+        {"word": "kue", "pos": "part", "meaning": "question marker: makes any statement a yes/no question", "gloss": "?", "etymology": {"en": "question", "es": "¿qué?"}, "example": {"ringa": "Tu su va kue?", "english": "You're going?"}},
+        {"word": "anka", "pos": "part", "meaning": "also, too", "gloss": "also", "etymology": {"eo": "ankaŭ", "en": "also"}, "example": {"ringa": "mi anka", "english": "me too"}},
+        {"word": "e", "pos": "part", "meaning": "and, with (connects nouns); chains verbs", "gloss": "and", "etymology": {"es": "y", "it": "e", "pt": "e"}, "example": {"ringa": "papa e mama", "english": "dad and mom"}},
+        {"word": "ya", "homonym": 2, "pos": "part", "meaning": "right?, isn't it? (tag at the end of a sentence)", "gloss": "right?", "etymology": {"de": "ja", "nl": "ja", "comment": "the German/Dutch tag question *..., ja?*"}, "example": {"ringa": "Gusuta po ya?", "english": "Tasty, right? (polite)"}}
+      ]
+    },
+    {"heading": "Prefixes"},
+    {
+      "text": "Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vowel *o* = behind (past), front vowel *i* = ahead (future). Order on verbs: **nyu- + tense + verb** (*nyuzoveda* — did not see)."
+    },
+    {
+      "entries": [
+        {"word": "zo-", "pos": "pfx", "meaning": "past", "gloss": "PAST", "etymology": {"comment": "invented: back vowel *o* = behind"}, "example": {"ringa": "zoveda", "english": "saw"}},
+        {"word": "zi-", "pos": "pfx", "meaning": "future, intention", "gloss": "FUT", "etymology": {"comment": "invented: front vowel *i* = ahead"}, "example": {"ringa": "ziveda", "english": "will see"}},
+        {"word": "nyu-", "pos": "pfx", "meaning": "not (before the tense prefix)", "gloss": "NEG", "etymology": {"comment": "invented, from the *ny* row that no root starts with"}, "example": {"ringa": "nyuveda", "english": "not see"}},
+        {"word": "ju-", "pos": "pfx", "meaning": "plural", "gloss": "PL", "etymology": {"comment": "invented, from the *j* row that no root starts with"}, "example": {"ringa": "jukato", "english": "cats"}}
+      ]
+    },
+    {"heading": "Prepositions"},
+    {
+      "text": "All prepositions come **before** the noun. The locative *in-* is written joined to its noun. *fon* \"from\" is listed in §24."
+    },
+    {
+      "entries": [
+        {"word": "in-", "pos": "prep", "meaning": "at, in (locative prefix on the noun)", "gloss": "in", "etymology": {"en": "in", "de": "in", "nl": "in", "la": "in"}, "example": {"ringa": "in-hausu", "english": "at home; *in-tokio* — in Tokyo"}},
+        {"word": "poru", "pos": "prep", "meaning": "for (benefit)", "gloss": "for", "etymology": {"es": "por", "en": "for"}, "example": {"ringa": "poru tu", "english": "for you"}},
+        {"word": "kontora", "pos": "prep", "meaning": "against", "gloss": "against", "etymology": {"la": "contra"}, "example": {"ringa": "kontora vindo", "english": "against the wind"}},
+        {"word": "minu", "pos": "prep", "meaning": "without", "gloss": "without", "etymology": {"la": "minus"}, "example": {"ringa": "minu mone", "english": "without money"}},
+        {"word": "bifo", "pos": "prep", "meaning": "before (time)", "gloss": "before", "etymology": {"de": "bevor", "en": "before", "nl": "voor"}, "example": {"ringa": "bifo nota", "english": "before night"}},
+        {"word": "posu", "pos": "prep", "meaning": "after", "gloss": "after", "etymology": {"la": "post"}, "example": {"ringa": "posu nota", "english": "after night"}},
+        {"word": "supura", "pos": "prep", "meaning": "above, on", "gloss": "above", "etymology": {"la": "super"}, "example": {"ringa": "supura tabu", "english": "above the table"}},
+        {"word": "subu", "pos": "prep", "meaning": "under", "gloss": "under", "etymology": {"la": "sub"}, "example": {"ringa": "subu tabu", "english": "under the table"}},
+        {"word": "toran", "pos": "prep", "meaning": "through", "gloss": "through", "etymology": {"la": "trans"}, "example": {"ringa": "toran sutado", "english": "through the city"}},
+        {"word": "intera", "pos": "prep", "meaning": "between", "gloss": "between", "etymology": {"la": "inter"}, "example": {"ringa": "intera jumonta", "english": "between the mountains"}}
+      ]
+    },
+    {"heading": "Politeness, yes and no"},
+    {
+      "entries": [
+        {"word": "po", "pos": "part", "meaning": "please (polite softener at the end of a sentence)", "gloss": "please", "etymology": {"en": "please", "es": "por favor", "ru": "pozhaluysta"}, "example": {"ringa": "Eda po.", "english": "Please eat."}},
+        {"word": "ya", "homonym": 1, "pos": "interj", "meaning": "yes", "gloss": "yes", "etymology": {"de": "ja", "nl": "ja"}},
+        {"word": "nei", "pos": "interj", "meaning": "no", "gloss": "no", "etymology": {"de": "nein", "nl": "nee", "no": "nei"}}
+      ]
+    },
+    {"heading": "Question words"},
+    {
+      "entries": [
+        {"see": "wi"},
+        {"see": "wara"},
+        {"see": "wato"},
+        {"see": "wen"},
+        {"see": "wa"},
+        {"see": "hu"}
+      ]
+    },
+    {"heading": "Demonstratives"},
+    {
+      "entries": [
+        {"word": "dito", "pos": "det", "meaning": "this", "gloss": "this", "etymology": {"nl": "dit"}},
+        {"word": "dato", "homonym": 1, "pos": "det", "meaning": "that", "gloss": "that", "etymology": {"nl": "dat", "de": "das", "en": "that"}}
+      ]
+    },
+    {"heading": "Connectors"},
+    {
+      "entries": [
+        {"see": "e"},
+        {"word": "o", "pos": "conj", "meaning": "or", "gloss": "or", "etymology": {"es": "o", "it": "o", "pt": "ou", "la": "aut"}},
+        {"word": "aba", "pos": "conj", "meaning": "but", "gloss": "but", "etymology": {"de": "aber"}},
+        {"word": "kauza", "pos": "conj", "meaning": "because (ends its clause)", "gloss": "because", "etymology": {"la": "causa", "it": "causa", "en": "because"}},
+        {"see": "aga"},
+        {"word": "dato", "homonym": 2, "pos": "conj", "meaning": "that (relative: *[clause] dato NOUN*)", "gloss": "that", "etymology": {"nl": "dat", "de": "das", "en": "that"}},
+        {"see": "samu"},
+        {"see": "difera"}
+      ]
+    },
+    {"heading": "Comparison"},
+    {
+      "entries": [
+        {"see": "mera"},
+        {"word": "dan", "pos": "conj", "meaning": "than (*mera ... dan* more ... than)", "gloss": "than", "etymology": {"nl": "dan"}},
+        {"see": "masima"}
+      ]
+    },
+    {"heading": "Interjections"},
+    {
+      "entries": [
+        {"word": "hayo", "pos": "interj", "meaning": "hello", "etymology": {"gem": "hallo", "nl": "hoi"}},
+        {"word": "chao", "pos": "interj", "meaning": "bye", "etymology": {"it": "ciao"}},
+        {"see": "gurashi"},
+        {"word": "verukon", "pos": "interj", "meaning": "welcome", "etymology": {"de": "willkommen", "nl": "welkom", "sv": "välkommen"}},
+        {"word": "padon", "pos": "interj", "meaning": "sorry", "etymology": {"fr": "pardon", "nl": "pardon", "de": "Pardon", "es": "perdón", "it": "perdono"}},
+        {"see": "venta", "meaning": "wait! (the verb as an interjection)"},
+        {"word": "aa", "pos": "interj", "meaning": "ah", "etymology": {"comment": "international *ah*"}},
+        {"word": "vau", "pos": "interj", "meaning": "wow", "etymology": {"en": "wow", "comment": "wow → vau"}}
+      ]
+    }
+  ]
+}
