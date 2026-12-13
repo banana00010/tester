@@ -7,14 +7,14 @@
   "blocks": [
     {
       "entries": [
-        {"word": "kato", "pos": "n", "meaning": "cat", "etymology": {"es": "gato", "pt": "gato", "it": "gatto", "de": "Katze", "nl": "kat", "sv": "katt", "ru": "kot", "pl": "kot", "la": "cattus"}},
+        {"word": "kato", "pos": "n", "meaning": "cat; pussy (vulva; casual, vulgar)", "etymology": {"es": "gato", "pt": "gato", "it": "gatto", "de": "Katze", "nl": "kat", "sv": "katt", "ru": "kot", "pl": "kot", "la": "cattus", "comment": "casual sense \"vulva\" as in En *pussy*, De *Muschi*, Nl *poes*, Fr *chatte*, all cat words"}},
         {"word": "hundo", "pos": "n", "meaning": "dog", "etymology": {"de": "Hund", "nl": "hond", "sv": "hund", "da": "hund", "no": "hund", "en": "hound"}},
         {"word": "fogu", "pos": "n", "meaning": "bird", "etymology": {"de": "Vogel", "nl": "vogel", "da": "fugl", "no": "fugl", "en": "fowl"}},
         {"word": "fisu", "pos": "n", "meaning": "fish", "etymology": {"en": "fish", "de": "Fisch", "nl": "vis", "sv": "fisk", "da": "fisk", "no": "fisk"}},
         {"word": "kava", "pos": "n", "meaning": "horse", "etymology": {"es": "caballo", "it": "cavallo"}},
         {"word": "vaka", "pos": "n", "meaning": "cow, cattle (any sex: the everyday word for the animal)", "etymology": {"es": "vaca"}},
         {"word": "poka", "pos": "n", "meaning": "pig", "etymology": {"fr": "porc", "it": "porco", "pt": "porco", "la": "porcus", "en": "pork", "comment": "Nl *varken* and Ru *porosyonok* \"piglet\" share the root"}},
-        {"word": "baru", "pos": "n", "meaning": "bear", "etymology": {"en": "bear", "de": "Bär", "nl": "beer", "sv": "björn"}},
+        {"word": "baru", "homonym": 1, "pos": "n", "meaning": "bear", "etymology": {"en": "bear", "de": "Bär", "nl": "beer", "sv": "björn"}},
         {"word": "apa", "pos": "n", "meaning": "monkey, ape", "etymology": {"sv": "apa", "no": "ape", "da": "abe", "nl": "aap", "de": "Affe", "en": "ape"}},
         {"word": "mausu", "pos": "n", "meaning": "mouse", "etymology": {"de": "Maus", "nl": "muis", "sv": "mus", "da": "mus", "no": "mus", "en": "mouse", "la": "mus", "ru": "mysh'"}},
         {"word": "sepe", "pos": "n", "meaning": "snake", "etymology": {"la": "serpens"}},
