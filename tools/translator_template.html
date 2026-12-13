@@ -50,7 +50,7 @@ h1 .sh{color:var(--indigo);font-size:.85em;margin-left:.25em;font-weight:400}
 .pane{padding:18px clamp(14px,2.4vw,26px) 18px;display:flex;flex-direction:column;gap:12px}
 .pane+.pane{border-left:1px solid var(--line)}
 .label{font:500 12px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
-textarea{width:100%;min-height:190px;resize:vertical;font:500 21px/1.5 "Zen Kaku Gothic New",sans-serif;padding:0;border:0;background:transparent;color:var(--ink)}
+textarea{width:100%;min-height:190px;resize:vertical;font:500 21px/1.5 "Zen Kaku Gothic New",var(--shibo,"Shibo"),"Shibo",sans-serif;padding:0;border:0;background:transparent;color:var(--ink)}
 textarea:focus{outline:none}
 textarea::placeholder{color:var(--muted);opacity:.6}
 .examples{display:flex;flex-wrap:wrap;gap:6px}
@@ -92,7 +92,7 @@ textarea::placeholder{color:var(--muted);opacity:.6}
 .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
 h2{font:400 clamp(24px,3vw,32px)/1.15 "Dela Gothic One",sans-serif;margin:0 0 6px}
 .sub{color:var(--muted);margin:0 0 14px;font-size:15px}
-.search{display:block;width:100%;font:500 17px "Zen Kaku Gothic New",sans-serif;padding:11px 14px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)}
+.search{display:block;width:100%;font:500 17px "Zen Kaku Gothic New",var(--shibo,"Shibo"),"Shibo",sans-serif;padding:11px 14px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)}
 .search:focus{outline:none;border-color:var(--seal)}
 .dict{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;max-height:520px;overflow:auto}
 .dict li{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:9px 12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}
@@ -175,7 +175,7 @@ h2{font:400 clamp(24px,3vw,32px)/1.15 "Dela Gothic One",sans-serif;margin:0 0 6p
     <section>
       <h2>Dictionary</h2>
       <p class="sub">Search in either language. Click a word to add it to the translator.</p>
-      <input class="search" id="q" type="search" placeholder="cat, kato, water, eat…" autocomplete="off" spellcheck="false" aria-label="Search the dictionary">
+      <input class="search" id="q" type="search" placeholder="cat, kato, water, eat, or Shibo…" autocomplete="off" spellcheck="false" aria-label="Search the dictionary">
       <ul class="dict" id="dict"></ul>
     </section>
     <aside class="cards">
@@ -368,10 +368,12 @@ function render() {
 
 // ---- dictionary
 function renderDict() {
-  const q = $('q').value;
+  const typed = $('q').value;
+  // Shibo input (issue 20): read it back into letters first, so hayo typed in Shibo finds hayo
+  const q = hasShibo(typed) ? fromShibo(typed).toLowerCase() : typed;
   const hits = q.trim() ? R.search(q) : [];
   if (!q.trim()) { $('dict').innerHTML = `<li class="empty">${R.size} words. Try <i>family</i>, <i>red</i>, <i>go</i> or <i>hausu</i>.</li>`; return; }
-  if (!hits.length) { $('dict').innerHTML = `<li class="empty">No match for “${esc(q)}”. The dictionary has ${R.size} core words; new ones are added in ringa/03-lexicon.md.</li>`; return; }
+  if (!hits.length) { $('dict').innerHTML = `<li class="empty">No match for “${hasShibo(typed) ? `<span class="sh">${esc(typed)}</span>” (read as ${esc(q.trim())})` : esc(q) + '”'}. The dictionary has ${R.size} core words; new ones are added in ringa/03-lexicon.md.</li>`; return; }
   $('dict').innerHTML = hits.map(e => `<li data-r="${esc(e.r)}" data-m="${esc(e.m.split(/[,(;/]/)[0].trim())}" style="cursor:pointer"><span class="rw">${esc(e.r)}</span><span class="m">${esc(e.p === 'num' ? e.m + ' (number)' : e.m)}</span><span class="p">${esc(e.p)}</span><span class="s2"><span>${esc(e.e || e.s || '')}</span><span class="sh">${esc(wordToShibo(e.r) || '')}</span></span></li>`).join('');
 }
 
