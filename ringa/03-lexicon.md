@@ -219,7 +219,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | muzika | n | music | *música* (the sc→sh filter!) |
 | gurashi | interj | thanks | Spanish *gracias* (grid-adapted) |
 
-## 8. Qualities — the closed adjective set (60, full)
+## 8. Qualities — core adjectives
 
 **Colors (10):** roto red · vaito white · suvato black · burau blue · gurun green · yero yellow · buran brown · viora purple · donka dark · kura bright/clear
 
@@ -235,7 +235,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 
 Etymologies of the five: *yungu* from En *young*, De *jung*, Nl *jong*, Sv *ung*, La *iuvenis*; *hogu* from De *hoch*, Nl *hoog*, Sv *hög*, En *high*; *vare* from De *wahr*, Nl *waar*, La *verus*, Ru *verny*, Fr *vrai*; *harudo* from En *hard*, De *hart*, Nl *hard*, Sv *hård*; *vaiku* from De *weich*, Nl *week*, Sv *vek*.
 
-**Count: 60. The class is now full.** The last five slots went to *young, high, true, hard, soft* on 2026-12-12. Any other quality is a describing verb ("be wet" *nate*, "be deep" *tife*; see Part 2) or ADJ + *verude*.
+**Count: 60 here**, plus more adjectives in Part 2 (§25 and others marked *adj*). Adjectives are an open class: new ones can be added like any other word.
 
 ## 9. Verbs (core ~75)
 
@@ -373,8 +373,6 @@ Etymologies of the five: *yungu* from En *young*, De *jung*, Nl *jong*, Sv *ung*
 Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules are the same as for the core (see the word suggester, `prompts/ringa-word-suggester.md`): roots that more than one language family recognizes, Germanic first, Slavic where it reaches further, global loans where the world already shares a word; no English-only roots (Dutch- or German-only roots are allowed); no Japanese words; grammar words invented; jobs and partners neutral; family words in -o / -a / -u sets. Every word passed `python3 tools/check_ringa.py --candidate`, and no new root starts with the *z, j* or *ny* rows that the prefixes use.
 
 **Etymology key:** En English, De German, Nl Dutch, Sv Swedish, No Norwegian, Da Danish, Is Icelandic, Ru Russian, Pl Polish, Cs Czech, Uk Ukrainian, Sr Serbian, La Latin, Gr Greek, Fr French, Es Spanish, It Italian, Hu Hungarian, Ar Arabic, Fa Persian, Tr Turkish. "the other branch" names a language that uses an unrelated word.
-
-**Describing verbs.** The adjective class is closed (§8), so most new qualities are verbs that mean "be X": *Kato su nate.* "The cat is wet." Use them before a noun with *dato*: *nate dato kato* "the wet cat" (02-grammar §6.2).
 
 **Verbs as nouns.** Any verb can stand as a noun for its act or result, with no change: *herupu* "help", *ruhe* "a rest", *husuten* "a cough" (02-grammar §3.2). The rows below gloss the most useful noun readings.
 
@@ -612,8 +610,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | nuduru | n | noodle | De *Nudel*, Nl *noedel*, Sv *nudel*, En *noodle* |
 | bire | n | beer | De *Bier*, Nl *bier*, En *beer*, Pl *piwo*, Fr *bière* |
 | maruti | n | meal | Nl *maaltijd*, Sv *måltid*, De *Mahlzeit*, En *meal* |
-| hunga | v | be hungry; hunger | En *hunger*, De *Hunger*, Nl *honger*, Sv *hunger* |
-| dorusu | v | be thirsty; thirst | De *Durst*, Nl *dorst*, Sv *törst*, En *thirst* |
+| hunga | adj | hungry (the noun "hunger" is *hunga* too) | En *hunger*, De *Hunger*, Nl *honger*, Sv *hunger* |
+| dorusu | adj | thirsty (the noun "thirst" is *dorusu* too) | De *Durst*, Nl *dorst*, Sv *törst*, En *thirst* |
 | kunifu | n | knife | En *knife*, Sv/No *kniv*, Fr *canif* |
 | repe | n | spoon | Nl *lepel*, De *Löffel*, En *lap* (to lap up; same root) |
 | tareri | n | plate, dish | De *Teller*, Sv *tallrik*, Pl *talerz*, Ru *tarelka* |
@@ -729,8 +727,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | virusu | n | virus | international *virus* |
 | vitamin | n | vitamin | international *vitamin* |
 | kurire | v | heal, cure | De *kurieren*, Nl *kureren*, Sv *kurera*, En *cure*, La *curare* |
-| nate | v | be wet | Nl *nat*, De *nass*, Sv *våt* (Dutch/German root) |
-| toroke | v | be dry | De *trocken*, Nl *droog*, Sv *torr*, En *dry* |
+| nate | adj | wet | Nl *nat*, De *nass*, Sv *våt* (Dutch/German root) |
+| toroke | adj | dry | De *trocken*, Nl *droog*, Sv *torr*, En *dry* |
 
 ## 21. School, words & the arts
 
@@ -919,21 +917,21 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | oke | interj | okay, all right | international *OK/okay* (spelled *oke* in Indonesian and Dutch chat) |
 | buravo | interj | bravo! well done! | international *bravo* |
 
-## 25. Describing verbs ("be X"; the five newest adjectives are in §8)
+## 25. More qualities (adjectives)
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| susa | v | be sweet | De *süß*, Nl *zoet*, Sv *söt*, En *sweet* |
-| saure | v | be sour | De *sauer*, Nl *zuur*, Sv *sur*, En *sour* |
-| bitere | v | be bitter | En/De/Nl/Sv *bitter* |
-| tife | v | be deep | De *tief*, Nl *diep*, Sv *djup*, En *deep* |
-| buraite | v | be wide, be broad | De *breit*, Nl *breed*, Sv *bred*, En *broad* |
-| enge | v | be narrow, be tight | De *eng*, Nl *eng* (scary), Ru *uzkiy* (same root), La *angustus* |
-| rihuti | v | be right, be correct | De *richtig*, Sv *riktig*, Nl *recht*, En *right* |
-| faruse | v | be false, be wrong | De *falsch*, Nl *vals*, Sv *falsk*, En *false* |
-| kuroku | v | be clever, be smart | Nl *klok* (old), Sv/No *klok*, De *klug* |
-| dumu | v | be stupid, be silly | De *dumm*, Nl *dom*, Sv *dum*, En *dumb* |
-| miri | v | be kind, be nice, be dear | Ru *milyy*, Pl *miły*, Cs *milý*, Uk *mylyy*, Sr *mio* (a Slavic word, all branches) |
+| susa | adj | sweet | De *süß*, Nl *zoet*, Sv *söt*, En *sweet* |
+| saure | adj | sour | De *sauer*, Nl *zuur*, Sv *sur*, En *sour* |
+| bitere | adj | bitter | En/De/Nl/Sv *bitter* |
+| tife | adj | deep | De *tief*, Nl *diep*, Sv *djup*, En *deep* |
+| buraite | adj | wide, broad | De *breit*, Nl *breed*, Sv *bred*, En *broad* |
+| enge | adj | narrow, tight | De *eng*, Nl *eng* (scary), Ru *uzkiy* (same root), La *angustus* |
+| rihuti | adj | right, correct | De *richtig*, Sv *riktig*, Nl *recht*, En *right* |
+| faruse | adj | false, wrong | De *falsch*, Nl *vals*, Sv *falsk*, En *false* |
+| kuroku | adj | clever, smart | Nl *klok* (old), Sv/No *klok*, De *klug* |
+| dumu | adj | stupid, silly | De *dumm*, Nl *dom*, Sv *dum*, En *dumb* |
+| miri | adj | kind, nice, dear | Ru *milyy*, Pl *miły*, Cs *milý*, Uk *mylyy*, Sr *mio* (a Slavic word, all branches) |
 
 ## 26. Town, travel, work & society
 
@@ -1085,7 +1083,7 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | ruhumu | n | fame, glory | De *Ruhm*, Nl *roem*, Sv *berömmelse* |
 | vitsu | n | joke, wit | De *Witz*, Sv *vits*, En *wit* |
 | sutorafu | n | punishment, penalty, fine | De *Strafe*, Nl *straf*, Sv *straff*, Ru *shtraf* |
-| sutaune | v | be amazed, marvel | De *staunen*, Nl *verstomd* (dumbstruck) |
+| sutaune | adj | amazed | De *staunen*, Nl *verstomd* (dumbstruck) |
 | sutoren | v | disturb, bother | De *stören*, Nl *storen*, Sv *störa*, En *stir* |
 | suruke | v | swallow | De *schlucken*, Nl *slikken*, Sv *sluka* |
 | kipe | v | tip over, tilt | De *kippen*, Nl *kippen*, Sv *kippa*, En *tip* |

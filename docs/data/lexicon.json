@@ -4874,21 +4874,21 @@
  },
  {
   "word": "hunga",
-  "pos": "v",
-  "meaning": "be hungry; hunger",
+  "pos": "adj",
+  "meaning": "hungry (the noun \"hunger\" is <i>hunga</i> too)",
   "etym": "En <i>hunger</i>, De <i>Hunger</i>, Nl <i>honger</i>, Sv <i>hunger</i>",
   "section": "More food & cooking",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "dorusu",
-  "pos": "v",
-  "meaning": "be thirsty; thirst",
+  "pos": "adj",
+  "meaning": "thirsty (the noun \"thirst\" is <i>dorusu</i> too)",
   "etym": "De <i>Durst</i>, Nl <i>dorst</i>, Sv <i>törst</i>, En <i>thirst</i>",
   "section": "More food & cooking",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "kunifu",
@@ -5837,21 +5837,21 @@
  },
  {
   "word": "nate",
-  "pos": "v",
-  "meaning": "be wet",
+  "pos": "adj",
+  "meaning": "wet",
   "etym": "Nl <i>nat</i>, De <i>nass</i>, Sv <i>våt</i> (Dutch/German root)",
   "section": "More body & health",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "toroke",
-  "pos": "v",
-  "meaning": "be dry",
+  "pos": "adj",
+  "meaning": "dry",
   "etym": "De <i>trocken</i>, Nl <i>droog</i>, Sv <i>torr</i>, En <i>dry</i>",
   "section": "More body & health",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "burefu",
@@ -7358,102 +7358,102 @@
  },
  {
   "word": "susa",
-  "pos": "v",
-  "meaning": "be sweet",
+  "pos": "adj",
+  "meaning": "sweet",
   "etym": "De <i>süß</i>, Nl <i>zoet</i>, Sv <i>söt</i>, En <i>sweet</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "saure",
-  "pos": "v",
-  "meaning": "be sour",
+  "pos": "adj",
+  "meaning": "sour",
   "etym": "De <i>sauer</i>, Nl <i>zuur</i>, Sv <i>sur</i>, En <i>sour</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "bitere",
-  "pos": "v",
-  "meaning": "be bitter",
+  "pos": "adj",
+  "meaning": "bitter",
   "etym": "En/De/Nl/Sv <i>bitter</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "tife",
-  "pos": "v",
-  "meaning": "be deep",
+  "pos": "adj",
+  "meaning": "deep",
   "etym": "De <i>tief</i>, Nl <i>diep</i>, Sv <i>djup</i>, En <i>deep</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "buraite",
-  "pos": "v",
-  "meaning": "be wide, be broad",
+  "pos": "adj",
+  "meaning": "wide, broad",
   "etym": "De <i>breit</i>, Nl <i>breed</i>, Sv <i>bred</i>, En <i>broad</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "enge",
-  "pos": "v",
-  "meaning": "be narrow, be tight",
+  "pos": "adj",
+  "meaning": "narrow, tight",
   "etym": "De <i>eng</i>, Nl <i>eng</i> (scary), Ru <i>uzkiy</i> (same root), La <i>angustus</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "rihuti",
-  "pos": "v",
-  "meaning": "be right, be correct",
+  "pos": "adj",
+  "meaning": "right, correct",
   "etym": "De <i>richtig</i>, Sv <i>riktig</i>, Nl <i>recht</i>, En <i>right</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "faruse",
-  "pos": "v",
-  "meaning": "be false, be wrong",
+  "pos": "adj",
+  "meaning": "false, wrong",
   "etym": "De <i>falsch</i>, Nl <i>vals</i>, Sv <i>falsk</i>, En <i>false</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "kuroku",
-  "pos": "v",
-  "meaning": "be clever, be smart",
+  "pos": "adj",
+  "meaning": "clever, smart",
   "etym": "Nl <i>klok</i> (old), Sv/No <i>klok</i>, De <i>klug</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "dumu",
-  "pos": "v",
-  "meaning": "be stupid, be silly",
+  "pos": "adj",
+  "meaning": "stupid, silly",
   "etym": "De <i>dumm</i>, Nl <i>dom</i>, Sv <i>dum</i>, En <i>dumb</i>",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "miri",
-  "pos": "v",
-  "meaning": "be kind, be nice, be dear",
+  "pos": "adj",
+  "meaning": "kind, nice, dear",
   "etym": "Ru <i>milyy</i>, Pl <i>miły</i>, Cs <i>milý</i>, Uk <i>mylyy</i>, Sr <i>mio</i> (a Slavic word, all branches)",
-  "section": "Describing verbs",
+  "section": "More qualities",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "sutorase",
@@ -8546,12 +8546,12 @@
  },
  {
   "word": "sutaune",
-  "pos": "v",
-  "meaning": "be amazed, marvel",
+  "pos": "adj",
+  "meaning": "amazed",
   "etym": "De <i>staunen</i>, Nl <i>verstomd</i> (dumbstruck)",
   "section": "More of everything",
   "related": [],
-  "posName": "verb"
+  "posName": "adjective"
  },
  {
   "word": "sutoren",

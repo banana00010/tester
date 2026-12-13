@@ -878,11 +878,6 @@ function verbPhrase(st, tense, neg, person, needAux) {
   return [aux, v, extra];
 }
 function finite(v, tense, neg, s3, needAux) {
-  if (/^be /.test(v)) {             // describing verbs: nate "be wet"
-    let b = tense === 'fut' ? 'will be' : tense === 'past' ? (s3 ? 'was' : 'were') : (s3 ? 'is' : 'are');
-    if (neg) b = tense === 'fut' ? 'will not be' : b + ' not';
-    return ['', b + ' ' + v.slice(3)];
-  }
   if (tense === 'fut') return [neg ? 'will not' : 'will', v];
   if (needAux || neg) {
     const aux = tense === 'past' ? 'did' : s3 ? 'does' : 'do';
@@ -895,7 +890,6 @@ function vbase(a) {
   const e = a.entries.find(x => x.p === 'v') || a.entries[0];
   if (!e) return a.w;
   const s = senses(e.m)[0];
-  if (/^be /.test(e.m.trim()) && !/^be able/.test(e.m.trim())) return 'be ' + s;   // describing verbs
   return { 'be able': 'can' }[s] || s;
 }
 

@@ -193,18 +193,9 @@ The prefixes do this only in the description slot, at the end of the sentence. B
 ### 6.1 Rules
 
 1. Adjectives never inflect. Invariable.
-2. There are exactly **60 adjective roots** (see lexicon §8), and the class is now full. Anything else is a describing verb (§6.2), or ADJ + **verude** = become ADJ: *guroto verude* — become big.
+2. Adjectives are an open class: the core ones are in lexicon §8, more are in Part 2 (§25), and new ones can be added. ADJ + **verude** = become ADJ: *guroto verude* — become big.
 3. Multiple adjectives: opinion → size → color → material (mnemonic **OSSCM**): *kato kuti suvato* — cute black cat.
 4. Particles attach after the **last element of the NP**, i.e. after the adjective: **Fisu obu kato suvato su zoeda.** — The black cat ate the fish. (NP = *kato suvato*; the particle trails the adjective; the verb is *zo- + eda → zoeda*.)
-
-### 6.2 Describing verbs
-
-Since the adjective class is full (60 roots), newer qualities are **describing verbs** that mean "be X": *nate* be wet, *toroke* be dry, *tife* be deep, *susa* be sweet, *kuroku* be clever (lexicon Part 2, §25). They sit at the end of the sentence like any verb and take the same prefixes:
-
-- **Kato su nate.** — The cat is wet.
-- **Kato su nyuzonate.** — The cat was not wet.
-
-Before a noun, use a relative clause: **nate dato kato** — the wet cat (the cat that is wet).
 
 ## 7. Prepositions (preposed adpositions)
 

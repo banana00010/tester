@@ -29,7 +29,7 @@ Ringa is meant to be small. Before coining, try to build the meaning from words 
 
 If a clear phrase does the job, offer it as option 0 next to your coined words, and say which one you recommend.
 
-**Adjectives are a closed class** (§8 of the lexicon: all 60 slots are taken since 2026-12-12). Do not suggest a new adjective. Make a quality a describing verb ("be X", like *nate* be wet; 02-grammar §6.2), a noun, or a phrase.
+**Adjectives are an open class.** Suggest a new adjective whenever the meaning is a quality (*nate* wet, *tife* deep). There is no cap.
 
 ## 2. Hard rules for the sound of a word
 
