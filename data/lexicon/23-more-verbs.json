@@ -91,7 +91,7 @@
         {"word": "reize", "pos": "v", "meaning": "travel; a journey", "etymology": {"de": "reisen/Reise", "nl": "reizen", "sv": "resa"}},
         {"word": "baisu", "pos": "v", "meaning": "bite", "etymology": {"de": "beißen", "nl": "bijten", "sv": "bita", "en": "bite"}},
         {"word": "rotare", "pos": "v", "meaning": "spin, rotate", "etymology": {"la": "rotare \"to turn (a wheel)\"", "en": "rotate", "de": "rotieren", "nl": "roteren", "sv": "rotera", "es": "rotar", "it": "ruotare", "fr": "rotation", "ru": "rotatsiya (ротация)", "comment": "the root of *rotate* / *rotation*"}},
-        {"word": "erupusu", "pos": "v", "meaning": "erupt; eruption", "etymology": {"la": "erumpere \"break out\"", "en": "eruption", "de": "Eruption", "nl": "eruptie", "sv": "eruption", "ru": "eruptsiya (эрупция)", "pl": "erupcja", "es": "erupción", "it": "eruzione", "fr": "éruption", "comment": "the verb also stands as the noun *eruption*"}}
+        {"word": "eruputo", "pos": "v", "meaning": "erupt; eruption", "etymology": {"la": "erumpere \"break out\", past participle eruptus", "en": "eruption", "de": "Eruption", "nl": "eruptie", "sv": "eruption", "ru": "eruptsiya (эрупция)", "pl": "erupcja", "es": "erupción", "it": "eruzione", "fr": "éruption", "comment": "from *erupt* / La *eruptus*; the verb also stands as the noun *eruption*"}}
       ]
     }
   ]
