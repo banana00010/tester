@@ -24,7 +24,7 @@
         {"word": "woru", "pos": "n", "meaning": "wolf", "etymology": {"en": "wolf", "de": "wolf", "nl": "wolf", "da": "ulv", "no": "ulv", "sla": "volk"}},
         {"word": "rion", "pos": "n", "meaning": "lion", "etymology": {"fr": "lion", "en": "lion", "it": "leone", "comment": "l→r"}},
         {"word": "tiga", "pos": "n", "meaning": "tiger", "etymology": {"es": "tigre", "fr": "tigre"}},
-        {"word": "hipo", "pos": "n", "meaning": "hippopotamus", "etymology": {"comment": "*hippopotamo*, truncated (from *hippopotamus*; the old entry gave no language)"}},
+        {"word": "hipo", "pos": "n", "meaning": "hippopotamus", "etymology": {"grc": "hippopotamos \"river horse\"", "la": "hippopotamus", "en": "hippopotamus, hippo", "fr": "hippopotame", "es": "hipopótamo", "it": "ippopotamo", "ru": "gippopotam", "pl": "hipopotam", "comment": "truncated to its first two syllables, like En *hippo*"}},
         {"word": "kanga", "pos": "n", "meaning": "kangaroo", "etymology": {"en": "kangaroo", "comment": "truncated"}},
         {"word": "zebura", "pos": "n", "meaning": "zebra", "etymology": {"comment": "international *zebra*"}},
         {"word": "panda", "pos": "n", "meaning": "panda", "etymology": {"comment": "international *panda*"}},

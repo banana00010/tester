@@ -52,6 +52,7 @@
     "osx": {"name": "Old Saxon"},
     "non": {"name": "Old Norse"},
     "orv": {"name": "Old Russian"},
-    "sa": {"name": "Sanskrit"}
+    "sa": {"name": "Sanskrit"},
+    "ro": {"name": "Romanian", "abbr": "Ro"}
   }
 }
