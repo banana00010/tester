@@ -2,6 +2,7 @@
 # tools/build_site.py
 docs/data/lexicon.json
 docs/data/lexicon.js
+docs/data/rules.js
 docs/assets/Shibo-Regular.woff2
 docs/assets/Shibo-Sans.woff2
 docs/assets/ShiboLatin-Regular.woff2

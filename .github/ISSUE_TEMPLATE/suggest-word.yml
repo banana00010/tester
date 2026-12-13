@@ -1,0 +1,65 @@
+# Word suggestions. The "Suggest a word" page (docs/suggest.html) opens this form with
+# every field filled in through query parameters named after the field ids below, so
+# keep the ids in step with that page if you rename one.
+name: Suggest a word
+description: Propose a new Ringa word, with where it comes from.
+title: "Word: "
+labels: ["word suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping Ringa grow! The easiest way to fill this in is the [Suggest a word](https://pastelrbx.github.io/tester/suggest.html) page, which checks the word against the sound rules and the dictionary first.
+        Every Ringa word needs an etymology: the real words in other languages it is built from.
+  - type: input
+    id: word
+    attributes:
+      label: Ringa word
+      description: Lowercase, spelled with Ringa letters (for example *kato*).
+      placeholder: kato
+    validations:
+      required: true
+  - type: input
+    id: meaning
+    attributes:
+      label: English meaning
+      description: One or more senses, separated by commas.
+      placeholder: cat
+    validations:
+      required: true
+  - type: input
+    id: pos
+    attributes:
+      label: Part of speech
+      description: "n, v, adj, adv, num, pron, prep, conj, part, interj, ... (see data/schema/lexicon-section.schema.json)"
+      placeholder: n
+    validations:
+      required: true
+  - type: textarea
+    id: etymology
+    attributes:
+      label: Etymology
+      description: "One source per line, as `language code: source word`, then any comment. Codes are in data/languages.json."
+      placeholder: |
+        en: cat
+        de: Katze
+        es: gato
+        comment: same root across Europe
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Example sentence, why the word is needed, or anything else.
+  - type: textarea
+    id: checks
+    attributes:
+      label: Checks from the website
+      description: What the Suggest a word page found (sound rules, look-alike words, meanings already covered).
+  - type: textarea
+    id: entry
+    attributes:
+      label: Dictionary entry
+      description: The line to add to a file in data/lexicon/ if the word is accepted.
+      render: json

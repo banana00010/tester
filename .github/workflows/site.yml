@@ -56,6 +56,9 @@ jobs:
       - name: Build dictionary data and fonts
         run: python3 tools/build_site.py
 
+      - name: Test the Suggest a word checks against check_ringa.py
+        run: node tools/test_suggest.js
+
       - name: Build the translator page
         run: python3 tools/build_translator.py
 
