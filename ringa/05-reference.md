@@ -44,7 +44,7 @@ No gaps. No /l/ (l→r is the loan filter). Syllable = (C)V(n); a bare consonant
 | obu | object (from *object*) | apo obu eda |
 | tema | topic (from *theme/tema*) | apo tema ... |
 | de | of (*de*) | noma de kato — the cat's name |
-| go | to/toward (*go*) | hausu go va |
+| na | to/toward (Ru *na*, Nl *naar*, De *nach*) | hausu na va |
 | bi | at/with (*by*) | foruka bi eda — eat with a fork |
 | kue | question (*question*) | komen kue? |
 | anka | also (*ankaŭ*) | mi anka |
@@ -73,7 +73,7 @@ Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vow
 
 ## The 37 power words (survival kit)
 
-**peson** person · **kindu** child · **furen** friend · **mesutoro** teacher · **dokuta** doctor · **hausu** house · **kafe** coffee · **cha** tea · **vata** water · **pan** bread · **rizu** rice · **koke** cook · **eda** eat · **dirinka** drink · **mone** money · **kave** key · **buku** book · **takusi** taxi · **hotere** hotel · **ruta** road · **weruto** world · **veda** see · **hore** hear · **taruku** speak · **va** go · **komen** come · **maka** do · **esuta** exist · **kapi** understand · **kena** know · **herupu** help · **ya** yes · **nei** no · **mi su nyukapi** I don't understand · **hu/wato/wea/wen** who/what/where/when · **gusuta** delicious · **po** please
+**peson** person · **kindu** child · **furen** friend · **mesutoro** teacher · **dokuta** doctor · **hausu** house · **kafe** coffee · **cha** tea · **vata** water · **pan** bread · **rizu** rice · **koke** cook · **eda** eat · **dirinka** drink · **mone** money · **kave** key · **buku** book · **takusi** taxi · **hotere** hotel · **ruta** road · **weruto** world · **veda** see · **hore** hear · **tara** speak · **va** go · **komen** come · **maka** do · **esuta** exist · **kapi** understand · **kena** know · **herupu** help · **ya** yes · **nei** no · **mi su nyukapi** I don't understand · **wi/wato/wara/wen** who/what/where/when · **gusuta** delicious · **po** please
 
 ## Courtesy phrases
 
@@ -85,17 +85,17 @@ Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vow
 | Aben gudo! | Good evening! |
 | Nota gudo! | Good night! |
 | Gurashi! | Thanks! (gracias, grid-adapted) |
-| Sori! | Sorry / excuse me! (sorry) |
+| Padon! | Sorry / excuse me! (sorry) |
 | Ya / Nei | Yes / no (*ja / nein, nee, nei*) |
 | Furaga po. | Please (I ask politely) |
 | Venta! | Wait! (Swedish *vänta*, Norwegian *vente*) |
 | Herupu po! | Help, please! |
-| Tumoro ya! | See you tomorrow! (lit. "tomorrow, right?") |
+| Imogen ya! | See you tomorrow! (lit. "tomorrow, right?") |
 | Verukon po! | Welcome! (*willkommen / welkom / välkommen*) |
 | Vau! | Wow! |
 
 ## Reading drill (everything in one paragraph)
 
-> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Tumoro anka, kafe go mi su zikomen. Gurashi, chao!**
+> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Imogen anka, kafe na mi su zikomen. Gurashi, chao!**
 
 *"Yesterday at the cafe I ate pizza and my friend drank tea. Tasty, right? Today the cats are at home. The black cat that ate the fish yesterday is crying, right? This is my friend's book. The black cat sleeps under the chair. Wait! Tomorrow too, I'll come to the cafe. Thanks — bye!"*

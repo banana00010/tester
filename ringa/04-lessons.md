@@ -10,7 +10,7 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 
 **Drill (say aloud):** ka ki ku ke ko · si ti tu zi (all four exist!) · fu hu (they're different!) · shi chi tsu ji · wi we wu · nya nyu nyo.
 
-**Exercise 1.** Read aloud: *takusi, ringa, runa, muzika, avion, sori.*
+**Exercise 1.** Read aloud: *takusi, ringa, runa, muzika, avion, padon.*
 
 **Exercise 2.** Run these through the Ringa filter (l→r, bust clusters, ≤4 morae): *gracias, teléfono, música, hotel, star.*
 
@@ -65,13 +65,13 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 
 **Learn:** NOUN + ADJ. With several adjectives: opinion → size → color → material (OSSCM). The particle attaches after the whole phrase.
 
-- *kato suvato* — black cat · *hausu guroto* — a big house · *kato kuti suvato* — a cute black cat
+- *kato suvato* — black cat · *hausu guroto* — a big house · *kato sote suvato* — a cute black cat
 - **Fisu obu kato suvato su zoeda.** — The black cat ate the fish.
 
 **Exercise 7.** Translate:
 1. big dog
 2. the red apple (as object of "I eat...")
-3. The cute baby sleeps. (baby = *babu*)
+3. The cute baby sleeps. (baby = *bebe*)
 
 ## Lesson 7 — Plural ju- and Genitive de
 
@@ -101,13 +101,13 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 
 **Learn:**
 - **kue** clause-final = yes/no question.
-- Wh-words sit where their answer would: *hu* who, *wea* where, *wato* what, *wen* when, *wa* why, *hau* how.
+- Wh-words sit where their answer would: *wi* who, *wara* where, *wato* what, *wen* when, *wa* why, *hu* how.
 - **anka** also: *mi anka* — me too. **e** and/with: *mama e papa*. **ya** "right?": *Gusuta ya?* — Tasty, right?
 - **po** politeness: *Gusuta po ya?* — Tasty, right? (polite)
 
 **Exercise 10.** Translate:
 1. Who drinks tea?
-2. Are you (*tu*) coming tomorrow? (come = *komen*, tomorrow = *tumoro*)
+2. Are you (*tu*) coming tomorrow? (come = *komen*, tomorrow = *imogen*)
 3. Me too!
 4. You'll come tomorrow, right?
 
@@ -115,7 +115,7 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 
 **Learn:**
 - Relative: **[clause] dato NOUN** — the clause comes before the noun, **dato** attaches it (the same word as "that", just like English), the gap is left empty, and the clause keeps OSV: **Gesuta fisu obu zoeda dato kato su pura.** — The cat that ate the fish yesterday is crying.
-- Comparison: **pusu ... dan**: *Dito su pusu dure dan dato.* — This is more expensive than that. **masima**: *masima dure* — most expensive. **samu**: *Dito su samu dato.* — same as.
+- Comparison: **mera ... dan**: *Dito su mera dure dan dato.* — This is more expensive than that. **masima**: *masima dure* — most expensive. **samu**: *Dito su samu dato.* — same as.
 - **po** polite: *Dito su takusi po.* — This is a taxi (polite). Copula otherwise: none. *Dito su kato.* — This is a cat.
 
 **Exercise 11.** Translate:
@@ -140,20 +140,20 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 
 **6.** 1. **Kafe obu mi su nyuzodirinka.** (nyu- + zo- + dirinka) 2. **Kato su nyuzikomen.** (nyu- + zi- + komen)
 
-**7.** 1. *hundo guroto* 2. **Apo roto obu mi su eda.** — I eat the red apple. 3. **Babu kuti su doma.**
+**7.** 1. *hundo guroto* 2. **Apo roto obu mi su eda.** — I eat the red apple. 3. **Bebe sote su doma.**
 
 **8.** 1. *noma de jufuren* (plural optional: *noma de furen*) 2. **Jufogu obu jukato su zoveda.** (pl. cats saw pl. birds)
 
-**9.** 1. **In-hausu tema, babu su doma.** 2. **Posu nota, soru su radia.**
+**9.** 1. **In-hausu tema, bebe su doma.** 2. **Posu nota, soru su radia.**
 
-**10.** 1. **Cha obu hu su dirinka kue?** 2. **Tu su tumoro zikomen kue?** 3. **Mi anka!** 4. **Tu su tumoro zikomen ya?**
+**10.** 1. **Cha obu wi su dirinka kue?** 2. **Tu su imogen zikomen kue?** 3. **Mi anka!** 4. **Tu su imogen zikomen ya?**
 
-**11.** 1. **Dito su mi su zoveda dato kato.** — This is the cat that I saw. (clause *mi su (gap) zoveda* + *dato kato*) 2. **Kafe su pusu dure dan vata.** 3. **Takusi su masima dure.** 4. **Dito su cha po.**
+**11.** 1. **Dito su mi su zoveda dato kato.** — This is the cat that I saw. (clause *mi su (gap) zoveda* + *dato kato*) 2. **Kafe su mera dure dan vata.** 3. **Takusi su masima dure.** 4. **Dito su cha po.**
 
 ---
 
 ## Graduation text (read it — you know all of it)
 
-> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Tumoro anka, kafe go mi su zikomen. Gurashi, chao!**
+> **Gesuta tema, in-kafe, piza obu mi su zoeda e cha obu furen su zodirinka. Gusuta po ya! Hoite tema, in-hausu, jukato su esuta. Gesuta fisu obu zoeda dato kato suvato su pura ya? Dito su buku de furen. Kato suvato su subu sutoru doma. Venta! Imogen anka, kafe na mi su zikomen. Gurashi, chao!**
 
 *Translation: "Yesterday at the cafe I ate pizza and my friend drank tea. Tasty, right? Today the cats are at home. The black cat that ate the fish yesterday is crying, right? This is my friend's book. The black cat sleeps under the chair. Wait! Tomorrow too, I'll come to the cafe. Thanks — bye!"*
