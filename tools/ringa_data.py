@@ -177,6 +177,16 @@ class Lexicon:
         return sum(1 for w in self.by_word if '-' not in w)
 
 
+def section_label(sec):
+    """How a section is named as a word category on the Suggest page and in the issue form."""
+    return f'{sec["title"]} (§{sec["number"]})'
+
+
+def categories():
+    """Sections a new word can go into (those that list words), as {label: section}."""
+    return {section_label(s): s for s in lexicon().sections if any('entries' in b for b in s['blocks'])}
+
+
 _LEX = None
 
 

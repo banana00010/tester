@@ -6,6 +6,7 @@ Usage: python3 tools/build_all.py        (pip install jsonschema markdown)
   1. tools/format_data.py --check   data/ is in house JSON style
   2. tools/validate_data.py         every data file matches its JSON Schema
   3. tools/check_ringa.py           phonology, etymology, gender and example checks
+     tools/add_suggestion.py --template --check   issue form categories match the sections
   4. tools/build_docs.py            docs/ringa/*.md and *.html (the reference)
   5. tools/build_site.py            docs/data/lexicon.{json,js} and the fonts
   6. tools/build_translator.py      docs/translator.html
@@ -15,7 +16,8 @@ Stops at the first failure. Then preview with: cd docs && python3 -m http.server
 import os, shutil, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEPS = [['format_data.py', '--check'], ['validate_data.py'], ['check_ringa.py'], ['build_docs.py'],
+STEPS = [['format_data.py', '--check'], ['validate_data.py'], ['check_ringa.py'],
+         ['add_suggestion.py', '--template', '--check'], ['build_docs.py'],
          ['build_site.py'], ['build_translator.py']]
 
 
