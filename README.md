@@ -3,6 +3,16 @@ this is my fun attempt at vibecoding a language lol
 
 ## Website
 
-The Ringa website lives in [`docs/`](docs/) as plain static HTML (home, dictionary, lessons, Shibo script, texts). To publish it, turn on GitHub Pages with **Deploy from a branch → main → /docs**. To preview locally: `cd docs && python3 -m http.server`.
+The Ringa website lives in [`docs/`](docs/) as plain static HTML (home, dictionary, lessons, Shibo script, texts, translator). It is published by GitHub Actions ([`.github/workflows/site.yml`](.github/workflows/site.yml)): every push to `main` checks the language, builds the generated files, tests the translator and deploys `docs/` to GitHub Pages. Pull requests run the same checks without deploying. GitHub Pages must be set to **Settings → Pages → Source: GitHub Actions**.
 
-After editing `ringa/03-lexicon.md` or `ringa/02-grammar.md`, run `python3 tools/check_ringa.py` and then `python3 tools/build_site.py` to refresh the dictionary data and font in `docs/`.
+Some files in `docs/` are built, not written by hand, and are not kept in git: `docs/translator.html`, `docs/data/lexicon.json`, `docs/data/lexicon.js` and the Shibo fonts in `docs/assets/`. To preview the site locally, build them first:
+
+```sh
+python3 tools/check_ringa.py
+python3 tools/build_site.py
+python3 tools/build_translator.py
+node tools/test_translator.js
+cd docs && python3 -m http.server
+```
+
+After editing `ringa/03-lexicon.md` or `ringa/02-grammar.md` there is nothing to commit besides the Markdown: the site rebuilds on deploy.

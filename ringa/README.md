@@ -28,7 +28,7 @@
 | `tools/render_shibo_text.py` | Converts romanized Ringa to Shibo text (Unicode) or a picture, and back |
 | `tools/check_ringa.py` | Checks the whole dictionary and docs; `--candidate WORD ...` checks proposed new words |
 | [`../prompts/ringa-word-suggester.md`](../prompts/ringa-word-suggester.md) | Agent prompt that suggests new Ringa words by the rules and checks them for clashes |
-| [../docs/translator.html](../docs/translator.html) | English ↔ Ringa translator with word-by-word breakdown and Shibo output. Rebuild with `python3 tools/build_translator.py` after any lexicon edit; test with `node tools/test_translator.js` |
+| [../docs/translator.html](../docs/translator.html) | English ↔ Ringa translator with word-by-word breakdown and Shibo output. Built on deploy by GitHub Actions (not kept in git); to preview locally run `python3 tools/build_translator.py`, test with `node tools/test_translator.js` |
 
 ## The script
 
