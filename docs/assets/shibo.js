@@ -64,5 +64,21 @@
     return s;
   }
 
-  root.Shibo = { V, C, BASE, SIGN, PLACE, cp, ch, syllabify, units, convert };
+  /* Romanized Ringa -> Shibo LETTERS (U+EEC0 + position in a-z, U+EEDA = apostrophe).
+     The spelling is kept letter for letter; the Shibo font's ligatures draw it as syllables.
+     Unknown bits are dropped, like convert(). */
+  const LETTERS = 0xEEC0, SEP = 0xEEDA;
+  function toLetters(text) {
+    let s = '';
+    for (const t of text.match(/[A-Za-z']+|[.,?!]|\s+|./g) || []) {
+      if (/^[A-Za-z']/.test(t)) {
+        try { syllabify(t); } catch (e) { continue; }
+        for (const c of t.toLowerCase()) s += ch(c === "'" ? SEP : LETTERS + c.charCodeAt(0) - 97);
+      } else if (SIGN[t] && t !== 'n') s += ch(SIGN[t]);
+      else if (/^\s+$/.test(t)) s += t;
+    }
+    return s;
+  }
+
+  root.Shibo = { V, C, BASE, SIGN, PLACE, LETTERS, SEP, cp, ch, syllabify, units, convert, toLetters };
 })(window);
