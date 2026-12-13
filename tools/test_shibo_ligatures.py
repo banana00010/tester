@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the Shibo ligature fonts against the converter in tools/shibo.py.
 
-    pip install uharfbuzz fonttools
+    pip install uharfbuzz fonttools shapely
     python3 tools/test_shibo_ligatures.py
 
 For every dictionary word, every example sentence and a list of tricky spellings it

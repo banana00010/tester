@@ -39,7 +39,7 @@ jobs:
 
       - name: Test the Shibo ligature fonts
         run: |
-          pip install fonttools uharfbuzz
+          pip install fonttools uharfbuzz shapely
           python3 tools/test_shibo_ligatures.py
 
       - name: Build dictionary data and fonts
