@@ -21,11 +21,43 @@
   header.innerHTML = `<div class="wrap">
     <a class="brand" href="index.html" aria-label="Ringa home"><span class="stamp sh" aria-hidden="true">${stamp}</span>Ringa</a>
     <nav class="nav" id="nav" aria-label="Main">${PAGES.map(([h, t]) =>
-      `<a href="${h}"${h === here ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
+      `<a href="${h}"${h === here ? ' aria-current="page"' : ''}><span>${t}</span></a>`).join('')}</nav>
+    <div class="tools">
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span class="bars" aria-hidden="true"></span></button>
     <button class="fontbtn" id="shibofont" aria-pressed="false" aria-label="Switch Shibo script between regular and sans">Shibo: Regular</button>
     <button class="iconbtn" id="theme" aria-label="Switch light or dark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
+    </div>
   </div>`;
   document.body.prepend(header);
+
+  /* Pick the header layout that fits: one row, nav on a second row (.stack),
+     or nav behind a Menu button (.compact). Measured, so it holds at any zoom,
+     font or window size, and when pages are added to the nav. */
+  const nav = header.querySelector('.nav'), menuBtn = header.querySelector('#menu'), tools = header.querySelector('.tools');
+  const navFits = () => nav.scrollWidth <= nav.clientWidth + 1;
+  const fitHeader = () => {
+    header.classList.remove('stack', 'compact', 'tight');
+    if (navFits()) return;
+    header.classList.add('stack');
+    if (navFits()) return;
+    header.classList.remove('stack');
+    header.classList.add('compact');
+    // very narrow phones: drop the "Shibo:" prefix so brand and buttons stay on one line
+    const top = el => el.getBoundingClientRect().top;
+    if (top(tools) > top(header.querySelector('.brand')) + 20) header.classList.add('tight');
+  };
+  const setMenu = open => {
+    header.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+  };
+  menuBtn.onclick = () => setMenu(!header.classList.contains('open'));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && header.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+  fitHeader();
+  let fitQueued = 0;
+  addEventListener('resize', () => { cancelAnimationFrame(fitQueued); fitQueued = requestAnimationFrame(fitHeader); });
+  if (document.fonts) document.fonts.ready.then(fitHeader);
 
   const foot = document.createElement('footer');
   foot.className = 'foot';
@@ -51,13 +83,15 @@
   const syncFontBtn = () => {
     const sans = root.dataset.shiboFont === 'sans';
     fontBtn.setAttribute('aria-pressed', sans);
-    fontBtn.textContent = 'Shibo: ' + (sans ? 'Sans' : 'Regular');
+    fontBtn.innerHTML = '<span class="pre">Shibo: </span>' + (sans ? 'Sans' : 'Regular');
+    fontBtn.title = 'Shibo script style';
   };
   syncFontBtn();
   fontBtn.onclick = () => {
     root.dataset.shiboFont = root.dataset.shiboFont === 'sans' ? 'regular' : 'sans';
     localStorage.setItem('ringa-shibo-font', root.dataset.shiboFont);
     syncFontBtn();
+    fitHeader();
   };
 
   /* <span data-shibo="Pan obu kindu su eda!"></span> -> Shibo text */

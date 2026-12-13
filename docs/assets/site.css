@@ -41,7 +41,7 @@ a:hover{text-decoration-color:var(--marker);text-decoration-thickness:5px;text-u
 :focus-visible{outline:3px solid var(--pen);outline-offset:2px}
 img{max-width:100%}
 .sh{font-family:var(--shibo);font-feature-settings:normal;font-style:normal;font-weight:400;letter-spacing:.02em}
-.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,18px)}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:clamp(18px,5vw,72px)}
 .narrow{max-width:800px}
 .muted{color:var(--muted)}
 .eyebrow{font:500 15px/1.3 var(--text);color:var(--muted);margin:0 0 8px}
@@ -55,29 +55,52 @@ b.r,.r{color:var(--red)}
 .hl{background:linear-gradient(to bottom,light-dark(transparent,var(--marker)) 52%,var(--marker) 52% 90%,light-dark(transparent,var(--marker)) 90%);padding-inline:2px;color:light-dark(var(--ink),var(--on-marker))}
 
 /* ---------- header ---------- */
-.top{border-bottom:2px solid var(--ink)}
-.top .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:28px/1 var(--display);margin-right:auto}
+.top{border-bottom:2px solid var(--ink);position:relative;z-index:5}
+/* site.js measures the header and sets one of three layouts: one row (default),
+   .stack (nav on its own row) or .compact (nav behind a Menu button). */
+.top .wrap{display:flex;align-items:center;gap:0 20px;min-height:68px}
+.top.stack .wrap,.top.compact .wrap{flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:28px/1 var(--display);margin-right:auto;flex:none}
 .brand:hover{color:var(--ink);text-decoration:none}
 .brand .stamp{font:30px/1 var(--shibo);color:var(--pen);transform:translateY(-2px)}
-.nav{display:flex;gap:4px;align-items:center}
-.nav a{color:var(--ink);text-decoration:none;font:500 15.5px/1 var(--text);padding:10px 10px;white-space:nowrap;position:relative}
-.nav a::after{content:"";position:absolute;left:8px;right:8px;bottom:3px;height:5px;background:var(--marker);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
-.nav a{z-index:0;isolation:isolate;flex:none}
+.nav{display:flex;gap:2px;align-items:center;min-width:0;overflow:hidden;padding:6px;margin:-6px}
+.nav a{color:var(--ink);text-decoration:none;font:500 15.5px/1 var(--text);padding:10px 9px;white-space:nowrap;position:relative;z-index:0;isolation:isolate;flex:none}
+.nav a::after{content:"";position:absolute;left:7px;right:7px;bottom:3px;height:5px;background:var(--marker);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
 .nav a:hover::after,.nav a[aria-current=page]::after{transform:scaleX(1)}
 .nav a[aria-current=page]{font-weight:700}
+.tools{display:flex;gap:10px;align-items:center;flex:none}
 .iconbtn{border:1.5px solid var(--line);background:transparent;color:var(--ink);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;cursor:pointer;flex:none}
 .iconbtn:hover{border-color:var(--ink)}
 .fontbtn{border:1.5px solid var(--line);background:transparent;color:var(--ink);font:700 13px/1 var(--text);padding:0 12px;height:38px;border-radius:999px;cursor:pointer;flex:none;white-space:nowrap}
 .fontbtn:hover{border-color:var(--ink)}
 .fontbtn[aria-pressed=true]{background:var(--marker);border-color:var(--ink);color:var(--on-marker)}
-.menu{display:none}
-@media (max-width:860px){
-  .top .wrap{flex-wrap:wrap;gap:0 12px;padding-top:10px}
-  .nav{order:3;flex-basis:100%;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;mask-image:linear-gradient(90deg,#000 85%,transparent)}
-  .nav a:first-child{padding-left:0}.nav a:first-child::after{left:0}
-  .nav::-webkit-scrollbar{display:none}
-}
+.menu{display:none;place-items:center;border:1.5px solid var(--line);background:transparent;color:var(--ink);width:38px;height:38px;padding:0;border-radius:50%;cursor:pointer;flex:none}
+.menu:hover{border-color:var(--ink)}
+.menu .bars{width:14px;height:10px;position:relative;border-block:2px solid currentColor;box-sizing:border-box;transition:border-color .15s}
+.menu .bars::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:currentColor;transition:transform .2s}
+.menu[aria-expanded=true]{background:var(--marker);border-color:var(--ink);color:var(--on-marker)}
+.menu[aria-expanded=true] .bars{border-color:transparent}
+.menu[aria-expanded=true] .bars::before{transform:rotate(45deg);box-shadow:0 0 0 0 currentColor}
+.menu[aria-expanded=true] .bars::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:currentColor;transform:rotate(-45deg)}
+
+/* two rows: brand + buttons on top, the whole nav underneath */
+.top.stack .wrap{gap:0 12px;padding-top:12px}
+.top.stack .nav{order:3;flex-basis:100%;margin:6px 0 0;padding:4px 0 4px;border-top:1px dashed var(--line)}
+.top.stack .nav a:first-child{padding-left:0}.top.stack .nav a:first-child::after{left:0}
+
+/* phones: a Menu button opens the nav as a ruled list, like notebook lines */
+.top.compact .wrap{gap:0 8px}
+.top.compact .tools{gap:8px}
+.top.compact .menu{display:grid}
+.top.tight .fontbtn .pre{display:none}
+.top.tight .fontbtn{padding:0 10px;font-size:12px}.top.tight .brand{font-size:23px;gap:6px}.top.tight .brand .stamp{font-size:24px}.top.tight .wrap,.top.tight .tools{column-gap:6px}
+.top.compact .brand{font-size:25px;gap:8px}.top.compact .brand .stamp{font-size:26px}
+.top.compact .nav{display:none;order:3;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;margin:2px 0 14px;padding:0;overflow:visible;border-top:1.5px solid var(--ink)}
+.top.compact.open .nav{display:flex}
+.top.compact .nav a{padding:14px 2px 12px;font-size:17px;border-bottom:1px dashed var(--line)}
+.top.compact .nav a::after{display:none}
+.top.compact .nav a span{padding-bottom:4px;background:linear-gradient(var(--marker),var(--marker)) 0 100%/0 5px no-repeat;transition:background-size .25s cubic-bezier(.2,.7,.2,1)}
+.top.compact .nav a:hover span,.top.compact .nav a[aria-current=page] span{background-size:100% 5px}
 
 /* ---------- sections ---------- */
 .band{padding-block:clamp(48px,7vw,96px)}
