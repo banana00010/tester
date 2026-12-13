@@ -21,7 +21,7 @@
         {"word": "nusu", "pos": "n", "meaning": "nut", "etymology": {"de": "Nuss", "nl": "noot", "sv": "nöt", "en": "nut"}},
         {"word": "keresu", "pos": "n", "meaning": "cherry", "etymology": {"de": "Kirsche", "nl": "kers", "sv": "körsbär", "en": "cherry", "fr": "cerise"}},
         {"word": "birune", "pos": "n", "meaning": "pear", "etymology": {"de": "Birne", "nl": "peer", "sv": "päron", "en": "pear", "la": "pirum"}},
-        {"word": "meron", "pos": "n", "meaning": "melon", "etymology": {"comment": "international *melon*"}},
+        {"word": "meron", "pos": "n", "meaning": "melon; boobs (breasts; casual)", "etymology": {"comment": "international *melon*; casual sense \"breasts\" as in En *melons*, De *Melonen*, Es *melones*, It *meloni*"}},
         {"word": "mango", "pos": "n", "meaning": "mango", "etymology": {"comment": "international *mango* (Tamil *mānkāy*)"}},
         {"word": "purumu", "pos": "n", "meaning": "plum", "etymology": {"en": "plum", "de": "Pflaume", "nl": "pruim", "sv": "plommon"}},
         {"word": "bereza", "pos": "n", "meaning": "birch", "etymology": {"de": "Birke", "nl": "berk", "sv": "björk", "ru": "beryoza", "en": "birch"}},

@@ -7,7 +7,7 @@
   "blocks": [
     {
       "entries": [
-        {"word": "kato", "pos": "n", "meaning": "cat", "etymology": {"es": "gato", "pt": "gato", "it": "gatto", "de": "Katze", "nl": "kat", "sv": "katt", "ru": "kot", "pl": "kot", "la": "cattus"}},
+        {"word": "kato", "pos": "n", "meaning": "cat; pussy (vulva; casual, vulgar)", "etymology": {"es": "gato", "pt": "gato", "it": "gatto", "de": "Katze", "nl": "kat", "sv": "katt", "ru": "kot", "pl": "kot", "la": "cattus", "comment": "casual sense \"vulva\" as in En *pussy*, De *Muschi*, Nl *poes*, Fr *chatte*, all cat words"}},
         {"word": "hundo", "pos": "n", "meaning": "dog", "etymology": {"de": "Hund", "nl": "hond", "sv": "hund", "da": "hund", "no": "hund", "en": "hound"}},
         {"word": "fogu", "pos": "n", "meaning": "bird", "etymology": {"de": "Vogel", "nl": "vogel", "da": "fugl", "no": "fugl", "en": "fowl"}},
         {"word": "fisu", "pos": "n", "meaning": "fish", "etymology": {"en": "fish", "de": "Fisch", "nl": "vis", "sv": "fisk", "da": "fisk", "no": "fisk"}},

@@ -5,7 +5,7 @@
   "part": 2,
   "blocks": [
     {
-      "text": "Added 2026-12-13. Clinical international terms for sex and anatomy; all are neutral and not slang. Verbs can stand as nouns for the act or result (02-grammar §3.2)."
+      "text": "Added 2026-12-13. Clinical international terms for sex and anatomy; all are neutral and not slang. Verbs can stand as nouns for the act or result (02-grammar §3.2). For everyday talk, use the casual words below."
     },
     {
       "entries": [
@@ -20,6 +20,23 @@
         {"word": "kondomu", "pos": "n", "meaning": "condom", "etymology": {"en": "condom", "de": "Kondom", "nl": "condoom", "sv": "kondom", "ru": "kondom (кондом)", "pl": "kondom", "es": "condón", "comment": "international *condom*; It/Pt *preservativo* and Fr *préservatif* are the other branch"}},
         {"word": "genita", "pos": "n", "meaning": "genitals", "etymology": {"la": "genitalis \"of birth, generation\"", "en": "genitals", "de": "Genitalien", "nl": "genitaliën", "sv": "genitalier", "ru": "genitalii (гениталии)", "pl": "genitalia", "es": "genitales", "it": "genitali", "fr": "génitaux", "comment": "umbrella term"}}
       ]
+    },
+    {"heading": "Casual words"},
+    {
+      "text": "Nobody says \"I'm about to orgasm\" or \"touch my testicles\" in bed. Like most languages, Ringa gets its casual sex words by giving ordinary words a second sense: *come*, *balls*, *hot*. Each sense below follows a metaphor that several real languages share (see each word's etymology). Words marked *vulgar* are fine between partners but rude elsewhere."
+    },
+    {
+      "entries": [
+        {"see": "komen", "meaning": "come (have an orgasm; casual)"},
+        {"see": "kugeru", "meaning": "balls, nuts (testicles; casual)"},
+        {"see": "shuwantsu", "meaning": "dick, cock (penis; casual, vulgar)"},
+        {"see": "kato", "meaning": "pussy (vulva; casual, vulgar)"},
+        {"see": "meron", "meaning": "boobs (breasts; casual)"},
+        {"see": "heisu", "meaning": "hot, sexy; horny (casual)"}
+      ]
+    },
+    {
+      "text": "Phrases built from words Ringa already has:\n\n- *samen doma* \"sleep together\" = have sex, hook up, as in En *sleep together*, De *miteinander schlafen*, Fr *coucher ensemble*, Ru *spat' vmeste*. *Mi e ona su samen zodoma.* \"She and I slept together.\"\n- *kusukusu* \"kiss and kiss\" = make out, by the doubling rule for repeated action (01-phonology).\n- *tasute* \"touch\" covers feeling someone up; *Mi obu tasute!* \"Touch me.\"\n\n---"
     }
   ]
 }

@@ -29,7 +29,7 @@
         {"word": "kuta", "pos": "adj", "meaning": "short", "etymology": {"de": "kurz", "nl": "kort", "sv": "kort", "da": "kort", "la": "curtus", "it": "corto", "es": "corto", "ru": "korotkiy"}},
         {"word": "peza", "pos": "adj", "meaning": "heavy", "etymology": {"es": "pesado", "pt": "pesado", "it": "pesante"}},
         {"word": "reti", "pos": "adj", "meaning": "light, easy", "etymology": {"de": "leicht", "sv": "lätt", "da": "let", "no": "lett", "ru": "lyogkiy", "nl": "licht", "en": "light", "comment": "in German, Swedish, Danish, Norwegian and Russian one word means both \"light\" and \"easy\", so *reti* does too"}},
-        {"word": "heisu", "pos": "adj", "meaning": "hot", "etymology": {"de": "heiß", "nl": "heet", "sv": "het", "en": "hot"}},
+        {"word": "heisu", "pos": "adj", "meaning": "hot; hot, sexy; horny (casual)", "etymology": {"de": "heiß", "nl": "heet", "sv": "het", "en": "hot", "comment": "casual senses \"sexy, horny\" as in En *hot*, De *heiß*, Es *caliente*, Fr *chaud*"}},
         {"word": "korudo", "pos": "adj", "meaning": "cold", "etymology": {"en": "cold", "de": "kalt", "nl": "koud", "sv": "kall"}},
         {"word": "varumu", "pos": "adj", "meaning": "warm", "etymology": {"de": "warm", "nl": "warm", "en": "warm", "sv": "varm", "da": "varm", "no": "varm"}}
       ]

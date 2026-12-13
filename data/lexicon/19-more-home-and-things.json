@@ -16,7 +16,7 @@
         {"word": "biruto", "pos": "n", "meaning": "picture, image", "etymology": {"de": "Bild", "nl": "beeld", "sv": "bild"}},
         {"word": "foto", "pos": "n", "meaning": "photo", "etymology": {"comment": "international *photo*"}},
         {"word": "firumu", "pos": "n", "meaning": "film, movie", "etymology": {"comment": "international *film*"}},
-        {"word": "kugeru", "pos": "n", "meaning": "ball, sphere", "etymology": {"de": "Kugel", "nl": "kogel", "sv": "kula"}},
+        {"word": "kugeru", "pos": "n", "meaning": "ball, sphere; balls, nuts (testicles; casual)", "etymology": {"de": "Kugel", "nl": "kogel", "sv": "kula", "comment": "casual sense \"testicles\" as in En *balls*, Nl *ballen*, Sv *ballar*, It *palle*, Cs *koule*; De *Eier*, Es *huevos*, Ru *yaytsa* say \"eggs\" instead"}},
         {"word": "gabe", "pos": "n", "meaning": "gift, present", "etymology": {"de": "Gabe", "sv": "gåva", "nl": "gave", "en": "give", "comment": "same root as *gibu*"}},
         {"word": "hatu", "pos": "n", "meaning": "hat", "etymology": {"en": "hat", "de": "Hut", "nl": "hoed", "sv": "hatt"}},
         {"word": "manteru", "pos": "n", "meaning": "coat", "etymology": {"de": "Mantel", "nl": "mantel", "ru": "mantel'", "en": "mantle"}},

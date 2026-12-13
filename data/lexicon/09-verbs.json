@@ -12,7 +12,7 @@
         {"word": "tara", "pos": "v", "meaning": "speak, talk", "etymology": {"sv": "tala", "is": "tala", "da": "tale", "no": "tale", "nl": "taal (language)", "de": "erzählen (tell)", "en": "tale, tell"}},
         {"word": "sage", "pos": "v", "meaning": "say", "etymology": {"de": "sagen", "nl": "zeggen", "en": "say", "da": "sige"}},
         {"word": "va", "pos": "v", "meaning": "go", "etymology": {"es": "va / vas"}},
-        {"word": "komen", "pos": "v", "meaning": "come", "etymology": {"de": "kommen", "nl": "komen", "no": "komme", "da": "komme", "en": "come"}},
+        {"word": "komen", "pos": "v", "meaning": "come; come (have an orgasm; casual)", "etymology": {"de": "kommen", "nl": "komen", "no": "komme", "da": "komme", "en": "come", "comment": "casual sense \"orgasm\" as in En *come*, De *kommen*, Sv *komma*, No *komme*, Es *venirse*, It *venire*"}},
         {"word": "maka", "pos": "v", "meaning": "do, make", "etymology": {"de": "machen", "nl": "maken", "en": "make"}},
         {"word": "esuta", "pos": "v", "meaning": "exist, be (located)", "etymology": {"es": "estar, está \"be (somewhere)\"", "pt": "estar, está \"be (somewhere)\"", "ru": "est' \"there is\"", "la": "est", "de": "ist"}},
         {"word": "verude", "pos": "v", "meaning": "become", "etymology": {"de": "werden", "nl": "worden", "sv": "varda"}},

@@ -44,7 +44,7 @@
         {"word": "koara", "pos": "n", "meaning": "koala", "etymology": {"comment": "international *koala*"}},
         {"word": "fugeru", "pos": "n", "meaning": "wing", "etymology": {"de": "Flügel", "nl": "vleugel", "sv": "flygel", "comment": "from *fliegen* \"fly\""}},
         {"word": "federe", "pos": "n", "meaning": "feather", "etymology": {"de": "Feder", "nl": "veer", "sv": "fjäder", "en": "feather"}},
-        {"word": "shuwantsu", "pos": "n", "meaning": "tail", "etymology": {"de": "Schwanz", "nl": "staart", "sv": "svans"}}
+        {"word": "shuwantsu", "pos": "n", "meaning": "tail; dick, cock (penis; casual, vulgar)", "etymology": {"de": "Schwanz", "nl": "staart", "sv": "svans", "comment": "casual sense \"penis\" as in De *Schwanz*, Fr *queue*; La *penis* itself first meant \"tail\""}}
       ]
     }
   ]
