@@ -18,6 +18,7 @@
     <a class="brand" href="index.html" aria-label="Ringa home"><span class="stamp sh" aria-hidden="true">${stamp}</span>Ringa</a>
     <nav class="nav" id="nav" aria-label="Main">${PAGES.map(([h, t]) =>
       `<a href="${h}"${h === here ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
+    <button class="fontbtn" id="shibofont" aria-pressed="false" aria-label="Switch Shibo script between regular and sans">Shibo: Regular</button>
     <button class="iconbtn" id="theme" aria-label="Switch light or dark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
   </div>`;
   document.body.prepend(header);
@@ -38,6 +39,21 @@
     const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
     root.dataset.theme = dark ? 'light' : 'dark';
     localStorage.setItem('ringa-theme', root.dataset.theme);
+  };
+
+  const fontBtn = document.getElementById('shibofont');
+  const savedFont = localStorage.getItem('ringa-shibo-font');
+  if (savedFont === 'sans') root.dataset.shiboFont = 'sans';
+  const syncFontBtn = () => {
+    const sans = root.dataset.shiboFont === 'sans';
+    fontBtn.setAttribute('aria-pressed', sans);
+    fontBtn.textContent = 'Shibo: ' + (sans ? 'Sans' : 'Regular');
+  };
+  syncFontBtn();
+  fontBtn.onclick = () => {
+    root.dataset.shiboFont = root.dataset.shiboFont === 'sans' ? 'regular' : 'sans';
+    localStorage.setItem('ringa-shibo-font', root.dataset.shiboFont);
+    syncFontBtn();
   };
 
   /* <span data-shibo="Pan obu kindu su eda!"></span> -> Shibo text */
