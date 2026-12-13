@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 34,
+  "title": "Suggested words",
+  "subtitle": "from the Suggest a word page",
+  "part": 2,
+  "blocks": [
+    {
+      "text": "Words that readers proposed with the [Suggest a word](../suggest.html) page. Each one arrived as a GitHub issue, was added here by the `word-suggestion` workflow, and was accepted when its pull request was merged. A word can later move to the section it fits best."
+    }
+  ]
+}

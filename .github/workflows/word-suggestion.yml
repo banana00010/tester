@@ -1,0 +1,167 @@
+# Turns a "Suggest a word" issue into a pull request that adds the word.
+#
+# When an issue made from .github/ISSUE_TEMPLATE/suggest-word.yml is opened, edited or
+# labelled "word suggestion", this workflow takes its "Dictionary entry" JSON line,
+# appends it to data/lexicon/34-suggested-words.json (tools/add_suggestion.py), runs the
+# same checks as the site build, and opens or updates a pull request on the branch
+# word-suggestion/issue-N. The commit is authored by the person who opened the issue,
+# so they are credited, and the PR closes the issue when merged. If the issue cannot be
+# used or a check fails, it comments on the issue with the reason instead.
+#
+# No AI is involved. The issue text is untrusted: it only reaches the tools through an
+# environment variable and a file, and is never put into a shell command.
+#
+# Repository settings this needs:
+#   Settings > Actions > General > Workflow permissions:
+#     tick "Allow GitHub Actions to create and approve pull requests".
+# Optional: pull requests opened with the built-in token do not start other workflows,
+# so the "Build and deploy site" checks will not run on them by themselves. To have them
+# run, add a fine-grained token (Contents and Pull requests: read and write, this repo
+# only) as the secret SUGGESTION_PR_TOKEN; otherwise close and reopen the PR to start them.
+name: Word suggestion to pull request
+
+on:
+  issues:
+    types: [opened, edited, labeled, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: word-suggestion-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  suggest:
+    name: Add the suggested word
+    if: >-
+      github.event.issue.state == 'open' &&
+      (github.event.action != 'labeled' || github.event.label.name == 'word suggestion') &&
+      github.event.issue.pull_request == null &&
+      (contains(github.event.issue.labels.*.name, 'word suggestion') ||
+       contains(github.event.issue.body, '### Dictionary entry'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      OUT: ${{ runner.temp }}/suggestion
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install Python tools
+        run: pip install jsonschema markdown fonttools uharfbuzz shapely
+
+      - name: Label the issue
+        run: gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/labels" -f 'labels[]=word suggestion' --silent
+
+      - name: Add the word to the dictionary
+        id: add
+        continue-on-error: true
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          mkdir -p "$OUT"
+          printf '%s' "$ISSUE_BODY" > "$OUT/issue.md"
+          python3 tools/add_suggestion.py "$OUT/issue.md" --out "$OUT"
+
+      - name: Run the checks
+        id: checks
+        if: steps.add.outcome == 'success'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          {
+            python3 tools/build_all.py &&
+            python3 tools/test_shibo_ligatures.py &&
+            node tools/test_suggest.js
+          } 2>&1 | tee "$OUT/checks.log"
+
+      - name: Write the pull request text
+        id: text
+        if: steps.checks.outcome == 'success'
+        env:
+          AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          python3 - <<'PY'
+          import os
+          out, n, who = os.environ['OUT'], os.environ['ISSUE'], os.environ['AUTHOR']
+          read = lambda k: open(os.path.join(out, k), encoding='utf-8').read().strip()
+          word, meaning = read('word'), read('meaning')
+          entry = open('data/lexicon/34-suggested-words.json', encoding='utf-8').read()
+          line = next(l.strip().rstrip(',') for l in entry.splitlines() if l.strip().startswith('{"word": "%s"' % word))
+          body = f"""Adds **{word}** ({meaning}), suggested by @{who} in #{n}.
+
+          ```json
+          {line}
+          ```
+
+          The entry goes to §34 *Suggested words* (`data/lexicon/34-suggested-words.json`); move it to a better section before merging if you like. The checks from the site build passed. Merging closes the issue; the commit is credited to @{who}.
+
+          Closes #{n}
+
+          ---
+          _Opened by the `word-suggestion` workflow from issue #{n}._
+          """
+          open(os.path.join(out, 'pr.md'), 'w', encoding='utf-8').write(body + '\n')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
+              fh.write(f'title=Add word: {word} ({meaning})\n')
+          PY
+
+      - name: Open or update the pull request
+        id: pr
+        if: steps.checks.outcome == 'success'
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ secrets.SUGGESTION_PR_TOKEN || github.token }}
+          branch: word-suggestion/issue-${{ github.event.issue.number }}
+          add-paths: data/lexicon/34-suggested-words.json
+          commit-message: |
+            ${{ steps.text.outputs.title }}
+
+            From issue #${{ github.event.issue.number }}.
+          author: ${{ github.event.issue.user.login }} <${{ github.event.issue.user.id }}+${{ github.event.issue.user.login }}@users.noreply.github.com>
+          committer: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          title: ${{ steps.text.outputs.title }}
+          body-path: ${{ runner.temp }}/suggestion/pr.md
+          labels: word suggestion
+          delete-branch: true
+
+      - name: Tell the issue about the new pull request
+        if: steps.pr.outputs.pull-request-operation == 'created'
+        env:
+          PR: ${{ steps.pr.outputs.pull-request-number }}
+        run: |
+          printf 'Thanks! The word passed the checks and is ready for review in #%s. Editing this issue updates that pull request.\n' "$PR" > "$OUT/comment.md"
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$OUT/comment.md"
+
+      - name: Explain what went wrong
+        if: steps.add.outcome == 'failure' || steps.checks.outcome == 'failure'
+        run: |
+          {
+            echo "The word could not be added automatically yet."
+            echo
+            if [ -s "$OUT/error.md" ]; then
+              cat "$OUT/error.md"
+            else
+              echo "It was added, but a dictionary check failed. The end of the check output:"
+              echo
+              echo '````text'
+              tail -n 25 "$OUT/checks.log" | sed 's/````/```/g'
+              echo '````'
+            fi
+            echo
+            echo "Edit the issue to fix it (the **Dictionary entry** field is the line that gets added), and this runs again."
+          } > "$OUT/comment.md"
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$OUT/comment.md"
