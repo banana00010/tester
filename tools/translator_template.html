@@ -248,6 +248,38 @@ function wordToShibo(w) {
   try { return syllabify(w).map(([c, v, n]) => String.fromCodePoint(cp(c, v)) + (n ? String.fromCodePoint(SIGN.n) : '')).join(''); }
   catch (e) { return null; }
 }
+// Shibo (Private Use Area) -> romanized Ringa, so Shibo text can be pasted into the translator (issue 16).
+// code point = U+EE00 + 8*row + column: row = consonant (C), column 0-4 = vowel, 5 = bare consonant; U+EEB8 = -n hook.
+const SIGN_R = Object.fromEntries(Object.entries(SIGN).map(([k, v]) => [v, k]));
+const GEM_LEAD = { sh: 's', ch: 't', ts: 't', dz: 'd', ny: 'n' };
+const hasShibo = t => /[\uEE00-\uEEFF]/.test(t);
+function fromShibo(text) {
+  const cps = Array.from(text);
+  let out = '';
+  for (let i = 0; i < cps.length; i++) {
+    const n = cps[i].codePointAt(0);
+    if (n < 0xEE00 || n > 0xEEFF) { out += cps[i]; continue; }
+    if (SIGN_R[n] === 'n') {                      // -n hook; before a vowel write n' so it is not read as na/ni...
+      const nx = cps[i + 1] ? cps[i + 1].codePointAt(0) : 0;
+      const nxRow = (nx - 0xEE00) >> 3, nxCol = (nx - 0xEE00) & 7;
+      out += (nx >= 0xEE00 && nx < 0xEEB8 && (nxRow === 0 || C[nxRow] === 'y') && nxCol < 5) ? "n'" : 'n';
+      continue;
+    }
+    if (SIGN_R[n]) { out += SIGN_R[n]; continue; }
+    const row = (n - 0xEE00) >> 3, col = (n - 0xEE00) & 7;
+    const c = C[row];
+    if (c === undefined || col > 5) continue;
+    if (col === 5) {                              // bare consonant: a geminate before the same consonant, else word-final
+      const nx = cps[i + 1] ? cps[i + 1].codePointAt(0) : 0;
+      const same = nx >= 0xEE00 && C[(nx - 0xEE00) >> 3] === c && ((nx - 0xEE00) & 7) < 5;
+      out += same ? (GEM_LEAD[c] || c) : c;
+      continue;
+    }
+    out += c + V[col];
+  }
+  return out.replace(/(^|[.?!]\s*)([a-z])/g, (m, a, b) => a + b.toUpperCase());
+}
+
 // returns [{t, plain}] so words that can't be written in Shibo (names, unknown words) stay readable
 function toShibo(text) {
   const parts = [];
@@ -272,7 +304,7 @@ function setDir(d, keep) {
   const en = d === 'en';
   $('from-lang').textContent = $('in-label').textContent = en ? 'English' : 'Ringa';
   $('to-lang').textContent = $('out-label').textContent = en ? 'Ringa' : 'English';
-  $('src').placeholder = en ? 'Type an English sentence…' : 'Type Ringa, e.g. Apo obu mi su eda.';
+  $('src').placeholder = en ? 'Type an English sentence…' : 'Type or paste Ringa, in letters or in Shibo, e.g. Apo obu mi su eda.';
   $('examples').innerHTML = EX[d].map((e, i) => `<button class="chip" data-i="${i}">${esc(e)}</button>`).join('');
   if (!keep) render();
 }
@@ -301,6 +333,7 @@ function render() {
     return;
   }
   res.className = 'result';
+  if (dir === 'en' && hasShibo(text)) { setDir('ri', true); }   // Shibo text is always Ringa
   let ringa, notes, unknown;
   if (dir === 'en') {
     const r = R.enToRinga(text);
@@ -310,12 +343,12 @@ function render() {
     const back = R.ringaToEn(ringa).english;
     $('back').innerHTML = back ? `Reads back as: <b>${esc(back)}</b>` : '';
   } else {
-    ringa = text;
-    const r = R.ringaToEn(text);
+    ringa = hasShibo(text) ? fromShibo(text) : text;
+    const r = R.ringaToEn(ringa);
     notes = r.notes; unknown = r.unknown;
     lastOut = r.english;
     res.textContent = r.english;
-    $('back').innerHTML = '';
+    $('back').innerHTML = ringa !== text ? `Read from Shibo as: <b>${esc(ringa)}</b>` : '';
   }
   // Shibo line: always of the Ringa side
   const parts = toShibo(ringa);

@@ -221,19 +221,95 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 
 ## 8. Qualities — core adjectives
 
-**Colors (10):** roto red · vaito white · suvato black · burau blue · gurun green · yero yellow · buran brown · viora purple · donka dark · kura bright/clear
+### Colors
 
-**Size & weight & temperature (9):** guroto big · piti small · rongo long · kuta short · peza heavy · reti light-weight · heisu hot · korudo cold · varumu warm
+| Word | POS | Meaning | Etymology |
+|---|---|---|---|
+| roto | adj | red | German *rot*, Dutch *rood*, Swedish *röd*, English *red* |
+| vaito | adj | white | German *weiß*, Dutch *wit*, Swedish *vit*, English *white* |
+| suvato | adj | black | German *schwarz*, Dutch *zwart*, Swedish *svart* |
+| burau | adj | blue | German *blau*, Dutch *blauw*, French *bleu*, English *blue* |
+| gurun | adj | green | German *grün*, Dutch *groen*, Swedish *grön*, English *green* |
+| yero | adj | yellow | English *yellow*, German *gelb*, Dutch *geel*, Swedish *gul* (l→r) |
+| buran | adj | brown | English *brown*, German *braun*, Dutch *bruin*, Swedish *brun* |
+| viora | adj | purple | Latin *viola*, Italian *viola* "purple", French *violet*, German *violett* (l→r) |
+| donka | adj | dark | German *dunkel*, Dutch *donker* |
+| kura | adj | bright, clear | German/Swedish *klar*, Dutch *klaar*, French *clair*, Latin *clarus* |
 
-**Evaluation & price (13):** gudo good · bado bad · gusuta delicious · yaka gross · bera beautiful · aguri ugly · rein clean · muka dirty · izi easy · difi difficult · sinpe simple/plain · dure expensive · chipu cheap
+### Size & weight & temperature
 
-**Speed, strength, age & sameness (8):** rapa fast · suro slow · sutaku strong · debi weak · nova new · aruto old · samu same · varia different
+| Word | POS | Meaning | Etymology |
+|---|---|---|---|
+| guroto | adj | big | German *groß*, Dutch *groot*, English *great* |
+| piti | adj | small | French *petit*, Catalan *petit*, English *petite* |
+| rongo | adj | long | German/Dutch *lang*, Swedish *lång*, French *long*, Italian *lungo* (l→r) |
+| kuta | adj | short | German *kurz*, Dutch/Swedish *kort*, Latin *curtus*, Italian *corto* |
+| peza | adj | heavy | Spanish/Portuguese *pesado*, Italian *pesante*, French *pesant* |
+| reti | adj | light-weight | Swedish *lätt*, Norwegian *lett*, German *leicht*, Dutch *licht* (l→r) |
+| heisu | adj | hot | German *heiß*, Dutch *heet*, Swedish *het*, English *hot* |
+| korudo | adj | cold | Danish *kold*, Norwegian *kald*, German *kalt*, Dutch *koud*, English *cold* |
+| varumu | adj | warm | German/Dutch *warm*, Swedish *varm*, English *warm* |
 
-**Emotion & manner (15):** hapi happy · sadu sad · amusa fun · tima scared · ira angry · sira quiet · rauto noisy · kuti cute · rika rich · pora poor · foru full · vaki empty · subera wonderful · sunda healthy (cross-ref §5) · fati tired (cross-ref §5)
+### Evaluation & price
 
-**Added 2026-12-12 (5):** yungu young · hogu high/tall · vare true/real · harudo hard · vaiku soft
+| Word | POS | Meaning | Etymology |
+|---|---|---|---|
+| gudo | adj | good | German *gut*, Dutch *goed*, Swedish *god*, English *good* |
+| bado | adj | bad | English *bad*; Persian *bad* "bad" (unrelated, Urdu/Hindi *bad-* as in *badnaam*) |
+| gusuta | adj | delicious | Spanish/Italian *gusto*, Italian *gustoso*, Portuguese *gostoso* "tasty", French *goût* |
+| yaka | adj | gross | Dutch *jakkes* "yuck!", English *yuck* |
+| bera | adj | beautiful | Italian *bella*, French *belle*, Spanish *bello*, Portuguese *bela* (l→r) |
+| aguri | adj | ugly | English *ugly*, from Old Norse *uggligr* "dreadful" |
+| rein | adj | clean | German *rein*, Dutch *rein* "pure, clean", Swedish/Norwegian *ren* |
+| muka | adj | dirty | English *muck*, Norwegian *møkk*, Danish *møg* "muck, dung" |
+| izi | adj | easy | English *easy*; global slang loan (Russian/Spanish/Polish gamer slang *izi*) |
+| difi | adj | difficult | French/Italian *difficile*, Spanish *difícil*, English *difficult* |
+| sinpe | adj | simple, plain | German/Dutch/Swedish *simpel*, French *simple*, Spanish *simple* |
+| dure | adj | expensive | Dutch *duur*, German *teuer*, Swedish/Norwegian/Danish *dyr* |
+| chipu | adj | cheap | English *cheap*; same old trade root as German *kaufen*, Dutch *(goed)koop*, Russian *kupit'* |
 
-Etymologies of the five: *yungu* from En *young*, De *jung*, Nl *jong*, Sv *ung*, La *iuvenis*; *hogu* from De *hoch*, Nl *hoog*, Sv *hög*, En *high*; *vare* from De *wahr*, Nl *waar*, La *verus*, Ru *verny*, Fr *vrai*; *harudo* from En *hard*, De *hart*, Nl *hard*, Sv *hård*; *vaiku* from De *weich*, Nl *week*, Sv *vek*.
+### Speed, strength, age & sameness
+
+| Word | POS | Meaning | Etymology |
+|---|---|---|---|
+| rapa | adj | fast | Latin *rapidus*, French *rapide*, Italian/Spanish *rapido/rápido*, English *rapid* |
+| suro | adj | slow | English *slow*, Dutch *sloom*, Swedish *slö* "dull" (l→r) |
+| sutaku | adj | strong | German/Swedish *stark*, Dutch *sterk* |
+| debi | adj | weak | Latin *debilis*, Spanish *débil*, Italian *debole*, French *débile* |
+| nova | adj | new | Latin *novus/nova*, Russian *novaya*, Polish *nowa*, Portuguese *nova* |
+| aruto | adj | old | German *alt*, Dutch *oud* (older *alt*), Scots *auld*, English *old* (l→r) |
+| samu | adj | same | Swedish *samma*, Norwegian/Danish *samme*, English *same* |
+| varia | adj | different | Latin *varius*, Italian/Spanish *vario*, French *varié*, English *various* |
+
+### Emotion & manner
+
+| Word | POS | Meaning | Etymology |
+|---|---|---|---|
+| hapi | adj | happy | English *happy*, from Old Norse *happ* "luck" |
+| sadu | adj | sad | English *sad*, German *satt*, Dutch *zat* (same root, "full, sated") |
+| amusa | adj | fun | French *amusant*, German *amüsant*, Dutch *amusant*, English *amusing* |
+| tima | adj | scared | Latin *timor*, Spanish *temer*, Italian *timido*, English *timid* |
+| ira | adj | angry | Latin *ira*, Spanish/Italian/Portuguese *ira* "anger", English *ire* |
+| sira | adj | quiet | Latin *silere*, Spanish *silencio*, French *silence* (l→r, truncated) |
+| rauto | adj | noisy | German *laut*, Dutch *luid*, English *loud* (l→r) |
+| kuti | adj | cute | English *cute*; Tagalog *kyut* (loan) |
+| rika | adj | rich | German *reich*, Dutch *rijk*, Swedish *rik*, Spanish *rico*, French *riche* |
+| pora | adj | poor | English *poor*; French *pauvre*, Spanish *pobre* share only p- |
+| foru | adj | full | German *voll*, Dutch *vol*, Swedish/Norwegian *full* (l→r) |
+| vaki | adj | empty | Spanish *vacío*, Portuguese *vazio*, Latin *vacuus*, English *vacant* |
+| subera | adj | wonderful | French *superbe*, Italian *superbo*, Latin *superbus* (p→b) |
+| sunda | adj | healthy | German *gesund*, Dutch *gezond*, Swedish *sund*, English *sound* (of body) (also listed in §5) |
+| fati | adj | tired | French *fatigué*, Italian *fatica*, Spanish *fatigado*, English *fatigue* (also listed in §5) |
+
+### Added 2026-12-12
+
+| Word | POS | Meaning | Etymology |
+|---|---|---|---|
+| yungu | adj | young | English *young*, German *jung*, Dutch *jong*, Swedish *ung*, Latin *iuvenis* |
+| hogu | adj | high, tall | German *hoch*, Dutch *hoog*, Swedish *hög*, English *high* |
+| vare | adj | true, real | German *wahr*, Dutch *waar*, Latin *verus*, Russian *verny*, French *vrai* |
+| harudo | adj | hard | English *hard*, German *hart*, Dutch *hard*, Swedish *hård* |
+| vaiku | adj | soft | German *weich*, Dutch *week*, Swedish *vek* |
 
 **Count: 60 here**, plus more adjectives in Part 2 (§25 and others marked *adj*). Adjectives are an open class: new ones can be added like any other word.
 
@@ -346,12 +422,12 @@ Etymologies of the five: *yungu* from En *young*, De *jung*, Nl *jong*, Sv *ung*
 - Politeness: **po** (from *please / por favor / pozhaluysta*)
 - Yes/no: **ya / nei** (*ja / nein, nee, nei*); *ya* at the end of a sentence is the tag "right?" (German *..., ja?*)
 - Question words: **hu** who, **wea** where, **wato** what/which, **wen** when, **wa** why, **hau** how
-- Demonstratives: **dito** this, **dato** that (*dit / dat*)
-- Connectors: **e** and, **o** or, **aba** but (*aber*), **kauza** because, **aga** if (ends its clause), **dato** that (relative: *[clause] dato NOUN*), **samu** same, **difera** differ
+- Demonstratives: **dito** this (Dutch *dit*), **dato** that (Dutch *dat*, German *das*, English *that*)
+- Connectors: **e** and, **o** or (Spanish/Italian *o*, Portuguese *ou*, Latin *aut*), **aba** but (*aber*), **kauza** because (Latin *causa*, Italian *causa*, English *because*), **aga** if (ends its clause), **dato** that (relative: *[clause] dato NOUN*), **samu** same, **difera** differ
 - Comparison: **pusu ... dan** more...than (*than / dan*), **masima** most
 - Locative prefix: **in-** (in)
 - Prepositions (11): **poru kontora minu bifo posu supura subu toran intera fon** (+ locative in-); *minu* "without" from *minus*, *bifo* "before" from *before / vor / voor*, *fon* "from" from *von / van / från* (added 2026-12-12)
-- Interjections: **hayo** hello (Germanic *hallo*, Dutch *hoi*), **chao** bye (Italian *ciao*), **gurashi** thanks, **verukon** welcome (*willkommen / welkom / välkommen*), **sori** sorry, **venta!** wait!, **aa** ah, **vau** wow (wow → vau)
+- Interjections: **hayo** hello (Germanic *hallo*, Dutch *hoi*), **chao** bye (Italian *ciao*), **gurashi** thanks, **verukon** welcome (*willkommen / welkom / välkommen*), **sori** sorry (English *sorry*, used worldwide), **venta!** wait!, **aa** ah (international *ah*), **vau** wow (wow → vau)
 
 ## 12. Sample derivation (composition in action)
 
