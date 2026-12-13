@@ -88,7 +88,7 @@
     if (t) rows.sort((a, b) => b[0] - a[0] || a[1].word.localeCompare(b[1].word));
     $('count').innerHTML = `${rows.length} ${rows.length === 1 ? 'word' : 'words'}${t ? ` matching “${sh ? `<span class="sh">${esc(typed)}</span>` : esc(typed)}”` : ''}${sh && t ? ` (read as <b>${esc(t)}</b>)` : ''}${sec !== 'All' ? ` in ${esc(sec)}` : ''}`;
     $('list').innerHTML = rows.length ? rows.map(r => card(r[1], t)).join('')
-      : `<div class="empty"><span class="sh">${S.convert('nyu')}</span>No word for that yet. Ringa coins new words by running an international root through the sound filter: see <a href="learn.html#l1">lesson 1</a>.</div>`;
+      : `<div class="empty"><span class="sh">${S.convert('nyu')}</span>No word for that yet. Ringa coins new words by running an international root through the sound filter: see <a href="learn.html#l1">lesson 1</a>.<br><a class="btn ghost" style="margin-top:16px" href="suggest.html${t ? '#meaning=' + encodeURIComponent(t) : ''}">Suggest a word${t ? ` for “${esc(t)}”` : ''}</a></div>`;
   }
   $('q').addEventListener('input', e => { q = e.target.value; history.replaceState(null, '', q ? '#' + encodeURIComponent(q) : location.pathname); draw(); });
   $('list').addEventListener('click', async e => {

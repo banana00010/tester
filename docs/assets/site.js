@@ -7,6 +7,7 @@
     ['script.html', 'Shibo script'],
     ['texts.html', 'Texts'],
     ['translator.html', 'Translator'],
+    ['suggest.html', 'Suggest'],
     ['ringa/index.html', 'Reference'],
   ];
   // reference pages live in ringa/ (built by tools/build_docs.py, with <base href="../">)
