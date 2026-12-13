@@ -21,7 +21,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",
 .band{padding-block:clamp(22px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1180px;margin:0 auto}
 .band .wrap{padding-inline:0}
-.sh{font-family:"Shibo";font-feature-settings:normal}
+.sh{font-family:var(--shibo);font-feature-settings:normal}
 a{color:var(--seal)}
 header.wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .kicker{font:500 13px/1 "Zen Kaku Gothic New",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--seal);margin:0 0 10px}
@@ -61,7 +61,7 @@ textarea::placeholder{color:var(--muted);opacity:.6}
 .result .unk{color:var(--seal);border-bottom:2px dotted var(--seal)}
 .result{font-weight:700}
 .result.empty{color:var(--muted);font-weight:500;opacity:.55}
-.shibo{font-family:"Shibo";font-size:clamp(40px,5.4vw,64px);line-height:1.35;color:var(--indigo);overflow-wrap:anywhere;word-break:break-all;padding:4px 0 0}
+.shibo{font-family:var(--shibo);font-size:clamp(40px,5.4vw,64px);line-height:1.35;color:var(--indigo);overflow-wrap:anywhere;word-break:break-all;padding:4px 0 0}
 .shibo .plain{font:500 .4em "Zen Kaku Gothic New",sans-serif;color:var(--muted);vertical-align:middle;margin:0 .2em}
 .actions{display:flex;gap:8px;flex-wrap:wrap}
 .btn{font:700 14px "Zen Kaku Gothic New",sans-serif;min-height:38px;padding:0 14px;border-radius:4px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
