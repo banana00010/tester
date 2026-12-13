@@ -42,6 +42,11 @@
         <span id="posLabel">Part of speech</span>
         <div class="pos" id="pos" role="radiogroup" aria-labelledby="posLabel"></div>
       </div>
+      <label class="field">
+        <span>Category</span>
+        <select id="cat"><option value="">Choose a dictionary section…</option></select>
+      </label>
+      <p class="help" id="catHelp">The part of the dictionary the word goes in. It is picked for you from related words once you type a meaning.</p>
     </fieldset>
 
     <fieldset class="step">
@@ -94,6 +99,7 @@
   const REPO = 'https://github.com/pastelrbx/tester';
   const TEMPLATE = 'suggest-word.yml';            // .github/ISSUE_TEMPLATE/suggest-word.yml
   const S = window.Shibo, L = window.RINGA_LEXICON || [], LANGS = window.RINGA_LANGUAGES || {};
+  const SECTIONS = window.RINGA_SECTIONS || [];
   const C = RingaCheck(window.RINGA_PHONOLOGY, L);
   const MAX = window.RINGA_PHONOLOGY.rules.maxMorae;
   const $ = id => document.getElementById(id);
@@ -108,6 +114,26 @@
     `<label class="chip${i > 4 ? ' more' : ''}"><input type="radio" name="pos" value="${k}"><span>${name}</span></label>`).join('')
     + `<button type="button" class="chip morebtn" id="morePos">more…</button>`;
   $('morePos').onclick = () => { $('pos').classList.add('all'); $('morePos').remove(); };
+
+  /* ----- category: the dictionary sections, grouped by part ----- */
+  const PARTS = { 1: 'Core', 2: 'Part 2' };
+  const labelOf = Object.fromEntries(SECTIONS.map(s => [s.title, s.label]));
+  for (const part of [...new Set(SECTIONS.map(s => s.part))]) {
+    const g = document.createElement('optgroup');
+    g.label = PARTS[part] || `Part ${part}`;
+    for (const s of SECTIONS.filter(x => x.part === part)) g.append(new Option(`${s.title} (§${s.number})`, s.label));
+    $('cat').append(g);
+  }
+  let catTouched = false, catGuess = '';
+  // "input" fires before the form's own listener runs update(), so the choice is never overwritten
+  for (const ev of ['input', 'change']) $('cat').addEventListener(ev, () => { catTouched = !!$('cat').value; });
+  // the section most of the related words live in
+  function guessCategory(m) {
+    const n = {};
+    for (const x of m.same.concat(m.close)) if (labelOf[x.entry.section]) n[x.entry.section] = (n[x.entry.section] || 0) + 1;
+    const best = Object.entries(n).sort((a, b) => b[1] - a[1])[0];
+    return best ? labelOf[best[0]] : '';
+  }
 
   /* ----- etymology rows ----- */
   const langOpts = Object.entries(LANGS).sort((a, b) => a[1].name.localeCompare(b[1].name))
@@ -271,6 +297,10 @@
     // the meaning
     if (meaning) {
       const m = C.meaning(meaning);
+      if (!catTouched) {
+        catGuess = guessCategory(m);
+        if (catGuess) $('cat').value = catGuess;
+      }
       if (clash) m.same = m.same.filter(x => x.entry.word.replace(/^-+|-+$/g, '') !== word);
       if (m.same.length) {
         out.push(item('warn', 'Ringa may already say this', `<p>Same English sense: ${[...new Set(m.same.map(s => `<i>${esc(s.sense)}</i>`))].join(', ')}. If yours means something different, say how in the notes.</p>${list(m.same.map(s => s.entry))}`));
@@ -282,6 +312,12 @@
       }
     } else todo.push('a meaning');
     if (!pos) todo.push('a part of speech');
+    const cat = $('cat').value;
+    $('catHelp').textContent = !cat ? 'The part of the dictionary the word goes in. It is picked for you from related words once you type a meaning.'
+      : !catTouched && cat === catGuess ? 'Picked from related words. Change it if the word fits better somewhere else.'
+      : 'The word will be added to this section.';
+    if (cat) checks.push(`- category: ${cat}`);
+    else todo.push('a category');
     if (!ety.rows.length) { todo.push('at least one source word'); out.push(item('idle', 'Add where it comes from', '<p>Every Ringa word lists its source words.</p>')); }
 
     // only redraw when something changed, so a click on a button in the list is not lost
@@ -306,7 +342,7 @@
       const params = new URLSearchParams({
         template: TEMPLATE,
         title: `Word: ${word} (${meaning})`,
-        word, meaning, pos: `${pos} (${posName})`,
+        word, meaning, pos: `${pos} (${posName})`, category: cat,
         etymology: etymologyText(ety),
         notes: $('notes').value.trim(),
         checks: checks.join('\n'),

@@ -2,18 +2,24 @@
 """Add the word from a "Suggest a word" issue to the dictionary.
 
 Usage: python3 tools/add_suggestion.py ISSUE_BODY_FILE [--out DIR]
+       python3 tools/add_suggestion.py --template [--check]
 
 Reads the body of an issue made from .github/ISSUE_TEMPLATE/suggest-word.yml, takes the
 ready-made JSON line under "Dictionary entry" (or, when that is empty, builds one from
-the word, meaning, part of speech and etymology fields), checks it, and appends it to
-data/lexicon/34-suggested-words.json in house style. Run tools/build_all.py afterwards
-for the full checks.
+the word, meaning, part of speech and etymology fields), checks it, and appends it in
+house style to the dictionary section chosen under "Category" (the Suggest a word page
+also writes its choice into "Checks from the website" as "- category: ...", which is
+used when the dropdown is empty). Run tools/build_all.py afterwards for the full checks.
+
+--template rewrites the Category options of the issue form from the sections in
+data/lexicon/; with --check it only reports whether they are out of date (CI).
 
 The .github/workflows/word-suggestion.yml workflow runs this on every suggestion issue.
 The issue body is untrusted text: it is only ever parsed as data here, never run.
 
 With --out DIR it also writes, for the workflow:
   DIR/word, DIR/meaning   the word and its meaning (one line each, for the PR title)
+  DIR/file, DIR/category  the section file the word went into and its category label
   DIR/error.md            only when the issue could not be used: what to fix
 Exit status: 0 the word was added, 1 the issue could not be used.
 """
@@ -21,7 +27,7 @@ import argparse, json, os, re, sys
 
 import ringa_data as rd
 
-TARGET = 'lexicon/34-suggested-words.json'
+TEMPLATE = os.path.join(rd.ROOT, '.github', 'ISSUE_TEMPLATE', 'suggest-word.yml')
 ALLOWED = ('word', 'pos', 'meaning', 'etymology', 'note')
 NO_RESPONSE = '_No response_'
 
@@ -68,8 +74,27 @@ def entry_from_fields(f):
     return {'word': f['Ringa word'], 'pos': f['Part of speech'], 'meaning': f['English meaning'], 'etymology': ety}
 
 
+def category(f):
+    """The section chosen in the issue -> (label, section dict)."""
+    cats = rd.categories()
+    wanted = f.get('Category', '').strip()
+    if not wanted:
+        m = re.search(r'^\s*-\s*category:\s*(.+?)\s*$', f.get('Checks from the website', ''), re.M)
+        wanted = m.group(1) if m else ''
+    if not wanted:
+        raise Unusable('No **Category** was chosen. Pick the dictionary section the word belongs in.')
+    if wanted in cats:
+        return wanted, cats[wanted]
+    m = re.search(r'§\s*(\d+)', wanted)
+    for label, sec in cats.items():
+        if (m and sec['number'] == int(m.group(1))) or sec['title'].lower() == wanted.lower():
+            return label, sec
+    raise Unusable(f'"{wanted}" is not a dictionary section. Pick one of the Category options.')
+
+
 def parse(body):
     f = sections(body)
+    cat = category(f)
     if 'Dictionary entry' in f:
         raw = unfence(f['Dictionary entry'])
         try:
@@ -80,7 +105,7 @@ def parse(body):
             raise Unusable('The "Dictionary entry" must be one JSON object: {"word": ..., "pos": ..., "meaning": ..., "etymology": {...}}.')
     else:
         entry = entry_from_fields(f)
-    return normalize(entry)
+    return normalize(entry), cat
 
 
 def normalize(e):
@@ -123,39 +148,67 @@ def normalize(e):
     return out
 
 
-def append(entry):
-    sec = rd.load(TARGET)
-    blocks = sec['blocks']
-    if blocks and 'entries' in blocks[-1]:
-        blocks[-1]['entries'].append(entry)
-    else:
-        blocks.append({'entries': [entry]})
-    with open(os.path.join(rd.DATA, TARGET), 'w', encoding='utf-8') as fh:
-        fh.write(rd.dump(sec) + '\n')
+def append(entry, sec):
+    """Add the entry at the end of the section's last list of words."""
+    rel = 'lexicon/' + sec['file']
+    data = rd.load(rel)
+    last = [b for b in data['blocks'] if 'entries' in b][-1]
+    last['entries'].append(entry)
+    with open(os.path.join(rd.DATA, rel), 'w', encoding='utf-8') as fh:
+        fh.write(rd.dump(data) + '\n')
+    return 'data/' + rel
+
+
+def template(check):
+    """Write (or check) the Category options of the issue form."""
+    text = open(TEMPLATE, encoding='utf-8').read()
+    m = re.search(r'(?m)^( *)# categories:.*\n(?:.*\n)*?^ *# end categories\n', text)
+    if not m:
+        sys.exit('no "# categories:" ... "# end categories" block in ' + TEMPLATE)
+    pad = m.group(1)
+    head = m.group(0).split('\n', 1)[0] + '\n'
+    opts = ''.join(f'{pad}- {json.dumps(label, ensure_ascii=False)}\n' for label in rd.categories())
+    new = text[:m.start()] + head + opts + f'{pad}# end categories\n' + text[m.end():]
+    rel = os.path.relpath(TEMPLATE, rd.ROOT)
+    if check:
+        if new != text:
+            print(f'{rel}: Category options are out of date (run python3 tools/add_suggestion.py --template)')
+            return 1
+        print(f'{rel}: Category options match the {len(rd.categories())} dictionary sections')
+        return 0
+    open(TEMPLATE, 'w', encoding='utf-8').write(new)
+    print(f'{rel}: wrote {len(rd.categories())} Category options')
+    return 0
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('body', help='file holding the issue body')
+    ap.add_argument('body', nargs='?', help='file holding the issue body')
     ap.add_argument('--out', help='directory for the workflow outputs')
+    ap.add_argument('--template', action='store_true', help='rewrite the Category options of the issue form')
+    ap.add_argument('--check', action='store_true', help='with --template: only check them')
     a = ap.parse_args()
+    if a.template:
+        return template(a.check)
+    if not a.body:
+        ap.error('give the issue body file, or --template')
     body = open(a.body, encoding='utf-8').read()
     if a.out:
         os.makedirs(a.out, exist_ok=True)
     try:
-        entry = parse(body)
+        entry, (label, sec) = parse(body)
     except Unusable as e:
         print('cannot use this suggestion:', e, file=sys.stderr)
         if a.out:
             with open(os.path.join(a.out, 'error.md'), 'w', encoding='utf-8') as fh:
                 fh.write(str(e) + '\n')
         return 1
-    append(entry)
-    print(f'added {entry["word"]} to data/{TARGET}')
+    path = append(entry, sec)
+    print(f'added {entry["word"]} to {path} ({label})')
     if a.out:
-        for k in ('word', 'meaning'):
+        for k, v in (('word', entry['word']), ('meaning', entry['meaning'][:80]), ('file', path), ('category', label)):
             with open(os.path.join(a.out, k), 'w', encoding='utf-8') as fh:
-                fh.write(entry[k].replace('\n', ' ')[:80] + '\n')
+                fh.write(v.replace('\n', ' ') + '\n')
     return 0
 
 

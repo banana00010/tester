@@ -2,8 +2,8 @@
 #
 # When an issue made from .github/ISSUE_TEMPLATE/suggest-word.yml is opened, edited or
 # labelled "word suggestion", this workflow takes its "Dictionary entry" JSON line,
-# appends it to data/lexicon/34-suggested-words.json (tools/add_suggestion.py), runs the
-# same checks as the site build, and opens or updates a pull request on the branch
+# appends it to the dictionary section picked under "Category" (tools/add_suggestion.py),
+# runs the same checks as the site build, and opens or updates a pull request on the branch
 # word-suggestion/issue-N. The commit is authored by the person who opened the issue,
 # so they are credited, and the PR closes the issue when merged. If the issue cannot be
 # used or a check fails, it comments on the issue with the reason instead.
@@ -46,8 +46,10 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       ISSUE: ${{ github.event.issue.number }}
-      OUT: ${{ runner.temp }}/suggestion
     steps:
+      - name: Set up a scratch folder
+        run: echo "OUT=$RUNNER_TEMP/suggestion" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.repository.default_branch }}
@@ -98,8 +100,8 @@ jobs:
           import os
           out, n, who = os.environ['OUT'], os.environ['ISSUE'], os.environ['AUTHOR']
           read = lambda k: open(os.path.join(out, k), encoding='utf-8').read().strip()
-          word, meaning = read('word'), read('meaning')
-          entry = open('data/lexicon/34-suggested-words.json', encoding='utf-8').read()
+          word, meaning, path, cat = read('word'), read('meaning'), read('file'), read('category')
+          entry = open(path, encoding='utf-8').read()
           line = next(l.strip().rstrip(',') for l in entry.splitlines() if l.strip().startswith('{"word": "%s"' % word))
           body = f"""Adds **{word}** ({meaning}), suggested by @{who} in #{n}.
 
@@ -107,7 +109,7 @@ jobs:
           {line}
           ```
 
-          The entry goes to §34 *Suggested words* (`data/lexicon/34-suggested-words.json`); move it to a better section before merging if you like. The checks from the site build passed. Merging closes the issue; the commit is credited to @{who}.
+          The entry goes to **{cat}** (`{path}`), the category chosen in the issue; move it before merging if it fits better elsewhere. The checks from the site build passed. Merging closes the issue; the commit is credited to @{who}.
 
           Closes #{n}
 
@@ -117,6 +119,7 @@ jobs:
           open(os.path.join(out, 'pr.md'), 'w', encoding='utf-8').write(body + '\n')
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
               fh.write(f'title=Add word: {word} ({meaning})\n')
+              fh.write(f'path={path}\n')
           PY
 
       - name: Open or update the pull request
@@ -126,7 +129,7 @@ jobs:
         with:
           token: ${{ secrets.SUGGESTION_PR_TOKEN || github.token }}
           branch: word-suggestion/issue-${{ github.event.issue.number }}
-          add-paths: data/lexicon/34-suggested-words.json
+          add-paths: ${{ steps.text.outputs.path }}
           commit-message: |
             ${{ steps.text.outputs.title }}
 
