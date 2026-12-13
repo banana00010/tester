@@ -1,4 +1,4 @@
-# 03 — Ringa Lexicon (1,004 words: 357 core + Part 2, v2)
+# 03 — Ringa Lexicon (1,001 words: core + Part 2, v2)
 
 Every entry: **word** — part of speech — meaning — etymology (the international word it descends from). All words obey the phonology grid (01-phonology.md). The filter is Japanese-style (no /l/, clusters busted, 1–4 morae) but **not one entry is a Japanese word**: every root is international. Since 2026-12-01 the mix is balanced: global loanwords (*takusi, kafe, banana, radio*), roots that English, German, Dutch and Scandinavian share (*hausu, vata, buku, gudo, komen*), Latin roots that English also uses (*nashon, muzika, difi*), and Slavic roots where they reach further (*oko, vesuna, eda*). A root is kept only if speakers of more than one language family would recognize it.
 
@@ -14,7 +14,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 |---|---|---|---|
 | mama | n | mother, mom | universal nursery word (Jakobson) |
 | papa | n | father, dad | universal nursery word |
-| paren | n | parent (neutral) | *parent/pariente* |
+| paren | n | parent (neutral) | Fr *parent*, It *parente*, La *parens*, En *parent* |
 | kindo / kinda / kindu | n | son / daughter / child (someone's offspring, or any young child; neutral) | German/Dutch *Kind*, international via *kindergarten* |
 | burudo / buruda / burudu | n | brother / sister / sibling (neutral) | *brother*, *Bruder*, *broeder*, *bror*, Slavic *brat* |
 | gurando / guranda / gurandu | n | grandfather / grandmother / grandparent (neutral) | *grand-*, *grandpa* |
@@ -22,42 +22,42 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | oma | n | grandma (informal nursery word) | German/Dutch/Scandinavian *Oma* |
 | onko / onka / onku | n | uncle / aunt / aunt-or-uncle (neutral) | *uncle*, *Onkel*, *oncle*, *onkel* |
 | patonu | n | partner, spouse (any gender; boyfriend, girlfriend, husband, wife) | *partner* (same in English, German, Dutch, Scandinavian, Russian *partnyor*) |
-| babu | n | baby | English *baby* |
+| bebe | n | baby | Fr *bébé*, Es *bebé*, It *bebè*, Pt *bebê*, Tr *bebek* |
 | peson | n | person | *person*, *Person*, *persoon*, *persona* |
 | man | n | man | *man*, *Mann*, *man* |
-| wuman | n | woman | *woman* |
-| mi | pron | I, me | *mi/moi/me* |
-| tu | pron | you (sg) | *tu/tú* |
+| fura | n | woman | De *Frau*, Nl *vrouw*, Sv *fru*, Da/No *frue* (wife, Mrs.); ends in Ringa's female *-a* |
+| mi | pron | I, me | Es/It *mi*, Fr *moi*, En *me*, De *mich/mir*, Ru *menya/mne*, La *me* |
+| tu | pron | you (sg) | La/Fr/It *tu*, Es *tú*, De/Sv/Da/No *du*, Ru/Pl *ty* |
 | onu | pron | they (one person, neutral; the default) | Slavic *on/ona/ono*, with the neutral -u (see 02-grammar §8.1) |
 | ono | pron | he | Slavic *on* |
 | ona | pron | she | Slavic *ona* |
-| eto | pron | it | Russian *eto* "it, this" |
+| eto | pron | it | Ru *eto* "this, it" (*eto khorosho* "it is good"), Uk *ce* is the other branch |
 | jumi | pron | we | ju- + mi |
 | jutu | pron | you (pl) | ju- + tu |
 | juonu | pron | they (pl, neutral; the default) | ju- + onu |
 | juono / juona | pron | they (all male / all female) | ju- + ono / ona |
 | furen | n | friend | *friend*, *Freund*, *vriend*, *frende* |
 | famiya | n | family | *familia* |
-| mesutoro | n | teacher | *maestro* |
+| mesutoro | n | teacher | It/Es *maestro* (teacher), Nl *meester* (school teacher), De *Meister*, Sv *mästare*, La *magister* |
 | sutuden | n | student | *student* (identical in English, German, Dutch, Scandinavian, Russian) |
 | dokuta | n | doctor | *doctor*, *Doktor*, *doktor* |
 | noma | n | name | *nomen/nome* |
-| hu | int | who | *who*, *wie*, *hvem* |
+| wi | int | who | Nl *wie*, De *wer*, Sv *vem*, Da/No *hvem*, Is *hver* |
 
 ## 2. Animals (maximum cross-language overlap)
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| kato | n | cat | English *cat*, Spanish *gato*, Latin *cattus* |
+| kato | n | cat | Es/Pt *gato*, It *gatto*, De *Katze*, Nl *kat*, Sv *katt*, Ru/Pl *kot*, La *cattus* |
 | hundo | n | dog | *Hund*, *hond*, *hund*, English *hound* |
 | fogu | n | bird | *Vogel*, *vogel*, *fugl*, English *fowl* |
 | fisu | n | fish | *fish*, *Fisch*, *vis*, *fisk* |
 | kava | n | horse | *caballo/cavallo* |
 | vaka | n | cow | Spanish *vaca* |
-| poka | n | pig | *porc/porco* |
+| poka | n | pig | Fr *porc*, It/Pt *porco*, La *porcus*, En *pork*; Nl *varken* and Ru *porosyonok* "piglet" share the root |
 | baru | n | bear | *bear*, *Bär*, *beer*, *björn* |
-| monki | n | monkey | *monkey* |
-| ratu | n | mouse | *rat/ratto* |
+| apa | n | monkey, ape | Sv *apa*, No *ape*, Da *abe*, Nl *aap*, De *Affe*, En *ape* |
+| mausu | n | mouse | De *Maus*, Nl *muis*, Sv/Da/No *mus*, En *mouse*, La *mus*, Ru *mysh'* |
 | sepe | n | snake | *serpens* |
 | totu | n | turtle | *tortuga* |
 | fara | n | butterfly | Italian *farfalla* |
@@ -71,26 +71,26 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | panda | n | panda | international *panda* |
 | erefa | n | elephant | *elefante* |
 | kodi | n | crocodile | *krokodilo*, truncated |
-| besha | n | animal, beast | *bestia* (cluster busted) |
+| besuta | n | animal, beast | Nl *beest* (animal), It/Es *bestia*, De *Biest*, Fr *bête*, En *beast* |
 
 ## 3. Nature
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
 | vata | n | water | *water*, *Wasser*, Swedish *vatten*, Slavic *voda* |
-| soru | n | sun | *sol* (l→r) |
+| soru | n | sun | La/Es *sol*, Sv/Da/No *sol*, It *sole*, Ru *solntse* (l→r) |
 | runa | n | moon, month | *luna* (l→r!) |
 | suta | n | star | *star/Stern/ster/stjerne* |
-| sukai | n | sky | *sky* (worldwide loanword) |
+| himeru | n | sky, heaven | De *Himmel*, Nl *hemel*, Sv/Da/No *himmel* (each means both "sky" and "heaven"), Is *himinn* |
 | monta | n | mountain | *monte/montaña* |
-| riva | n | river | *riva/river* |
-| mare | n | sea | *mare/mar* |
+| riva | n | river | Nl *rivier*, Fr *rivière*, En *river* (from La *ripa* "bank") |
+| mare | n | sea | La/It *mare*, Es/Pt *mar*, Fr *mer*, Ru *more*, Pl *morze*, De *Meer*, Nl *meer* (lake) |
 | tere | n | tree | *tree*, *tre*, *trä*, Slavic *derevo* |
 | furi | n | flower | *flor/fiore* |
 | fore | n | forest | *forest/forêt/foresta* |
 | suten | n | stone | *stone*, *Stein*, *steen*, *sten* |
 | fuya | n | fire | *fire*, *Feuer*, *vuur* |
-| dia | n | day | *día/diés* |
+| dagu | n | day | Nl/Sv/Da/No *dag*, De *Tag*, Is *dagur*, En *day* |
 | nota | n | night | *night/Nacht/natt*, Slavic *noch'*, Spanish *noche* |
 | mogen | n | morning | *morning*, *Morgen*, *morgen* |
 | aben | n | evening | *Abend*, *avond*, *aften* |
@@ -106,8 +106,8 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | sutado | n | city | *Stadt*, *stad*, *stad* |
 | dorupu | n | town, village | *Dorf*, *dorp*, English *-thorpe* |
 | ruta | n | road | *ruta/route* |
-| wea | int | where | *where*, *waar*, *wo*, *hvor* |
-| hau | int | how | *how*, *hoe*, *hur* |
+| wara | int | where | Nl *waar*, Sv *var*, Da/No *hvor*, Is *hvar*, En *where* |
+| hu | int | how | Nl *hoe* [hu], Sv *hur*, Old English and Old Saxon *hū* |
 | wato | int | what, which | *what*, *was*, *wat*, *hvad* |
 
 ## 4. Food & drink (the international core)
@@ -119,15 +119,15 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | kafe | n | coffee; cafe | international *cafe/kahve* |
 | cha | n | tea | international *cha/chai* (the cha side of the world tea split) |
 | meruku | n | milk | *milk*, *Milch*, *melk*, *mjölk*, Slavic *moloko* |
-| jusu | n | juice | *jus/juice* |
+| sapu | n | juice | Nl *sap* (juice), De *Saft*, Sv/Da/No *saft*, En *sap* |
 | egu | n | egg | *egg*, *Ei*, *ei*, *ägg* |
-| mito | n | meat | *meat*, Slavic *myaso* |
+| meso | n | meat | Sr/Bg/Sl *meso*, Ru *myaso*, Pl *mięso*, Cs *maso*; also Sanskrit *māṃsa*, Albanian *mish* |
 | furuto | n | fruit | *fruit*, *Frucht*, *vrucht*, *frukt*, Russian *frukt* |
 | apo | n | apple | *apple/apfel* |
 | banana | n | banana | international *banana* |
 | anana | n | pineapple | international *ananas* (final s dropped) |
 | orani | n | orange | *orange* |
-| gurepu | n | grape | *grape* |
+| duruva | n | grape | Sv *druva*, Da/No *drue*, Nl *druif*, De *Traube* |
 | beri | n | berry, strawberry | *berry*, *Beere*, *bes*, *bær* |
 | remon | n | lemon | *limone* (l→r!) |
 | choko | n | chocolate | international *chocolate* |
@@ -136,11 +136,11 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | suka | n | sugar | *sucre/zucker* |
 | sara | n | salt | *sal/sale* |
 | vina | n | wine, alcohol | *vino/vin/wine* |
-| eda | v | eat | Russian *eda* "food", *eat/essen/eten* |
+| eda | v | eat | Ru *eda* "food", *est'* "eat", Pl *jeść*, La *edere*, De *essen*, Nl *eten*, Sv *äta*, En *eat* (one root) |
 | dirinka | v | drink | *drink*, *trinken*, *drinken*, *dricka* |
 | koke | v | cook | *cook*, *kochen*, *koken*, *koka* |
 | gusuta | adj | delicious | *gusto/gustoso* |
-| yaka | adj | gross, bad-tasting | English *yuck* |
+| ekeru | adj | gross, disgusting | De *ekelig*, Sv *äcklig*, Da *ækel*, Nl *akelig* (nasty) |
 
 ## 5. Body & health
 
@@ -154,7 +154,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | futo | n | foot | *foot*, *Fuß*, *voet*, *fot* |
 | kapo | n | head | *Kopf/kop*, Latin *caput* |
 | harutsu | n | heart | *heart*, *Herz*, *hart*, *hjärta* |
-| hea | n | hair | *hair*, *Haar*, *haar*, *hår* |
+| hara | n | hair | De *Haar*, Nl *haar*, Sv/Da/No *hår*, Is *hár*, En *hair* |
 | denta | n | tooth | *dente* |
 | koropu | n | body | *Körper*, Swedish *kropp*, Latin *corpus* |
 | sunda | adj | healthy | *gesund*, *gezond*, *sund*, English *sound* |
@@ -163,7 +163,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | doma | v | sleep | *dormir/dormire* |
 | veka | v | wake up | *wake/wecken/wekken/vekke* |
 | doromu | n | dream | *dream*, *Traum*, *droom*, *drøm* |
-| fati | adj | tired | *fatigue/fático* |
+| fati | adj | tired | Fr *fatigué*, Es *fatigado*, It *affaticato*, En *fatigue* |
 | mori | v | die | *mori/mourir* |
 | viva | v | live | *vivere* |
 
@@ -173,7 +173,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 |---|---|---|---|
 | hausu | n | house, home | *house*, *Haus*, *huis*, *hus* |
 | doa | n | door | *door*, *Tür*, *deur*, *dør*, Slavic *dver'* |
-| fene | n | window | *fenestra/fenêtre* |
+| fene | n | window | La *fenestra*, Fr *fenêtre*, De *Fenster*, Nl *venster*, Sv *fönster* |
 | tabu | n | table | *tabula/table* |
 | foruka | n | fork | *fork/forchetta* (l→r) |
 | sutoru | n | chair | *Stuhl*, *stoel*, *stol*, Slavic *stul*, English *stool* |
@@ -181,8 +181,8 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | kave | n | key | *chave/clave* |
 | rumo | n | light (noun) | *lume/lumen* (l→r!) |
 | eretiri | n | electricity | *electric* (l→r, clusters split with i) |
-| kuro | n | clock, watch | *clock* |
-| bagu | n | bag | *bag* |
+| kuro | n | clock, watch | Sv *klocka*, Nl *klok*, Da/No *klokke*, En *clock*, De *Glocke* (bell) |
+| tasha | n | bag | De *Tasche*, Nl *tas*, Cs *taška*, Hu *táska*, It *tasca* (pocket) |
 | buku | n | book | *book*, *Buch*, *boek*, *bok*, Malay/Indonesian *buku* |
 | pape | n | paper | *papel/papier* |
 | pen | n | pen | *pen/penna* |
@@ -190,7 +190,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | vesuti | n | clothes | *vestido/vestir* |
 | shato | n | shirt | *shirt*, *skjorte* |
 | shu | n | shoes | *shoe*, *Schuh*, *schoen*, *sko* |
-| gogu | n | glasses | *goggles* |
+| burire | n | glasses | De *Brille*, Nl *bril*, Da/No *briller* |
 
 ## 7. Travel & modern world
 
@@ -198,7 +198,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 |---|---|---|---|
 | takusi | n | taxi | international *taxi* (grid-adapted) |
 | hotere | n | hotel | *hotel* (l→r, final vowel added) |
-| otobu | n | bus | *bus* (+u) |
+| otobu | n | bus | Fr/It/Nl/Pl *autobus*, Es *autobús*, Ru *avtobus* |
 | vagon | n | train | *vagón/wagon* |
 | avion | n | airplane | *avión* |
 | boto | n | boat, ship | *boat*, *Boot*, *boot*, *båt* |
@@ -210,14 +210,14 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | intane | n | internet | *internet* (final t dropped) |
 | wifi | n | wifi | international *wifi* |
 | kamera | n | camera | *camera* |
-| tivi | n | television | *TV* |
+| tivi | n | television | It *tivù*, the letters T-V read aloud |
 | radio | n | radio | *radio* |
 | konpi | n | computer | *computer* (truncated) |
-| gazeta | n | newspaper | Italian/Greek *gazeta* |
+| gazeta | n | newspaper | Ru/Pl/Pt *gazeta*, It *gazzetta* |
 | metoro | n | subway | *metro* (cluster split with o) |
 | paruku | n | park | *park* |
 | muzika | n | music | *música* (the sc→sh filter!) |
-| gurashi | interj | thanks | Spanish *gracias* (grid-adapted) |
+| gurashi | interj | thanks | Es *gracias*, It *grazie*, Pt *graças*, La *gratias* |
 
 ## 8. Qualities — core adjectives
 
@@ -225,127 +225,126 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| roto | adj | red | German *rot*, Dutch *rood*, Swedish *röd*, English *red* |
-| vaito | adj | white | German *weiß*, Dutch *wit*, Swedish *vit*, English *white* |
-| suvato | adj | black | German *schwarz*, Dutch *zwart*, Swedish *svart* |
-| burau | adj | blue | German *blau*, Dutch *blauw*, French *bleu*, English *blue* |
-| gurun | adj | green | German *grün*, Dutch *groen*, Swedish *grön*, English *green* |
-| yero | adj | yellow | English *yellow*, German *gelb*, Dutch *geel*, Swedish *gul* (l→r) |
-| buran | adj | brown | English *brown*, German *braun*, Dutch *bruin*, Swedish *brun* |
-| viora | adj | purple | Latin *viola*, Italian *viola* "purple", French *violet*, German *violett* (l→r) |
-| donka | adj | dark | German *dunkel*, Dutch *donker* |
-| kura | adj | bright, clear | German/Swedish *klar*, Dutch *klaar*, French *clair*, Latin *clarus* |
+| roto | adj | red | De *rot*, Nl *rood*, Sv *röd*, Da/No *rød*, En *red* |
+| vaito | adj | white | De *weiß*, Sv *vit*, Nl *wit*, En *white* |
+| suvato | adj | black | De *schwarz*, Nl *zwart*, Sv/No *svart* |
+| burau | adj | blue | De *blau*, Nl *blauw*, Sv *blå*, Fr *bleu*, En *blue* |
+| gurun | adj | green | De *grün*, Nl *groen*, Sv *grön*, En *green* |
+| geru | adj | yellow | De *gelb*, Nl *geel*, Sv/Da/No *gul*, Is *gulur*, Ru *zholtyy* (same root), En *yellow* |
+| buran | adj | brown | De *braun*, Nl *bruin*, Sv/Da/No *brun*, Fr *brun*, En *brown* |
+| viora | adj | purple | It *viola*, Es *violeta*, De *violett*, Ru *fioletovyy* (l→r) |
+| donka | adj | dark | De *dunkel*, Nl *donker*, Sv *dunkel* |
+| kura | adj | bright, clear | La *clarus*, Es *claro*, It *chiaro*, De/Sv/Da/No *klar*, Nl *klaar*, En *clear* |
 
 ### Size & weight & temperature
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| guroto | adj | big | German *groß*, Dutch *groot*, English *great* |
-| piti | adj | small | French *petit*, Catalan *petit*, English *petite* |
-| rongo | adj | long | German/Dutch *lang*, Swedish *lång*, French *long*, Italian *lungo* (l→r) |
-| kuta | adj | short | German *kurz*, Dutch/Swedish *kort*, Latin *curtus*, Italian *corto* |
-| peza | adj | heavy | Spanish/Portuguese *pesado*, Italian *pesante*, French *pesant* |
-| reti | adj | light-weight | Swedish *lätt*, Norwegian *lett*, German *leicht*, Dutch *licht* (l→r) |
-| heisu | adj | hot | German *heiß*, Dutch *heet*, Swedish *het*, English *hot* |
-| korudo | adj | cold | Danish *kold*, Norwegian *kald*, German *kalt*, Dutch *koud*, English *cold* |
-| varumu | adj | warm | German/Dutch *warm*, Swedish *varm*, English *warm* |
+| guroto | adj | big | De *groß*, Nl *groot*, En *great* |
+| piti | adj | small | Fr *petit*, Ca *petit*, En *petite, petty* |
+| rongo | adj | long | De/Nl *lang*, Sv *lång*, En *long*, La *longus* |
+| kuta | adj | short | De *kurz*, Nl/Sv/Da *kort*, La *curtus*, It/Es *corto*, Ru *korotkiy* |
+| peza | adj | heavy | Es/Pt *pesado*, It *pesante* |
+| reti | adj | light, easy | De *leicht*, Sv *lätt*, Da *let*, No *lett*, Ru *lyogkiy*, Nl *licht*, En *light*; in German, Swedish, Danish, Norwegian and Russian one word means both "light" and "easy", so *reti* does too |
+| heisu | adj | hot | De *heiß*, Nl *heet*, Sv *het*, En *hot* |
+| korudo | adj | cold | En *cold*, De *kalt*, Nl *koud*, Sv *kall* |
+| varumu | adj | warm | De/Nl/En *warm*, Sv/Da/No *varm* |
 
 ### Evaluation & price
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| gudo | adj | good | German *gut*, Dutch *goed*, Swedish *god*, English *good* |
-| bado | adj | bad | English *bad*; Persian *bad* "bad" (unrelated, Urdu/Hindi *bad-* as in *badnaam*) |
-| gusuta | adj | delicious | Spanish/Italian *gusto*, Italian *gustoso*, Portuguese *gostoso* "tasty", French *goût* |
-| yaka | adj | gross | Dutch *jakkes* "yuck!", English *yuck* |
-| bera | adj | beautiful | Italian *bella*, French *belle*, Spanish *bello*, Portuguese *bela* (l→r) |
-| aguri | adj | ugly | English *ugly*, from Old Norse *uggligr* "dreadful" |
-| rein | adj | clean | German *rein*, Dutch *rein* "pure, clean", Swedish/Norwegian *ren* |
-| muka | adj | dirty | English *muck*, Norwegian *møkk*, Danish *møg* "muck, dung" |
-| izi | adj | easy | English *easy*; global slang loan (Russian/Spanish/Polish gamer slang *izi*) |
-| difi | adj | difficult | French/Italian *difficile*, Spanish *difícil*, English *difficult* |
-| sinpe | adj | simple, plain | German/Dutch/Swedish *simpel*, French *simple*, Spanish *simple* |
-| dure | adj | expensive | Dutch *duur*, German *teuer*, Swedish/Norwegian/Danish *dyr* |
-| chipu | adj | cheap | English *cheap*; same old trade root as German *kaufen*, Dutch *(goed)koop*, Russian *kupit'* |
+| gudo | adj | good | De *gut*, Nl *goed*, Sv/Da/No *god*, En *good* |
+| maru | adj | bad | Es *malo*, It *male*, Pt *mau*, Fr *mal*, La *malus*, and the international prefix *mal-* (De *Malheur*, En *malware*) |
+| gusuta | adj | delicious | Es/It *gusto*, It *gustoso*, Pt *gostoso* "tasty", Fr *goût* (also in §4) |
+| ekeru | adj | gross | De *ekelig*, Sv *äcklig*, Da *ækel*, Nl *akelig* (nasty) |
+| bera | adj | beautiful | It *bella*, Es *bello*, Fr *belle*, Pt *belo* |
+| gurimu | adj | ugly | Da/No *grim* "ugly", Sv *grym* "cruel", De/Nl *grimmig*, En *grim* |
+| rein | adj | clean | De/Nl *rein* "clean, pure", Sv/Da/No *ren* |
+| sumutsu | adj | dirty | Sv *smutsig* "dirty", De *schmutzig*, Da *smudsig*, No *smussig*, En *smut* |
+| difi | adj | difficult | La *difficilis*, Fr/It *difficile*, Es *difícil*, En *difficult* |
+| sinpe | adj | simple, plain | Fr/Es *simple*, De/Nl/Sv *simpel* |
+| dure | adj | expensive | Nl *duur*, De *teuer*, Sv/Da/No *dyr*, En *dear* (old sense "costly") |
+| birigu | adj | cheap | De/Sv/Da/No *billig* |
 
 ### Speed, strength, age & sameness
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| rapa | adj | fast | Latin *rapidus*, French *rapide*, Italian/Spanish *rapido/rápido*, English *rapid* |
-| suro | adj | slow | English *slow*, Dutch *sloom*, Swedish *slö* "dull" (l→r) |
-| sutaku | adj | strong | German/Swedish *stark*, Dutch *sterk* |
-| debi | adj | weak | Latin *debilis*, Spanish *débil*, Italian *debole*, French *débile* |
-| nova | adj | new | Latin *novus/nova*, Russian *novaya*, Polish *nowa*, Portuguese *nova* |
-| aruto | adj | old | German *alt*, Dutch *oud* (older *alt*), Scots *auld*, English *old* (l→r) |
-| samu | adj | same | Swedish *samma*, Norwegian/Danish *samme*, English *same* |
-| varia | adj | different | Latin *varius*, Italian/Spanish *vario*, French *varié*, English *various* |
+| rapa | adj | fast | Es *rápido*, It *rapido*, Fr *rapide*, En *rapid* |
+| rangusa | adj | slow | De *langsam*, Nl *langzaam*, Sv *långsam*, Da/No *langsom* |
+| sutaku | adj | strong | De/Sv *stark*, Nl *sterk*, Da *stærk* |
+| debi | adj | weak | Es/Pt *débil*, It *debole*, Fr *débile*, La *debilis* |
+| nova | adj | new | La *novus*, Ru *novyy*, Pl *nowy*, It *nuovo*, De *neu*, Sv *ny*, En *new* |
+| aruto | adj | old | De *alt*, En *old*, Nl *oud* (same root) |
+| samu | adj | same | Sv *samma*, Da/No *samme*, En *same*, Ru *samyy* "the very" |
+| varia | adj | different | La *varius*, Es/It *vario* |
 
 ### Emotion & manner
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| hapi | adj | happy | English *happy*, from Old Norse *happ* "luck" |
-| sadu | adj | sad | English *sad*, German *satt*, Dutch *zat* (same root, "full, sated") |
-| amusa | adj | fun | French *amusant*, German *amüsant*, Dutch *amusant*, English *amusing* |
-| tima | adj | scared | Latin *timor*, Spanish *temer*, Italian *timido*, English *timid* |
-| ira | adj | angry | Latin *ira*, Spanish/Italian/Portuguese *ira* "anger", English *ire* |
-| sira | adj | quiet | Latin *silere*, Spanish *silencio*, French *silence* (l→r, truncated) |
-| rauto | adj | noisy | German *laut*, Dutch *luid*, English *loud* (l→r) |
-| kuti | adj | cute | English *cute*; Tagalog *kyut* (loan) |
-| rika | adj | rich | German *reich*, Dutch *rijk*, Swedish *rik*, Spanish *rico*, French *riche* |
-| pora | adj | poor | English *poor*; French *pauvre*, Spanish *pobre* share only p- |
-| foru | adj | full | German *voll*, Dutch *vol*, Swedish/Norwegian *full* (l→r) |
-| vaki | adj | empty | Spanish *vacío*, Portuguese *vazio*, Latin *vacuus*, English *vacant* |
-| subera | adj | wonderful | French *superbe*, Italian *superbo*, Latin *superbus* (p→b) |
-| sunda | adj | healthy | German *gesund*, Dutch *gezond*, Swedish *sund*, English *sound* (of body) (also listed in §5) |
-| fati | adj | tired | French *fatigué*, Italian *fatica*, Spanish *fatigado*, English *fatigue* (also listed in §5) |
+| gurado | adj | happy | Sv/Da/No *glad* "happy", Is *glaður*, En *glad* |
+| torisuto | adj | sad | Fr/Es/It/Pt *triste*, Nl *triest*, Da/No *trist* |
+| amusa | adj | fun | Fr/Nl *amusant*, De *amüsant*, En *amusing* |
+| tima | adj | scared | La *timere* "to fear", It *temere*, Es *temer*, Fr *timide* |
+| ira | adj | angry | La/Es/It *ira* "anger", En *ire* |
+| sira | adj | quiet | La *silere* "be silent", Es *silencio*, It *silenzio*, En *silent* (l→r) |
+| rauto | adj | noisy | De *laut*, Nl *luid*, En *loud* (l→r) |
+| sote | adj | cute | Sv *söt*, No *søt*, Da *sød* (each "cute" and "sweet"), De *süß*, Nl *zoet*, En *sweet* |
+| rika | adj | rich | De *reich*, Nl *rijk*, Sv *rik*, Es *rico*, Fr *riche*, En *rich* |
+| pobure | adj | poor | Es/Pt *pobre*, It *povero*, Fr *pauvre*, La *pauper* |
+| foru | adj | full | Sv *full*, De *voll*, Nl *vol*, Da *fuld*, En *full* |
+| vaki | adj | empty | La *vacuus*, Es *vacío*, It *vuoto*, En *vacant* |
+| subera | adj | wonderful | La *superbus*, It *superbo*, Fr *superbe*, En *superb* |
+| sunda | adj | healthy | *gesund*, *gezond*, *sund*, English *sound* (also listed in §5) |
+| fati | adj | tired | Fr *fatigué*, Es *fatigado*, It *affaticato*, En *fatigue* (also listed in §5) |
 
 ### Added 2026-12-12
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| yungu | adj | young | English *young*, German *jung*, Dutch *jong*, Swedish *ung*, Latin *iuvenis* |
-| hogu | adj | high, tall | German *hoch*, Dutch *hoog*, Swedish *hög*, English *high* |
-| vare | adj | true, real | German *wahr*, Dutch *waar*, Latin *verus*, Russian *verny*, French *vrai* |
-| harudo | adj | hard | English *hard*, German *hart*, Dutch *hard*, Swedish *hård* |
-| vaiku | adj | soft | German *weich*, Dutch *week*, Swedish *vek* |
+| yungu | adj | young | En *young*, De *jung*, Nl *jong*, Sv *ung*, La *iuvenis* |
+| hogu | adj | high, tall | De *hoch*, Nl *hoog*, Sv *hög*, En *high* |
+| vare | adj | true, real | De *wahr*, Nl *waar*, La *verus*, Ru *verny*, Fr *vrai* |
+| harudo | adj | hard | En *hard*, De *hart*, Nl *hard*, Sv *hård* |
+| vaiku | adj | soft | De *weich*, Nl *week*, Sv *vek* |
 
-**Count: 60 here**, plus more adjectives in Part 2 (§25 and others marked *adj*). Adjectives are an open class: new ones can be added like any other word.
+**Count: 59 here** (*izi* "easy" was merged into *reti* on 2026-12-13), plus more adjectives in Part 2 (§25 and others marked *adj*). Adjectives are an open class: new ones can be added like any other word.
 
 ## 9. Verbs (core ~75)
 
 | Word | Meaning | Etymology |
 |---|---|---|
-| veda | see | *ver/videre* |
+| veda | see | La *videre*, Es *ver*, Ru *videt'*, Pl *widzieć*, Cs *vidět* |
 | hore | hear, listen | *hören*, *horen*, *høre*, *hear* |
-| taruku | speak | *talk*, Swedish *tala*, Dutch *taal* |
+| tara | speak, talk | Sv/Is *tala*, Da/No *tale*, Nl *taal* (language), De *erzählen* (tell), En *tale*, *tell* |
 | sage | say | *sagen*, *zeggen*, *say*, *sige* |
 | va | go | *va/vas* |
 | komen | come | *kommen*, *komen*, *komme*, *come* |
 | maka | do, make | *machen*, *maken*, *make* |
-| esuta | exist, be (located) | Russian *est'* "there is", *ist*, *est* |
+| esuta | exist, be (located) | Es/Pt *estar, está* "be (somewhere)", Ru *est'* "there is", La *est*, De *ist* |
 | verude | become | *werden*, *worden*, *varda* |
 | gibu | give | *give*, *geben*, *geven*, *gi* |
 | taku | take | *take*, Scandinavian *ta*, *taka* |
-| gurabu | grab, seize | *grab*, Dutch *grabbelen*, *grip* |
+| gurabu | grab, seize | Sv *grabba*, Nl *grabbelen*, En *grab* |
 | habe | have | *haben*, *hebben*, *have* |
-| eda | eat | Russian *eda* "food", *eat/essen/eten* |
+| eda | eat | Ru *eda* "food", *est'* "eat", Pl *jeść*, La *edere*, De *essen*, Nl *eten*, Sv *äta*, En *eat* (one root) |
 | dirinka | drink | *drink*, *trinken*, *drinken*, *dricka* |
 | koke | cook | *cook*, *kochen*, *koken*, *koka* |
-| sutan | stand, rise | *levantar/lever* |
+| sutan | stand, rise | En *stand*, De *stehen*, Nl *staan*, Sv/Da/No *stå*, Ru *stoyat'*, La *stare* |
 | sitsu | sit | *sitzen*, *sit*, *zitten*, *sitte*, Slavic *sidet'* |
 | rija | ride (a vehicle, a horse) | *ride/reiten* |
 | wanda | walk | *wander*, *wandern*, *wandelen*, *vandre* |
 | ran | run | *run*, *rennen*, *renne* |
 | furai | fly | *fly*, *fliegen*, *vliegen*, *flyga* |
 | suimu | swim | *swim*, *schwimmen*, *zwemmen*, *svømme* |
-| kuraimu | climb | *climb*, *klimmen*, *klimmen* |
-| daun | descend, go down | *down*, *daunen* |
+| kurimu | climb | Nl *klimmen*, De *klimmen* (*erklimmen*), En *climb* |
+| nere | descend, go down | Nl *neer*, Sv *ner/ned*, Da/No *ned*, De *nieder*, En *nether* |
 | intora | enter | *entrare/intrar* |
 | ekuso | exit | *exire/exodus* |
-| pusha | push | *premer/press* |
-| puru | pull | *pull* |
+| pusha | push | Fr *pousser*, La *pulsare*, En *push* |
+| toreke | pull | Nl *trekken*, Da *trække*, No *trekke*, Low German *trecken*, En *trek* |
 | kupa | buy | *kaufen/kopen/köpa*, Slavic *kupit'* |
 | seru | sell | *sell*, *selge*, *sälja* |
 | bureku | break | *break*, *brechen*, *breken*, *brekke* |
@@ -353,38 +352,38 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | rese | read | *lesen*, *lezen*, *lese*, *läsa* |
 | shibo | write | *schreiben/schrijven/skrive*, *scribo* (the sk→sh filter!) |
 | apuna | learn | *aprender* |
-| dosa | teach | *docere/dose* |
+| dosa | teach | La *docere*; Nl/Sv *docent* (teacher), De *Dozent*, It/Es *docente* |
 | supiru | play | *spielen*, *spelen*, *spille* |
-| roba | work | Slavic *rabota* "work" (cf. *robot*) |
+| roba | work | Ru *rabota*, Pl *robota*, Cs *robota* (cf. *robot*); De *Arbeit*, Nl *arbeid* share the root |
 | doma | sleep | *dormire* |
 | veka | wake | *wake/wecken/wekken/vekke* |
 | mori | die | *mori/mourir* |
 | viva | live | *vivere* |
-| rafu | laugh | *laugh*, *lachen* |
+| raha | laugh | De/Nl *lachen*, Old English *hliehhan* |
 | pura | cry | Slavic *plakat'* "cry", *plorar* |
 | singa | sing | *sing*, *singen*, *zingen*, *synge* |
-| dansa | dance | *danza* |
+| dansa | dance | Sv *dansa*, Nl/Da/No *dans*, De *tanzen*, Fr *danser*, It *danzare* |
 | denke | think | *denken*, *denken*, *tenke*, *think* |
 | kena | know | *kennen*, *kenne*, *know*, Slavic *znat'* |
 | kapi | understand | *capire/capisci* |
 | fageta | forget | *forget*, *vergessen*, *vergeten* |
 | kereda | believe | *credere* |
 | ribu | love | *lieben*, *love*, Slavic *lyubit'* |
-| raiku | like, please | *like*, *lijken* |
+| mage | like | De *mögen* (*ich mag* "I like"), Nl *mogen* (*ik mag hem* "I like him") |
 | hasa | hate, dislike | *hate*, *hassen*, *haten*, *hata* |
 | vori | want | *wollen/willen*, Swedish *vilja*, Latin *volo* |
-| nida | need | *need*, *nodig*, *nöd* |
+| nodi | need | Nl *nodig*, De *nötig* "needed", Sv *nöd*, De *Not* "need"; En *need* shares the root |
 | kan | can, be able | *can*, *kann*, *kan*, *kunnen* |
 | muse | must | *must*, *müssen*, *moeten*, *måste* |
 | herupu | help | *help*, *helfen*, *helpen*, *hjälpa* |
 | venta | wait | Swedish *vänta*, *vente*, *wait*, *warten* |
 | open | open | *open*, *öffnen*, *open*, *åpne* |
-| shuda | close, shut | *shut* |
+| suruta | close, shut | Nl *sluiten*, De *schließen*, Sv *sluta*, Da/No *slutte* |
 | win | win | *win*, *gewinnen*, *winnen*, *vinne* |
-| ruzu | lose | *lose*, *verlieren*, *verliezen*, *los* |
+| feriru | lose | De *verlieren*, Nl *verliezen*, Sv *förlora* |
 | furaga | request, ask for | *fragen*, *vragen*, *fråga* |
 | fare | fall (rain etc.) | *fall*, *fallen*, *vallen*, *falle* |
-| radia | shine | *brillar/briller* |
+| radia | shine | La *radiare*, It *radiare*, Es *radiante*, En *radiate* |
 | difera | differ, be wrong | *diferir/differ* |
 
 ## 10. Time & numbers
@@ -399,8 +398,8 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | nun | adv | now | German *nun*, Dutch *nu*, *now* |
 | hoite | adv | today | *heute*, *heden*, *today* |
 | gesuta | adv | yesterday | *gestern*, *gisteren*, *yester-* |
-| tumoro | adv | tomorrow | *tomorrow*, *morgen* |
-| dia | n | day | *día* |
+| imogen | adv | tomorrow | Sv *i morgon*, Da/No *i morgen*, Is *á morgun*, De/Nl *morgen*: "in the morning" → "tomorrow". One word, so it never clashes with *in-mogen* "in the morning" |
+| dagu | n | day | Nl/Sv/Da/No *dag*, De *Tag*, Is *dagur*, En *day* |
 | nota | n | night | *night/Nacht/natt*, Slavic *noch'*, Spanish *noche* |
 | mogen | n | morning | *morning*, *Morgen*, *morgen* |
 | aben | n | evening | *Abend*, *avond*, *aften* |
@@ -412,22 +411,22 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | wen | int | when | *when*, *wann*, *wanneer* |
 | wa | int | why | *waarom*, *warum*, *why* (clipped) |
 | aga | conj | if (ends its clause) | Hindi/Urdu/Persian *agar*, Turkish *eğer*, Kazakh *eger* |
-| pusu | adv | more | *plus/più* |
+| mera | adv | more | Sv *mer/mera*, Da/No *mere*, Nl *meer*, De *mehr*, En *more* |
 | masima | adv | most | *máximo* |
 
 ## 11. Grammar words (cross-reference, full tables in 02-grammar.md)
 
-- Particles (10): **su obu tema de go bi kue anka e ya**
+- Particles (10): **su obu tema de na bi kue anka e ya**; *na* "to, toward" from Ru/Pl/Cs *na* "onto, to", Nl *naar*, De *nach*
 - Prefixes (invented, from the *z, j, ny* rows no root uses): **zo-** past, **zi-** future, **nyu-** not, **ju-** plural
 - Politeness: **po** (from *please / por favor / pozhaluysta*)
 - Yes/no: **ya / nei** (*ja / nein, nee, nei*); *ya* at the end of a sentence is the tag "right?" (German *..., ja?*)
-- Question words: **hu** who, **wea** where, **wato** what/which, **wen** when, **wa** why, **hau** how
+- Question words: **wi** who, **wara** where, **wato** what/which, **wen** when, **wa** why, **hu** how
 - Demonstratives: **dito** this (Dutch *dit*), **dato** that (Dutch *dat*, German *das*, English *that*)
 - Connectors: **e** and, **o** or (Spanish/Italian *o*, Portuguese *ou*, Latin *aut*), **aba** but (*aber*), **kauza** because (Latin *causa*, Italian *causa*, English *because*), **aga** if (ends its clause), **dato** that (relative: *[clause] dato NOUN*), **samu** same, **difera** differ
-- Comparison: **pusu ... dan** more...than (*than / dan*), **masima** most
+- Comparison: **mera ... dan** more...than (*mehr / meer / mer* ... *dan*), **masima** most
 - Locative prefix: **in-** (in)
-- Prepositions (11): **poru kontora minu bifo posu supura subu toran intera fon** (+ locative in-); *minu* "without" from *minus*, *bifo* "before" from *before / vor / voor*, *fon* "from" from *von / van / från* (added 2026-12-12)
-- Interjections: **hayo** hello (Germanic *hallo*, Dutch *hoi*), **chao** bye (Italian *ciao*), **gurashi** thanks, **verukon** welcome (*willkommen / welkom / välkommen*), **sori** sorry (English *sorry*, used worldwide), **venta!** wait!, **aa** ah (international *ah*), **vau** wow (wow → vau)
+- Prepositions (11): **poru kontora minu bifo posu supura subu toran intera fon** (+ locative in-); *minu* "without" from *minus*, *bifo* "before" from De *bevor*, En *before*, Nl *voor*, *fon* "from" from De *von*, Nl *van*, Sv *från* (added 2026-12-12)
+- Interjections: **hayo** hello (Germanic *hallo*, Dutch *hoi*), **chao** bye (Italian *ciao*), **gurashi** thanks (*gracias / grazie*), **verukon** welcome (*willkommen / welkom / välkommen*), **padon** sorry (Fr/Nl *pardon*, De *Pardon*, Es *perdón*, It *perdono*), **venta!** wait!, **aa** ah (international *ah*), **vau** wow (wow → vau)
 
 ## 12. Sample derivation (composition in action)
 
@@ -438,7 +437,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | noma de kato | the cat's name (name of cat) | N de N |
 | ju-peson | people | plural prefix |
 | guroto verude | become big | ADJ + verude |
-| pusu dure | more expensive | pusu + ADJ |
+| mera dure | more expensive | mera + ADJ |
 | nota nota | night after night | reduplication |
 | un-esu | first (ordinal) | N + -esu |
 | mogen gudo! | good morning! | N + ADJ |
@@ -446,7 +445,7 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 
 ## Part 2 — The 2026-12 expansion (toward 1,000 words)
 
-Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules are the same as for the core (see the word suggester, `prompts/ringa-word-suggester.md`): roots that more than one language family recognizes, Germanic first, Slavic where it reaches further, global loans where the world already shares a word; no English-only roots (Dutch- or German-only roots are allowed); no Japanese words; grammar words invented; jobs and partners neutral; family words in -o / -a / -u sets. Every word passed `python3 tools/check_ringa.py --candidate`, and no new root starts with the *z, j* or *ny* rows that the prefixes use.
+Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 after the 2026-12-13 core audit). The rules are the same as for the core (see the word suggester, `prompts/ringa-word-suggester.md`): roots that more than one language family recognizes, Germanic first, Slavic where it reaches further, global loans where the world already shares a word; no English-only roots (Dutch- or German-only roots are allowed); no Japanese words; grammar words invented; jobs and partners neutral; family words in -o / -a / -u sets. Every word passed `python3 tools/check_ringa.py --candidate`, and no new root starts with the *z, j* or *ny* rows that the prefixes use.
 
 **Etymology key:** En English, De German, Nl Dutch, Sv Swedish, No Norwegian, Da Danish, Is Icelandic, Ru Russian, Pl Polish, Cs Czech, Uk Ukrainian, Sr Serbian, La Latin, Gr Greek, Fr French, Es Spanish, It Italian, Hu Hungarian, Ar Arabic, Fa Persian, Tr Turkish. "the other branch" names a language that uses an unrelated word.
 
@@ -491,7 +490,6 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | godu | n | god, deity | En *god*, De *Gott*, Nl *god*, Sv/No *gud* |
 | engeru | n | angel | De *Engel*, Nl *engel*, Sv *ängel*, En *angel*, Ru *angel* |
 | geisu | n | spirit, mind, ghost | De *Geist*, Nl *geest*, En *ghost* |
-| himeru | n | heaven | De *Himmel*, Nl *hemel*, Sv *himmel*, En *heaven* |
 | heru | n | hell | En *hell*, De *Hölle*, Nl *hel*, Sv *helvete*, Is *hel* |
 | shure | n | school | De *Schule*, Nl *school*, Sv *skola*, Ru *shkola*, Pl *szkoła*, En *school*, La *schola* (sk→sh, as in *shibo*) |
 | ofisu | n | office | En *office*, Ru *ofis*, De *Office*, Fr *office* |
@@ -517,7 +515,7 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| mira | n | ant | Nl *mier*, Sv *myra*, Da *myre*, Ru *muravey*, Fa *mur*, En *pismire* (old) |
+| ameize | n | ant | De *Ameise*, En *emmet* (old), Nl *mier* and Sv *myra* are the other branch |
 | supin | n | spider | De *Spinne*, Nl *spin*, Sv *spindel*, En *spin*(ner) |
 | furigu | n | fly (insect) | De *Fliege*, Nl *vlieg*, Sv *fluga*, En *fly* |
 | mugu | n | mosquito, gnat | De *Mücke*, Nl *mug*, Sv *mygga*, En *midge*, Ru *moshka* |
@@ -591,7 +589,7 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | erude | n | earth, ground, soil; the Earth | De *Erde*, Nl *aarde*, Sv *jord*, En *earth* |
 | akuru | n | field (farmland) | De *Acker*, Nl *akker*, Sv *åker*, En *acre*, La *ager* |
 | hugeru | n | hill | De *Hügel*, Nl *heuvel*, En *hill*, Sv *hög* "mound" |
-| taru | n | valley | De *Tal*, Nl *dal*, Sv *dal*, En *dale*, Ru *dol* "vale" (an unrelated Japanese *taru* "barrel" exists) |
+| doru | n | valley | Ru *dol* "vale", De *Tal*, Nl/Sv *dal*, En *dale* |
 | rako | n | lake | La *lacus*, En *lake*, It/Es *lago*, Fr *lac*, Ru *ozero* is the other branch |
 | kusuto | n | coast, shore, beach | De *Küste*, Nl *kust*, Sv *kust*, En *coast*, La *costa* |
 | eiran | n | island | Nl *eiland*, En *island*, Is *eyland* |
@@ -651,7 +649,7 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | tsaun | n | fence | De *Zaun*, Nl *tuin* (garden), En *town* (originally "fenced place") |
 | garuten | n | garden | De *Garten*, Nl *gaard*, Sv *gård*, En *garden*, Ru *gorod* (cognate) |
 | raumu | n | room | De *Raum*, Nl *ruimte*, Sv *rum*, En *room* |
-| muru | n | wall | De *Mauer*, Nl *muur*, Sv *mur*, La *murus* |
+| muro | n | wall | La *murus*, Es/It *muro*, De *Mauer*, Nl *muur*, Sv *mur* |
 | boden | n | floor | De *Boden*, Nl *bodem*, En *bottom* |
 | daha | n | roof | De *Dach*, Nl *dak*, Sv *tak*, En *thatch* |
 | norudu | n | north | En *north*, De *Nord*, Nl *noord*, Sv *nord* |
@@ -673,12 +671,12 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 
 | Word | POS | Meaning | Etymology |
 |---|---|---|---|
-| supu | n | soup | En *soup*, De *Suppe*, Nl *soep*, Sv *soppa*, Ru *sup* |
+| sopa | n | soup | Sv *soppa*, Es/Pt *sopa*, De *Suppe*, Nl *soep*, Ru *sup*, En *soup* |
 | kese | n | cheese | De *Käse*, Nl *kaas*, En *cheese*, La *caseus* |
 | botere | n | butter | De *Butter*, Nl *boter*, En *butter*, Gr *boutyron* |
 | orie | n | oil | Nl *olie*, It *olio*, De *Öl*, Sv *olja*, En *oil* (l→r) |
 | honi | n | honey | En *honey*, De *Honig*, Nl *honing*, Sv *honung* |
-| meru | n | flour, meal | De *Mehl*, Nl *meel*, Sv *mjöl*, En *meal* |
+| mehuru | n | flour, meal | De *Mehl*, Nl *meel*, Sv *mjöl*, En *meal* |
 | kuken | n | cake | De *Kuchen*, Nl *koek*, Sv *kaka*, En *cake* |
 | pefa | n | pepper | En *pepper*, De *Pfeffer*, Nl *peper*, Sv *peppar*, Ru *perets* |
 | sose | n | sauce | De *Soße*, Nl *saus*, Sv *sås*, Ru *sous*, Fr *sauce* |
@@ -982,7 +980,7 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | miriyon | num | million | international *million*: Ru *million*, De *Million* |
 | gantsu | adv | completely, quite, whole | De *ganz*, Nl *gans* (old), Sv *ganska* "quite" |
 | darumu | conj | so, therefore | De *darum*, Nl *daarom*, Sv *därför* |
-| danu | adv | then, after that | De *dann*, Nl *dan*, Sv *då*, En *then* |
+| dane | adv | then, after that | De *dann*, Nl *dan*, Sv *då*, En *then* |
 | sekun | n | second (of time) | international *second*: De *Sekunde*, Ru *sekunda*, Nl *seconde* |
 | minuta | n | minute | international *minute*: Ru *minuta*, De *Minute*, Pl *minuta* |
 | momen | n | moment | international *moment*: De *Moment*, Ru *moment* |
@@ -1053,7 +1051,6 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 | sukeru | n | bowl; shell | De *Schale*, Nl *schaal*, Sv *skål* "bowl", En *shell/scale* |
 | keruze | n | candle | De *Kerze*, Nl *kaars* |
 | sukatu | n | treasure | De *Schatz*, Nl *schat*, Sv *skatt*, En *scot* (as in *scot-free*) |
-| tashe | n | pocket; handbag | De *Tasche*, Nl *tas*, Pl *taszka* (via German) |
 | shuruse | n | apron | De *Schürze*, Nl *schort*, En *shirt/skirt* (same root) |
 | risute | n | list | De *Liste*, Nl *lijst*, Sv *lista*, Ru *list* "sheet", En *list* |
 | sida | n | page; side | Sv *sida*, No/Da *side*, De *Seite*, Nl *zijde*, En *side* |
@@ -1188,8 +1185,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words. The rules
 
 ### Lexicon statistics
 
-- Entries: 1,004 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the 357-word core (§1–§12) plus 647 added on 2026-12-12 (Part 2, §13–§31), each with its etymology.
-- Japanese-derived entries: **0**. International words that Japanese also borrowed (*pan, takusi, kamera, remon*) are kept; Japanese words and particles (*ocha, namae, mori* "forest", *ka, na*) were removed on 2026-11-30. A few new short words happen to match unrelated Japanese words (*man* 10,000, *sori* sled, *sage*, *kan*, *taku*, *futo*); they are kept because their international source is clear.
+- Entries: 1,001 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the core (§1–§12) plus the words added on 2026-12-12 (Part 2, §13–§31), each with its etymology.
+- Japanese-derived entries: **0**. International words that Japanese also borrowed (*pan, takusi, kamera, remon*) are kept; Japanese words and particles (*ocha, namae, mori* "forest", *ka, na*) were removed on 2026-11-30. Since 2026-12-13 a word is judged only by its etymology, not by whether it looks Japanese, so the particle *na* "to" is back with a Slavic/Dutch source. Some short words happen to match unrelated Japanese words (*man* 10,000, *na*, *hara*, *sage*, *kan*, *taku*, *futo*); they are kept because their international source is clear.
 - Every word: grid-legal, no /l/, no clusters, no geminates, no final consonant except n. `tools/check_ringa.py` enforces this and checks that every example sentence uses dictionary words.
 - Gender: neutral by default. Gendered forms exist only for family words and pronouns, each with a neutral -u partner (§1).
 - To coin a new word: take the most internationally recognizable root, run it through the grid (l→r, break clusters with a vowel, truncate to ≤4 morae). See 01-phonology.md §10–11.

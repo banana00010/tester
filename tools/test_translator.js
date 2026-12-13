@@ -18,7 +18,7 @@ const EN2R = [
   ['I can come.', 'Mi su kan komen.'],
   ['I drink coffee and go.', 'Kafe obu mi su dirinka e va.'],
   ['I eat with a fork.', 'Mi su foruka bi eda.'],
-  ['This is more expensive than that.', 'Dito su pusu dure dan dato.'],
+  ['This is more expensive than that.', 'Dito su mera dure dan dato.'],
   ['Three black cats sleep.', 'Tiri kato suvato su doma.'],
   ["I don't know.", 'Mi su nyukena.'],
   ['The dog will not run.', 'Hundo su nyuziran.'],
@@ -28,9 +28,9 @@ const EN2R = [
   ['The cat was big.', 'Kato su zoguroto.'],
   ['This is not a cat.', 'Dito su nyukato.'],
   ['The cat is wet.', 'Kato su nate.'],
-  ['I need help.', 'Herupu obu mi su nida.'],
+  ['I need help.', 'Herupu obu mi su nodi.'],
   ['I write a letter.', 'Burefu obu mi su shibo.'],
-  ['The child goes to school.', 'Kindu su shure go va.'],
+  ['The child goes to school.', 'Kindu su shure na va.'],
   ['All cats sleep.', 'Aro kato su doma.'],
 ];
 const R2EN = [
@@ -39,11 +39,11 @@ const R2EN = [
   ['Mi tema, kafe obu dirinka.', 'I drink coffee.'],
   ['Aba mi su nyuzikomen.', 'But I will not come.'],
   ['Wa nyuzikomen kue?', "Why won't you come?"],
-  ['Dito su pusu dure dan dato.', 'This is more expensive than that.'],
+  ['Dito su mera dure dan dato.', 'This is more expensive than that.'],
   ['noma de kato', "The cat's name."],
   ['Kato su nyuguroto.', 'The cat is not big.'],
   ['Kato su nyuzonate.', 'The cat was not wet.'],
-  ['Herupu obu mi su nida.', 'I need help.'],
+  ['Herupu obu mi su nodi.', 'I need help.'],
 ];
 let fail = 0;
 for (const [en, want] of EN2R) { const got = R.enToRinga(en).ringa; if (got !== want) { fail++; console.log(`FAIL en→ringa  ${en}\n  want ${want}\n  got  ${got}`); } }

@@ -3,7 +3,7 @@
 **Ringa** (from *lingua* → *ringa* — the l→r loan filter in action) is a constructed language that is **Japanese-inspired, not Japanese-borrowed**:
 
 - **The machine is Japanese:** mora timing, a complete filled kana-style syllable grid, CV word shapes ending in vowels or -n, no /l/, clusters shattered with vowel inserts, 1–4 mora words. It *sounds* like Japanese.
-- **The fuel is not:** the grammar words are coined from international material (*su* subject, *obu* object), the four prefixes (*zo-* past, *zi-* future, *nyu-* not, *ju-* plural) are invented so they lean on no language, and the vocabulary is international roots pushed through the Japanese-style filter, balanced across families — *water/Wasser → vata*, *luna → runa*, *book/Buch → buku*, *música → muzika*, *gracias → gurashi*, *Haus → hausu*, Slavic *oko → oko*. No word is taken from Japanese. A few international words also exist in Japanese because Japanese borrowed them too (*pan* "bread", *takusi* "taxi", *kamera* "camera"), and some words sound like an unrelated Japanese word by chance (*man* "man", *sori* "sorry").
+- **The fuel is not:** the grammar words are coined from international material (*su* subject, *obu* object), the four prefixes (*zo-* past, *zi-* future, *nyu-* not, *ju-* plural) are invented so they lean on no language, and the vocabulary is international roots pushed through the Japanese-style filter, balanced across families — *water/Wasser → vata*, *luna → runa*, *book/Buch → buku*, *música → muzika*, *gracias → gurashi*, *Haus → hausu*, Slavic *oko → oko*. No word is taken from Japanese. A few international words also exist in Japanese because Japanese borrowed them too (*pan* "bread", *takusi* "taxi", *kamera* "camera"), and some words sound like an unrelated Japanese word by chance (*man* "man", *hara* "hair").
 - **Far simpler than Japanese:** no conjugation, no politeness registers, no pitch accent, no keigo — about 30 grammar items total.
 - **Borrows from the world:** nursery universals (*mama, papa, opa, oma*), travel words (*takusi, kafe, choko, piza, banana, wifi*), shared Indo-European numerals (*un du tiri fia fifu se sete oto nove deka*).
 - **Gender-neutral by default:** one word for partner, neutral job titles, and a neutral form for every gendered family word and pronoun (*onu* they, *paren* parent, *burudu* sibling).
@@ -17,7 +17,7 @@
 | [PLAN.md](PLAN.md) | Design brief, the v2 rework rationale, research log, decisions, milestones |
 | [01-phonology.md](01-phonology.md) | Vowels, consonants, the complete 115-syllable grid, phonotactics, the l→r loan lens, orthography |
 | [02-grammar.md](02-grammar.md) | OSV order, 10 coined particles, tense/negation/plural prefixes, adjectives, prepositions, clauses |
-| [03-lexicon.md](03-lexicon.md) | 1,004-word dictionary with etymologies, by semantic field (357-word core + the 2026-12 expansion) |
+| [03-lexicon.md](03-lexicon.md) | 1,001-word dictionary with etymologies, by semantic field (357-word core + the 2026-12 expansion) |
 | [04-lessons.md](04-lessons.md) | 10-lesson course with exercises + answer key + graduation text |
 | [05-reference.md](05-reference.md) | One-page cheat sheet: grid, particles, prefixes, 40 power words, courtesy phrases |
 | [06-script.md](06-script.md) | Shibo: the native featural syllabary in brush strokes — 4 heads, 4 changes, voicing marks, 5 stem endings; its Unicode block U+EE00–U+EEFF |
@@ -40,7 +40,7 @@ Ringa is written in **Shibo** — a flowing, brush-written featural syllabary wi
 
 1. **Grid:** every consonant (p b t d k g f v s z sh j h m n ny w r y ts dz ch) × every vowel (a e i o u) — 110 syllables + 5 bare vowels, no gaps, no allophony, no /l/.
 2. **Order:** Object–Subject–Verb. *Apo obu mi su eda.* — "I eat an apple."
-3. **Particles:** su (subj), obu (obj), tema (topic), de (of), go (to), bi (at/with), kue (?), anka (also), e (and), ya (right?).
+3. **Particles:** su (subj), obu (obj), tema (topic), de (of), na (to), bi (at/with), kue (?), anka (also), e (and), ya (right?).
 4. **Prefixes:** zo- past, zi- future, nyu- not, ju- plural. Verbs never conjugate; nouns never decline.
 5. **Adjuncts:** adjectives *after* nouns (*kato suvato* — black cat), prepositions *before* nouns (*in-hausu* — at home), numbers *before* nouns (*tiri kato* — three cats).
 
@@ -49,4 +49,4 @@ Ringa is written in **Shibo** — a flowing, brush-written featural syllabary wi
 - Grammar: ~30 items (see 02-grammar.md §15).
 - Sounds: 22 consonants + 5 vowels, one reading rule each, plus the loan filter (l→r).
 - Core conversation: the top ~120 words.
-- A motivated learner can hold simple conversations after a weekend; the 357-word core is a week of casual study (the full dictionary now has 1,004 words).
+- A motivated learner can hold simple conversations after a weekend; the 357-word core is a week of casual study (the full dictionary now has 1,001 words).

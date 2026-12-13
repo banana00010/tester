@@ -19,7 +19,7 @@ Japanese words.
 | Layer | v1 (wrong) | v2 (right) |
 |---|---|---|
 | Vocabulary | Japanese roots + a few loans | International roots (aqua, lingua, cane, edibile, petite, sol, luna...) pushed through a Japanese-style adaptation machine |
-| Particles | ga o wa no ni ka mo to ne | su obu tema de go bi kue anka e ya (coined, internationally mnemonizable; *ka, na, to* were dropped on 2026-11-30 because they are Japanese particles) |
+| Particles | ga o wa no ni ka mo to ne | su obu tema de na bi kue anka e ya (coined, internationally mnemonizable; *ka, na, to* were dropped on 2026-11-30 because they are Japanese particles; *na* came back on 2026-12-13 as "to, toward" from Slavic *na* and Dutch *naar*, because Blue judges words by etymology, not by whether they look Japanese) |
 | Prefixes | ta- (Japanese past -ta!) | zo- (past), zi- (future), nyu- (negation), ju- (plural): invented, see item 18 (the first v2 set pa- fu- ne- mu- read as clipped English) |
 | Numerals | ichi ni san... | un du tiri fia fifu se sete oto nove deka (shared Indo-European; four and five Germanic) |
 | Copula/existential | aru/iru/desu (Japanese) | esuta (one verb — simpler than Japanese!) |
@@ -40,13 +40,13 @@ Japanese. It just isn't.
 | Sound system based on Japanese | Japanese-style 5-vowel system, mora-timed rhythm, syllabary logic, romaji-like orthography |
 | Simpler grammar than Japanese | No conjugation classes, no verb inflection for person/agreement, no keigo (politeness registers), no clause-final particle stacking rules beyond a fixed small set |
 | Vocabulary from internationally understood words | Nursery words (mama/papa), widespread travel words (takusi/taxi, hotere/hotel, kafe/coffee), animal names chosen for maximum cross-language overlap (kato ← cat/gato/Katze), Romance numerals (un du tiri…) |
-| "Stupidly simple to learn, stupidly detailed" | Tiny closed grammar (10 particles; prefixes pa- / ∅ / fu- for tense, ne- for negation, mu- for plural), but exhaustively documented: full phoneme table with zero gaps, a no-allophony rule for every consonant, full orthography, 1,004-word lexicon (357 core), a native script (Shibo) |
+| "Stupidly simple to learn, stupidly detailed" | Tiny closed grammar (10 particles; prefixes pa- / ∅ / fu- for tense, ne- for negation, mu- for plural), but exhaustively documented: full phoneme table with zero gaps, a no-allophony rule for every consonant, full orthography, 1,001-word lexicon (357 core), a native script (Shibo) |
 | Word order: OSV | Object–Subject–Verb as the basic order |
 | Preposed adpositions | All adpositions are prepositions, none postpositions |
 | Prefix tense | Verbs take tense prefixes, never suffixes |
 | Prefix plurality | Nouns take a plural prefix, never suffixes |
 | Adjectives after nouns | Head-initial NP: NOUN + ADJ |
-| Particles | Grammatical particles carry case/topic/coordination: a Japanese-style *system*, but every particle is coined from international material (su, obu, tema, de, go, bi, kue, anka, e, ya), none is a Japanese particle |
+| Particles | Grammatical particles carry case/topic/coordination: a Japanese-style *system*, but every particle is coined from international material (su, obu, tema, de, na, bi, kue, anka, e, ya), none is a Japanese particle |
 | Full alphabet, no missing entries | The syllable table is completely filled: every consonant combines with every vowel; no Japanese-style holes (\*ti, \*tu, \*si, \*di, \*du, \*hu, \*wi, \*we, etc.); every consonant also has a bare (vowelless) mora |
 
 ## 2. Language Identity
@@ -90,7 +90,7 @@ Before writing 01–05, research and confirm (all done; findings in §7):
 - **No pitch accent, no tone, no vowel devoicing.**
 - **Word order:** OSV, made robust by particles.
 - **Prefixes:** tense zo- (past), ∅ (present/habitual), zi- (future); negation nyu-, always before tense (NEG-TENSE-VERB); plural ju-. Invented from the z/j/ny rows, which no root starts with. No aspect paradigms, no case affixes: case is 100% particles.
-- **Particles:** closed set of 10 (su obu tema de go bi kue anka e ya), each with exactly one function, at most one per noun. None are omissible in writing; omission only allowed in casual speech where context is unambiguous.
+- **Particles:** closed set of 10 (su obu tema de na bi kue anka e ya), each with exactly one function, at most one per noun. None are omissible in writing; omission only allowed in casual speech where context is unambiguous.
 - **Existence/copula:** one verb, *esuta*.
 - **Adjectives:** follow the noun; an open class (the 60-root cap from the first draft was dropped on 2026-12-13; Blue never set it); ADJ + *verude* "become".
 - **Numerals:** shared Indo-European shapes (un du tiri fia fifu se sete oto nove deka; sento 100, kiro 1000), placed before the noun.
@@ -124,7 +124,8 @@ Before writing 01–05, research and confirm (all done; findings in §7):
 17. ✅ Shibo v2 (2026-11-30): the GLM-drawn script was replaced by a new design (06-script.md). A first geometric version was rejected by Blue as runic; the shipped version is a cursive brush script meant to pass for Japanese handwriting while matching no real kana (checked by script against all hiragana and katakana). Head = consonant (bowl, dash, curl, angle by place; tick beside, loop, wave, tick across by manner; two marks = voiced), falling stem = vowel (hook, zig, tick, loop, curl), ring = nothing. Encoded in the Private Use Area at U+EE00–U+EEFF (code point = EE00 + 8 × row + column; free in both CSUR and UCSUR), with a TrueType/WOFF2 font, a live specimen page and a romanization ↔ Shibo converter.
 18. ✅ Vocabulary rebalance (2026-12-01, Blue): the lexicon leaned Romance/Spanish. About 160 of 357 entries were swapped for roots that English, German, Dutch and Scandinavian share, with Slavic roots where they reach further (*vata* water, *hausu* house, *buku* book, *gudo* good, *komen* come, *oko* eye). Rule: keep a word only if speakers of more than one language family would recognize it (so *takusi, radio, nashon, muzika, gurashi* stay). Question words became a w-/h- set (*hu, wato, wea, wen, wai, hau*); *ke* split into *wato* what, *dato* that (relative) and *dan* than; *si* split into *ya* yes and *ifu* if; *vero* became the tag *ya*. Blue rejected the clipped-English prefixes (pa- fu- ne- mu-) and also Germanic and Slavic replacements as not universal, and chose invented prefixes from the empty z/j/ny rows: **zo-** past, **zi-** future (back vowel = behind, front vowel = ahead), **nyu-** not, **ju-** plural.
 19. ✅ Function words re-rooted (2026-12-09, Blue): *ifu* (if) was English only, so it became **aga** (Hindi/Urdu/Persian *agar*, Turkish *eğer*: Indo-Iranian and Turkic, with no Japanese or Romance lean). *wai* (why) became **wa** (from Dutch *waarom* / German *warum*). *wato*, *dato* and *dan* stay: they are Dutch/Afrikaans *wat, dat, dan*, with German *was, das, denn*.
-20. ✅ Dictionary expansion (2026-12-12, Blue): 357 → 1,004 words, every new entry with its etymology (lexicon Part 2, §13–§31). Gaps filled: *burefu* letter (mail), *rita* letter (alphabet), *shure* school, preposition **fon** "from", verbs used as nouns (*herupu* "help"), and descriptions now take the verb prefixes on their first word (*Kato su nyuguroto* "the cat is not big", *zoguroto* "was big"). New adjectives include *yungu, hogu, vare, harudo, vaiku, nate* (wet), *tife* (deep). The 60-adjective cap came from GLM's first draft, not from Blue, and was removed on 2026-12-13.
+20. ✅ Etymology audit (2026-12-13, Blue): every core entry checked against real words in real languages. 40 words that were English-only, mistranslated, or broke the prefix rows were replaced (*hu* → *wi* who, *hau* → *hu* how, *wea* → *wara* where, particle *go* → *na* to, *pusu* → *mera* more, *bado* → *maru* bad, *tumoro* → *imogen* tomorrow, *jusu* → *sapu* juice, …); *izi* "easy" merged into *reti* "light, easy". All §8 adjectives now carry etymologies. Rule: a word is judged by etymology only, never by whether it looks Japanese.
+21. ✅ Dictionary expansion (2026-12-12, Blue): 357 → 1,001 words, every new entry with its etymology (lexicon Part 2, §13–§31). Gaps filled: *burefu* letter (mail), *rita* letter (alphabet), *shure* school, preposition **fon** "from", verbs used as nouns (*herupu* "help"), and descriptions now take the verb prefixes on their first word (*Kato su nyuguroto* "the cat is not big", *zoguroto* "was big"). New adjectives include *yungu, hogu, vare, harudo, vaiku, nate* (wet), *tife* (deep). The 60-adjective cap came from GLM's first draft, not from Blue, and was removed on 2026-12-13.
 
 **v1 (superseded — built as Kotama; the files were later rewritten for v2):**
 

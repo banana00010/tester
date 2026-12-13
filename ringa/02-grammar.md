@@ -70,7 +70,7 @@ Ten particles. Each has exactly one job. Every one is mnemonizable from an inter
 | **obu** | *object* | marks the patient/object | *Apo obu eda.* — Eat an apple. |
 | **tema** | *theme/tema* | marks old/known information; replaces `su`/`obu` | *Apo tema...* — As for the apple... |
 | **de** | *de/di/of* | "of": **possessed de possessor** | *noma de kato* — the cat's name (name of cat) |
-| **go** | *go* | to, toward (goal of motion), at (goal-like location) | *hausu go va* — go to the house |
+| **na** | Ru/Pl/Cs *na* "onto, to", Nl *naar*, De *nach* | to, toward (goal of motion), at (goal-like location) | *hausu na va* — go to the house |
 | **bi** | *by* | at (place of action), by means of | *foruka bi eda* — eat with a fork |
 | **kue** | *question*, Spanish *¿qué?* | makes any statement a yes/no question | *Tu su va kue?* — You're going? |
 | **anka** | *ankaŭ/also* | "also, too" | *mi anka* — me too |
@@ -80,7 +80,7 @@ Ten particles. Each has exactly one job. Every one is mnemonizable from an inter
 ### 2.1 Particle position and stacking ban
 
 - A particle comes **immediately after** its noun (after any adjective: §6).
-- A noun carries **at most one** particle. Never `tema su`, `obu tema`, `go bi`.
+- A noun carries **at most one** particle. Never `tema su`, `obu tema`, `na bi`.
 
 ### 2.2 to vs su vs obu — the only subtle part, made simple
 
@@ -125,7 +125,7 @@ Chain verbs at the end of the clause, joined by *e* or by juxtaposition (the fin
 - **Kafe obu mi su dirinka e va.** — I drink coffee and go.
 - **Want + verb / can + verb / must + verb:** the helper verbs precede the main verb bare: **mi su vori dirinka** — I want to drink; **mi su kan komen** — I can come; **mi su muse komen** — I must come.
 
-Purpose chain: bare verb + **go** + motion verb: **Kafe obu dirinka go va.** — I go in order to drink coffee.
+Purpose chain: bare verb + **na** + motion verb: **Kafe obu dirinka na va.** — I go in order to drink coffee.
 
 ---
 
@@ -134,7 +134,7 @@ Purpose chain: bare verb + **go** + motion verb: **Kafe obu dirinka go va.** —
 Any verb can be used as a noun for its act or its result, with no change at all. It takes particles like any noun:
 
 - **Herupu obu mi su furaga.** — I ask for help. (*herupu* "help" as a noun)
-- **Ruhe obu mi su nida.** — I need a rest.
+- **Ruhe obu mi su nodi.** — I need a rest.
 - **Anto obu onu su zogibu.** — They gave an answer.
 
 A verb-noun never takes *zo-* or *zi-*; those prefixes always mark a verb.
@@ -155,7 +155,7 @@ Prefix **nyu-** (invented) on the verb, before tense (§3):
 - *zoveda* → **nyuzoveda** — did not see
 - *ziveda* → **nyuziveda** — will not see
 
-No root begins with a syllable from the *z, j* or *ny* rows, so a prefix can never be mistaken for the start of a word: *nyunida* is always *nyu-nida* "not need".
+No root begins with a syllable from the *z, j* or *ny* rows, so a prefix can never be mistaken for the start of a word: *nyunodi* is always *nyu-nodi* "not need".
 
 **Why these prefixes?** The old set (*pa- fu- ne- mu-*) read as clipped English words (*past, future, no, multi*). The new set comes from no language. All four sit in the *z, j, ny* rows of the syllable grid, which no root uses, and the tense pair is sound-symbolic: back-vowel *zo-* points behind (past), front-vowel *zi-* points ahead (future).
 
@@ -176,7 +176,7 @@ A sentence with no verb ("X su Y") describes or identifies its subject: **Kato s
 | **Kato su ziguroto.** | The cat will be big. |
 | **Kato su nyuzoguroto.** | The cat was not big. |
 | **Dito su nyukato.** | This is not a cat. |
-| **Dito su nyupusu dure dan dato.** | This is not more expensive than that. |
+| **Dito su nyumera dure dan dato.** | This is not more expensive than that. |
 
 The prefixes do this only in the description slot, at the end of the sentence. Before a noun, an adjective never takes a prefix: *kato guroto* is always "big cat". So *nyuguroto* at the end of a sentence can only mean "is not big". To say "a cat that is not big", use a relative clause (§13): **nyuguroto dato kato**.
 
@@ -194,7 +194,7 @@ The prefixes do this only in the description slot, at the end of the sentence. B
 
 1. Adjectives never inflect. Invariable.
 2. Adjectives are an open class: the core ones are in lexicon §8, more are in Part 2 (§25), and new ones can be added. ADJ + **verude** = become ADJ: *guroto verude* — become big.
-3. Multiple adjectives: opinion → size → color → material (mnemonic **OSSCM**): *kato kuti suvato* — cute black cat.
+3. Multiple adjectives: opinion → size → color → material (mnemonic **OSSCM**): *kato sote suvato* — cute black cat.
 4. Particles attach after the **last element of the NP**, i.e. after the adjective: **Fisu obu kato suvato su zoeda.** — The black cat ate the fish. (NP = *kato suvato*; the particle trails the adjective; the verb is *zo- + eda → zoeda*.)
 
 ## 7. Prepositions (preposed adpositions)
@@ -270,12 +270,12 @@ No verb ever changes for politeness. That's the whole system.
 
 - **Yes/no:** add **kue** at the end: **Tu su komen kue?** — You're coming?
 - **Wh-words** sit where their answer would sit (OSV):
-  - **hu** — who (from *who/wie*): *Hu su veda kue?* — Who sees?
-  - **wea** — where (from *where/waar*): *Wea go va kue?* — Going where?
+  - **wi** — who (from Nl *wie*, De *wer*): *Wi su veda kue?* — Who sees?
+  - **wara** — where (from Nl *waar*, Sv *var*): *Wara na va kue?* — Going where?
   - **wato** — what, which (from *what/wat*): *Wato obu eda kue?* — Eating what?
   - **wen** — when (from *when/wann*): *Wen zikomen kue?* — When will (you) come?
   - **wa** — why (from *waarom/warum*): *Wa nyuzikomen kue?* — Why won't (you) come?
-  - **hau** — how (from *how/hoe*): *Hau maka kue?* — How is it done / what do we do?
+  - **hu** — how (from Nl *hoe*, Sv *hur*): *Hu maka kue?* — How is it done / what do we do?
 - **Answers:** **ya** yes, **nei** no, **mi su nyukena** I don't know.
 
 ## 11. Numbers
@@ -297,7 +297,7 @@ From the numerals that Germanic, Romance and Slavic share (*two/duo/dva, three/t
 
 ## 12. Comparison
 
-- More / than: **pusu ... dan** (*plus* ... *than/dan*): *Dito su pusu dure dan dato.* — This is more expensive than that. (*dito* = this, *dato* = that, *dure* = expensive)
+- More / than: **mera ... dan** (Sv *mera*, Nl *meer*, De *mehr* ... Nl/De *dan*): *Dito su mera dure dan dato.* — This is more expensive than that. (*dito* = this, *dato* = that, *dure* = expensive)
 - Most: **masima** (máximo): *masima dure* — most expensive.
 - Same as: **samu**: *Dito su samu dato.* — This is the same as that.
 
@@ -329,7 +329,7 @@ Ringa is topic-prominent. The most natural speech pattern is:
 
 ## 15. Grammar summary checklist (the total memorization load)
 
-- 10 particles: **su obu tema de go bi kue anka e ya**
+- 10 particles: **su obu tema de na bi kue anka e ya**
 - 3 tense prefixes: **zo-** (past), **∅** (present), **zi-** (future)
 - 1 negation prefix: **nyu-** (also on a description: *Kato su nyuguroto*, §5.1)
 - 1 plural prefix: **ju-**
@@ -337,6 +337,6 @@ Ringa is topic-prominent. The most natural speech pattern is:
 - 1 order: **O-S-V**
 - 1 adjective rule: **NOUN + ADJ**
 - 1 preposition rule: **PREP + NOUN**
-- ~16 question/relative/connective words: **hu wea wato wen wa hau dato dan aba kauza aga pusu masima samu purima**
+- ~16 question/relative/connective words: **wi wara wato wen wa hu dato dan aba kauza aga mera masima samu purima**
 
 **Everything else is vocabulary.** Total grammar to master: about 30 items. Not one of them is Japanese.
