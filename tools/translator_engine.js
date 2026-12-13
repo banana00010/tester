@@ -11,7 +11,7 @@ const FUNC = {
   obu: { p: 'part', g: 'OBJ', m: 'object marker' },
   tema: { p: 'part', g: 'TOPIC', m: 'topic marker' },
   de: { p: 'part', g: 'of', m: 'of (possessed de possessor)' },
-  go: { p: 'part', g: 'to', m: 'to, toward' },
+  na: { p: 'part', g: 'to', m: 'to, toward' },
   bi: { p: 'part', g: 'with/at', m: 'at, by means of' },
   kue: { p: 'part', g: '?', m: 'question marker' },
   anka: { p: 'part', g: 'also', m: 'also, too' },
@@ -24,7 +24,7 @@ const FUNC = {
   kauza: { p: 'conj', g: 'because', m: 'because (ends its clause)' },
   aga: { p: 'conj', g: 'if', m: 'if (ends its clause)' },
   dan: { p: 'conj', g: 'than', m: 'than' },
-  pusu: { p: 'adv', g: 'more', m: 'more' },
+  mera: { p: 'adv', g: 'more', m: 'more' },
   masima: { p: 'adv', g: 'most', m: 'most' },
   poru: { p: 'prep', g: 'for', m: 'for' },
   kontora: { p: 'prep', g: 'against', m: 'against' },
@@ -62,12 +62,12 @@ const EN_EXTRA = {
   mom: 'mama', mum: 'mama', dad: 'papa', kid: 'kindu', boyfriend: 'patonu', girlfriend: 'patonu',
   husband: 'patonu', wife: 'patonu', people: 'peson', grandma: 'oma', grandpa: 'opa', home: 'hausu',
   love: 'ribu', hello: 'hayo', hi: 'hayo', hey: 'hayo', goodbye: 'chao', bye: 'chao', thanks: 'gurashi',
-  sorry: 'sori', welcome: 'verukon', wow: 'vau', ah: 'aa', phone: 'terefon', tv: 'tivi', plane: 'avion',
-  ship: 'boto', street: 'ruta', town: 'dorupu', village: 'dorupu', listen: 'hore', talk: 'taruku',
+  sorry: 'padon', pardon: 'padon', welcome: 'verukon', wow: 'vau', ah: 'aa', phone: 'terefon', tv: 'tivi', plane: 'avion',
+  ship: 'boto', street: 'ruta', town: 'dorupu', village: 'dorupu', listen: 'hore', talk: 'tara',
   shut: 'shuda', close: 'shuda', look: 'veda', watch: 'veda', fix: 'repara', ask: 'furaga', best: 'purima',
   first: 'purima', ill: 'siku', hurt: 'siku', nice: 'gudo', great: 'subera', big: 'guroto', large: 'guroto',
   little: 'piti', tiny: 'piti', hard: 'difi', beast: 'besha', strawberry: 'beri', alcohol: 'vina',
-  liquor: 'vina', drive: 'rija', learn: 'apuna', study: 'apuna', glad: 'hapi', afraid: 'tima', mad: 'ira',
+  liquor: 'vina', drive: 'rija', learn: 'apuna', study: 'apuna', glad: 'gurado', afraid: 'tima', mad: 'ira',
   loud: 'rauto', pretty: 'bera', lovely: 'bera', silent: 'sira', light: null,
 };
 function enLookup(w) {
@@ -180,12 +180,12 @@ const EN = {
   doAux: new Set(['do', 'does', 'did']),
   helper: { can: 'kan', could: 'kan', must: 'muse', should: 'muse' },
   neg: new Set(['not', 'never']),
-  prep: { in: 'in', at: 'in', inside: 'in', on: 'in', to: 'go', into: 'go', toward: 'go', towards: 'go', with: 'bi', by: 'bi',
+  prep: { in: 'in', at: 'in', inside: 'in', on: 'in', to: 'na', into: 'na', toward: 'na', towards: 'na', with: 'bi', by: 'bi',
     for: 'poru', against: 'kontora', without: 'minu', before: 'bifo', after: 'posu', above: 'supura', over: 'supura',
     under: 'subu', below: 'subu', through: 'toran', between: 'intera', of: 'de', from: 'posu?' },
-  wh: { what: 'wato', which: 'wato', who: 'hu', whom: 'hu', where: 'wea', when: 'wen', why: 'wa', how: 'hau' },
-  time: { now: 'nun', today: 'hoite', yesterday: 'gesuta', tomorrow: 'tumoro', tonight: 'nota' },
-  interj: { hello: 'hayo', hi: 'hayo', hey: 'hayo', bye: 'chao', goodbye: 'chao', thanks: 'gurashi', sorry: 'sori',
+  wh: { what: 'wato', which: 'wato', who: 'wi', whom: 'wi', where: 'wara', when: 'wen', why: 'wa', how: 'hu' },
+  time: { now: 'nun', today: 'hoite', yesterday: 'gesuta', tomorrow: 'imogen', tonight: 'nota' },
+  interj: { hello: 'hayo', hi: 'hayo', hey: 'hayo', bye: 'chao', goodbye: 'chao', thanks: 'gurashi', sorry: 'padon', pardon: 'padon',
     welcome: 'verukon', wow: 'vau', ah: 'aa', yes: 'ya', yeah: 'ya', no: 'nei', ok: 'ya', okay: 'ya' },
   sub: { because: 'kauza', if: 'aga', when: 'wen' },
 };
@@ -252,8 +252,8 @@ function translateSentence(toks, end, notes, unknown) {
   // set phrases
   const joined = toks.join(' ');
   const SET = { 'good morning': 'mogen gudo', 'good night': 'nota gudo', 'good evening': 'aben gudo',
-    'good day': 'dia gudo', 'see you': 'chao', 'thank you': 'gurashi', 'you are welcome': 'verukon',
-    'me too': 'mi anka', 'i do not know': 'mi su nyukena', 'excuse me': 'sori', 'how are you': 'tu su hau kue' };
+    'good day': 'dagu gudo', 'see you': 'chao', 'thank you': 'gurashi', 'you are welcome': 'verukon',
+    'me too': 'mi anka', 'i do not know': 'mi su nyukena', 'excuse me': 'padon', 'how are you': 'tu su hu kue' };
   let body;
   if (SET[joined] !== undefined) body = SET[joined] + (SET[joined].endsWith('kue') ? '' : '');
   else if (toks.length) body = translateClauses(toks, end === '?', notes, unknown);
@@ -324,13 +324,13 @@ function parseNP(toks, i, notes, unknown, allowVerbHead) {
     if (EN.pron[w] && !got) { np.pron = EN.pron[w]; got = true; j++; if (w === 'they' || w === 'them') notes.add('they → juonu (several people). For one person, use onu.'); break; }
     const n = numberOf(w);
     if (n && !got) { np.num = n; continue; }
-    if (w === 'more' || w === 'most') { np.comp = w === 'more' ? 'pusu' : 'masima'; continue; }
+    if (w === 'more' || w === 'most') { np.comp = w === 'more' ? 'mera' : 'masima'; continue; }
     const c = classify(w);
     const nextNounish = nounish(toks[j + 1]);
     const adj = pick(c, 'adj');
     const noun = pick(c, 'n');
     if (adj && (!noun || nextNounish) && !(adj.r === 'reti' && !nextNounish && false)) {
-      if (adj.infl === 'comp') np.comp = 'pusu'; if (adj.infl === 'sup') np.comp = 'masima';
+      if (adj.infl === 'comp') np.comp = 'mera'; if (adj.infl === 'sup') np.comp = 'masima';
       np.adjs.push(adj.r); got = got || false;
       if (!nextNounish) { j++; np.adjOnly = !np.noun; break; }
       continue;
@@ -413,7 +413,7 @@ function npRinga(np, opts = {}) {
   if (np.and) s += ' ' + np.and.op + ' ' + npRinga(np.and.np);
   return s;
 }
-const MASS_R = new Set(['vata', 'kafe', 'cha', 'meruku', 'jusu', 'pan', 'rizu', 'mito', 'suka', 'sara', 'vina', 'muzika', 'mone', 'eretiri', 'regen', 'sunegu', 'ribu']);
+const MASS_R = new Set(['vata', 'kafe', 'cha', 'meruku', 'sapu', 'pan', 'rizu', 'meso', 'suka', 'sara', 'vina', 'muzika', 'mone', 'eretiri', 'regen', 'sunegu', 'ribu']);
 
 // One clause: English tokens -> Ringa words.
 const WEATHER = { rain: ['regen', 'fall'], rains: ['regen', 'falls'], rained: ['regen', 'fell'], raining: ['regen', 'falling'],
@@ -472,7 +472,7 @@ function clause(toks, isQ, notes, unknown) {
       if (r) {
         const p = EN.prep[w];
         if (p === 'in') st.loc.push(r[0]);
-        else if (p === 'go') st.goal.push(r[0]);
+        else if (p === 'na') st.goal.push(r[0]);
         else if (p === 'bi') st.instr.push(r[0]);
         else if (p === 'de') { const last = nps[nps.length - 1]; if (last) last.np.poss = { np: r[0] }; }
         else if (p === 'posu?') { notes.add('"from" has no Ringa word yet; used posu (after) for time, or left out.'); }
@@ -520,11 +520,11 @@ function clause(toks, isQ, notes, unknown) {
     if (st.there) { st.subj = all[0]; st.verb = 'esuta'; }
     else if (all.length >= 2) { st.subj = all[0]; st.pred = all[1]; }
     else if (all.length === 1) {
-      if (st.wh && st.wh !== 'wea' && st.wh !== 'hau' && st.wh !== 'wen' && st.wh !== 'wa') { st.subj = all[0]; st.pred = { pron: st.wh }; st.wh = null; }
-      else if (st.loc.length || st.wh === 'wea') { st.subj = all[0]; st.verb = 'esuta'; }
+      if (st.wh && st.wh !== 'wara' && st.wh !== 'hu' && st.wh !== 'wen' && st.wh !== 'wa') { st.subj = all[0]; st.pred = { pron: st.wh }; st.wh = null; }
+      else if (st.loc.length || st.wh === 'wara') { st.subj = all[0]; st.verb = 'esuta'; }
       else st.subj = all[0];
     }
-    if (st.pred && st.pred.adjOnly && st.than) notes.add('Comparison: pusu ADJ dan X = "more ADJ than X".');
+    if (st.pred && st.pred.adjOnly && st.than) notes.add('Comparison: mera ADJ dan X = "more ADJ than X".');
   } else {
     const all = pre.concat(post);
     if (all.length === 1 && !st.helpers.length && !st.wh) return [...st.times, ...st.preps.map(([p, np]) => p + ' ' + npRinga(np)), ...st.loc.map(np => 'in-' + npRinga(np)), npRinga(all[0])].join(' ');
@@ -532,7 +532,7 @@ function clause(toks, isQ, notes, unknown) {
     if (all.length > 1) st.objs.push(...all.slice(1));
   }
   // wh-word role
-  if (st.wh === 'wato' || st.wh === 'hu') {
+  if (st.wh === 'wato' || st.wh === 'wi') {
     const whWord = st.whNP ? npRinga({ ...st.whNP, dem: null, adjs: st.whNP.adjs }).replace(/^/, 'wato ') : st.wh;
     if (st.verb && st.subj && !auxFirst) { st.objs.unshift({ pron: st.subj === null ? null : null, raw: npRinga(st.subj) }); st.subj = { raw: whWord }; st.objs.shift(); st.objs = [st.objs.length ? st.objs[0] : null].filter(Boolean).concat(); st.subj = { raw: whWord }; st.whAsSubj = true; }
     else if (st.verb && !st.subj && !auxFirst) { st.subj = { raw: whWord }; }
@@ -547,13 +547,13 @@ function clause(toks, isQ, notes, unknown) {
   // build
   const out = [];
   for (const t of st.times) out.push(t);
-  if (st.wh && st.wh !== 'wea') out.push(st.wh);
+  if (st.wh && st.wh !== 'wara') out.push(st.wh);
   for (const [p, np] of st.preps) out.push(p + ' ' + npRinga(np) + (st.subj || st.objs.length ? ',' : ''));
   for (const np of st.loc) out.push('in-' + npRinga(np) + (st.subj || st.objs.length ? ',' : ''));
   for (const o of st.objs) out.push((o.raw || npRinga(o)) + ' obu');
   if (st.subj) out.push((st.subj.raw || npRinga(st.subj)) + ' su');
-  if (st.wh === 'wea') out.push(st.verb && MOTION.has(st.verb) ? 'wea go' : 'wea');
-  for (const g of st.goal) out.push(npRinga(g) + ' go');
+  if (st.wh === 'wara') out.push(st.verb && MOTION.has(st.verb) ? 'wara na' : 'wara');
+  for (const g of st.goal) out.push(npRinga(g) + ' na');
   for (const g of st.instr) out.push(npRinga(g) + ' bi');
   if (st.also) out.push('anka');
   const prefix = (st.neg ? 'nyu' : '') + st.tense;
@@ -654,14 +654,14 @@ function ringaGloss(text) {
       const o = { w: t, g: glossOf(a), role: '', pos: posOf(a), a, unknown: !a.func && a.num === null && !a.entries.length };
       out.push(o);
       if (a.func && a.func.p === 'part') {
-        const role = { su: 'subj', obu: 'obj', tema: 'topic', go: 'goal', bi: 'goal', de: '' }[t.toLowerCase()];
+        const role = { su: 'subj', obu: 'obj', tema: 'topic', na: 'goal', bi: 'goal', de: '' }[t.toLowerCase()];
         o.role = 'part';
         if (role === '') continue;          // "de" keeps building the same phrase
         flush(role || 'other');
         continue;
       }
       if (a.loc) { o.role = 'goal'; continue; }
-      if (posOf(a) === 'adv' && !['pusu', 'masima'].includes(a.root) || posOf(a) === 'interj' || posOf(a) === 'int' && !chunk.length) { o.role = 'other'; continue; }
+      if (posOf(a) === 'adv' && !['mera', 'masima'].includes(a.root) || posOf(a) === 'interj' || posOf(a) === 'int' && !chunk.length) { o.role = 'other'; continue; }
       if (posOf(a) === 'v') { o.role = 'verb'; flush('other'); continue; }
       chunk.push(o);
     }
@@ -685,11 +685,11 @@ function rSentence(s, notes, unknown) {
     k > 0 && /^[A-Z]/.test(t) && !isKnown(t) ? '«' + t + '»' : t.toLowerCase());
   // interjections up front
   const pre = [];
-  const INTJ = { hayo: 'Hello', chao: 'Bye', gurashi: 'Thank you', sori: 'Sorry', verukon: 'Welcome', vau: 'Wow', aa: 'Ah', ya: 'Yes', nei: 'No' };
+  const INTJ = { hayo: 'Hello', chao: 'Bye', gurashi: 'Thank you', padon: 'Sorry', verukon: 'Welcome', vau: 'Wow', aa: 'Ah', ya: 'Yes', nei: 'No' };
   while (toks.length && (INTJ[toks[0]] || toks[0] === ',') && !(toks[1] && ['su', 'obu', 'tema'].includes(toks[1]))) {
     const t = toks.shift(); if (t !== ',') pre.push(INTJ[t]);
   }
-  const SETR = { 'mogen gudo': 'Good morning', 'nota gudo': 'Good night', 'aben gudo': 'Good evening', 'dia gudo': 'Good day', 'mi anka': 'Me too' };
+  const SETR = { 'mogen gudo': 'Good morning', 'nota gudo': 'Good night', 'aben gudo': 'Good evening', 'dagu gudo': 'Good day', 'mi anka': 'Me too' };
   let body = '';
   if (SETR[toks.join(' ')]) body = SETR[toks.join(' ')];
   else if (toks.length) body = rClauses(toks, end === '?' || toks[toks.length - 1] === 'kue', notes, unknown);
@@ -724,7 +724,7 @@ const PRON_EN = { mi: ['I', 'me', 'my', '1s'], tu: ['you', 'you', 'your', '2'], 
   ono: ['he', 'him', 'his', '3s'], ona: ['she', 'her', 'her', '3s'], eto: ['it', 'it', 'its', '3s'], jumi: ['we', 'us', 'our', '1p'],
   jutu: ['you', 'you', 'your', '2'], juonu: ['they', 'them', 'their', '3p'], juono: ['they', 'them', 'their', '3p'],
   juona: ['they', 'them', 'their', '3p'], dito: ['this', 'this', null, '3s'], dato: ['that', 'that', null, '3s'],
-  wato: ['what', 'what', null, '3s'], hu: ['who', 'whom', 'whose', '3s'] };
+  wato: ['what', 'what', null, '3s'], wi: ['who', 'whom', 'whose', '3s'] };
 
 // One Ringa clause -> English
 function rClause(toks, isQ, notes, unknown) {
@@ -741,16 +741,16 @@ function rClause(toks, isQ, notes, unknown) {
     if (t === 'ya' && i === words.length - 1) { st.tag = true; continue; }
     if (t === 'anka') { st.also = true; continue; }
     if (PREP_R.includes(t)) { pendingPrep = t; continue; }
-    if (['nun', 'hoite', 'gesuta', 'tumoro'].includes(t)) { st.times.push(gloss1(t)); continue; }
-    if (['wen', 'wa', 'hau'].includes(t)) { st.wh.push(t); continue; }
-    if (t === 'wea') { st.wh.push('wea'); if (words[i + 1] === 'go') i++; continue; }
-    if (['su', 'obu', 'tema', 'go', 'bi'].includes(t)) {
+    if (['nun', 'hoite', 'gesuta', 'imogen'].includes(t)) { st.times.push(gloss1(t)); continue; }
+    if (['wen', 'wa', 'hu'].includes(t)) { st.wh.push(t); continue; }
+    if (t === 'wara') { st.wh.push('wara'); if (words[i + 1] === 'na') i++; continue; }
+    if (['su', 'obu', 'tema', 'na', 'bi'].includes(t)) {
       const np = chunk; chunk = [];
       if (!np.length) continue;
       const target = pendingPrep ? null : t;
       if (pendingPrep) { st.preps.push([pendingPrep, np]); pendingPrep = null; if (t === 'su') st.subj = np; else if (t === 'obu') st.obj = np; continue; }
       if (target === 'su') st.subj = np; else if (target === 'obu') st.obj = np; else if (target === 'tema') st.topic = np;
-      else if (target === 'go') st.goals.push(np); else st.instr.push(np);
+      else if (target === 'na') st.goals.push(np); else st.instr.push(np);
       continue;
     }
     const a = t.startsWith('«') ? { w: t, root: t, pre: [], entries: [], func: null, num: null } : analyze(t);
@@ -759,7 +759,7 @@ function rClause(toks, isQ, notes, unknown) {
     if (posOf(a) === 'v' && !(chunk.length && chunk[chunk.length - 1].root === 'de')) {
       if (pendingPrep && chunk.length) { st.preps.push([pendingPrep, chunk]); chunk = []; pendingPrep = null; }
       if (chunk.length) { st.pre.push(chunk); chunk = []; }
-      if (['kan', 'muse', 'vori', 'nida', 'raiku', 'hasa', 'ribu'].includes(a.root) && words[i + 1] && posOf(analyze(words[i + 1])) === 'v') st.helpers.push(a);
+      if (['kan', 'muse', 'vori', 'nodi', 'mage', 'hasa', 'ribu'].includes(a.root) && words[i + 1] && posOf(analyze(words[i + 1])) === 'v') st.helpers.push(a);
       else st.verbs.push(a);
       continue;
     }
@@ -786,7 +786,7 @@ function rClause(toks, isQ, notes, unknown) {
   const person = subjInfo ? subjInfo.person : (st.verbs.length || st.helpers.length ? (st.q ? '2' : 'imp') : '3s');
   let subjText = subjInfo ? subjInfo.text : (person === '2' ? 'you' : '');
   const objText = st.obj ? npEn(st.obj, 'obj').text : '';
-  const whWord = st.wh.length ? { wen: 'when', wa: 'why', hau: 'how', wea: 'where' }[st.wh[0]] : '';
+  const whWord = st.wh.length ? { wen: 'when', wa: 'why', hu: 'how', wara: 'where' }[st.wh[0]] : '';
   const subjIsWh = subjInfo && /^(who|what)\b/.test(subjText);
   const objIsWh = objText && /^(what|whom|who)\b/.test(objText);
   const parts = [];
@@ -912,7 +912,7 @@ function npEn(words, role) {
       if (words.length === 1) { pron = a.root; continue; }
     }
     if (a.root === 'dito' || a.root === 'dato') { dem = a.root === 'dito' ? 'this' : 'that'; continue; }
-    if (a.root === 'pusu') { comp = 'more'; continue; }
+    if (a.root === 'mera') { comp = 'more'; continue; }
     if (a.root === 'masima') { comp = 'most'; continue; }
     if (a.root === 'dan') { other.push('than'); continue; }
     if (a.num !== null) { if (a.suf) adjs.push(ordinal(a.num)); else nums.push(a.num); continue; }

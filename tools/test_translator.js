@@ -18,7 +18,7 @@ const EN2R = [
   ['I can come.', 'Mi su kan komen.'],
   ['I drink coffee and go.', 'Kafe obu mi su dirinka e va.'],
   ['I eat with a fork.', 'Mi su foruka bi eda.'],
-  ['This is more expensive than that.', 'Dito su pusu dure dan dato.'],
+  ['This is more expensive than that.', 'Dito su mera dure dan dato.'],
   ['Three black cats sleep.', 'Tiri kato suvato su doma.'],
   ["I don't know.", 'Mi su nyukena.'],
   ['The dog will not run.', 'Hundo su nyuziran.'],
@@ -31,7 +31,7 @@ const R2EN = [
   ['Mi tema, kafe obu dirinka.', 'I drink coffee.'],
   ['Aba mi su nyuzikomen.', 'But I will not come.'],
   ['Wa nyuzikomen kue?', "Why won't you come?"],
-  ['Dito su pusu dure dan dato.', 'This is more expensive than that.'],
+  ['Dito su mera dure dan dato.', 'This is more expensive than that.'],
   ['noma de kato', "The cat's name."],
 ];
 let fail = 0;

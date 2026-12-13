@@ -58,7 +58,7 @@
       <a class="card reveal" href="learn.html"><div class="glyph" data-shibo="apuna"></div><h3>Learn</h3><p>Ten short lessons, from the sound grid to relative clauses, each with a quick self-check.</p><span class="more">Begin →</span></a>
       <a class="card reveal" href="script.html"><div class="glyph" data-shibo="shibo"></div><h3>Shibo script</h3><p>A flowing syllabary where the shape is the sound. Learn 4 heads, 4 changes and 5 endings.</p><span class="more">See the chart →</span></a>
       <a class="card reveal" href="texts.html"><div class="glyph" data-shibo="rese"></div><h3>Texts</h3><p>Read real Ringa: greetings, a day at the café, a short story, with word-by-word glosses.</p><span class="more">Start reading →</span></a>
-      <a class="card reveal" href="translator.html"><div class="glyph" data-shibo="taruku"></div><h3>Translator</h3><p>Type English or Ringa and see it the other way round, with the Shibo spelling.</p><span class="more">Try it →</span></a>
+      <a class="card reveal" href="translator.html"><div class="glyph" data-shibo="tara"></div><h3>Translator</h3><p>Type English or Ringa and see it the other way round, with the Shibo spelling.</p><span class="more">Try it →</span></a>
     </div>
   </div>
 </section>
@@ -111,7 +111,7 @@
     ['Apo obu mi su eda.', 'I eat an apple.'],
     ['Kato suvato su doma.', 'The black cat sleeps.'],
     ['Pan obu kindu su eda!', 'The child eats bread!'],
-    ['Tumoro ya! Chao!', 'See you tomorrow! Bye!'],
+    ['Imogen ya! Chao!', 'See you tomorrow! Bye!'],
   ];
   let i = 0, timer;
   const dots = document.getElementById('heroDots');
@@ -135,7 +135,7 @@
   document.getElementById('roots').innerHTML = pick.map(w => L.find(e => e.word === w)).filter(Boolean).map(e =>
     `<div class="card reveal in"><div class="glyph" data-shibo="${e.word}"></div><h3>${e.word}</h3><p style="color:inherit">${e.meaning}</p><p style="margin-top:6px">${e.etym}</p></div>`).join('');
 
-  const hello = [['Hayo!', 'Hello!'], ['Mogen gudo!', 'Good morning!'], ['Gurashi!', 'Thanks!'], ['Sori!', 'Sorry / excuse me!'], ['Ya · Nei', 'Yes · No'], ['Chao!', 'Bye!']];
+  const hello = [['Hayo!', 'Hello!'], ['Mogen gudo!', 'Good morning!'], ['Gurashi!', 'Thanks!'], ['Padon!', 'Sorry / excuse me!'], ['Ya · Nei', 'Yes · No'], ['Chao!', 'Bye!']];
   document.getElementById('hello').innerHTML = hello.map(([r, t]) =>
     `<div class="card"><div class="glyph" data-shibo="${r}" style="font-size:38px"></div><h3>${r}</h3><p>${t}</p></div>`).join('');
   renderShibo();
