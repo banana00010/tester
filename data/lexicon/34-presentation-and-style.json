@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 34,
+  "title": "Presentation & style",
+  "part": 2,
+  "blocks": [
+    {
+      "text": "Added 2026-12-13. Words for gender presentation and queer/alternative style. They follow §32's conventions: international loans, neutral and respectful; the adjectives describe presentation, not orientation, and follow the noun. Person nouns are neutral in Ringa (gender n), as in 07-gender.md; use *man*, *meida* or *yungen* when the male, female or young reference must be explicit."
+    },
+    {"heading": "Presentation"},
+    {
+      "entries": [
+        {"word": "femini", "pos": "adj", "meaning": "feminine (in gender presentation or style)", "etymology": {"la": "femina \"woman\"; femininus", "en": "feminine", "de": "feminin", "nl": "feminien", "sv": "feminin", "es": "femenino", "it": "femminile", "fr": "féminin", "pt": "feminino", "ru": "feminnyy (феминный)", "comment": "international; an adjective, follows the noun"}, "gender": "n"},
+        {"word": "masukuri", "pos": "adj", "meaning": "masculine (in gender presentation or style)", "etymology": {"la": "masculinus", "en": "masculine", "de": "maskulin", "nl": "masculien", "sv": "maskulin", "es": "masculino", "it": "maschile", "fr": "masculin", "pt": "masculino", "ru": "maskulinnyy (маскулинный)", "comment": "clusters busted with u; an adjective, follows the noun"}, "gender": "n"},
+        {"word": "andoro", "pos": "adj", "meaning": "androgynous (having both or neither masculine and feminine presentation)", "etymology": {"el": "androgynos \"man-woman\"", "en": "androgynous", "de": "androgyn", "nl": "androgyn", "sv": "androgyn", "es": "andrógino", "it": "androgino", "fr": "androgyne", "pt": "andrógino", "ru": "androginnyy (андрогинный)", "comment": "cut to 4 morae"}, "gender": "n"},
+        {"word": "buchi", "pos": "adj", "meaning": "butch (masculine presentation, especially in queer and lesbian culture)", "etymology": {"en": "butch", "de": "Butch", "nl": "butch", "sv": "butch", "fr": "butch", "es": "butch", "pt": "butch", "comment": "international queer slang loan"}, "gender": "n"},
+        {"word": "femu", "pos": "adj", "meaning": "femme (feminine presentation, especially in queer and lesbian culture)", "etymology": {"en": "femme", "de": "Femme", "nl": "femme", "sv": "femme", "fr": "femme", "es": "femme", "pt": "femme", "comment": "international queer slang loan"}, "gender": "n", "note": "Distinct from *femini*: *femu* is the queer/lesbian presentation term, while *femini* is the general adjective."}
+      ]
+    },
+    {"heading": "Subculture & style"},
+    {
+      "entries": [
+        {"word": "tuinku", "pos": "n", "meaning": "twink (queer slang: a young, slim, often hairless gay man; often affectionate, sometimes dismissive)", "etymology": {"en": "twink", "de": "Twink", "nl": "twink", "sv": "twink", "es": "twink", "fr": "twink", "pt": "twink", "ru": "tvink (твинк)", "eo": "tvinko", "comment": "international queer slang; the English term can be affectionate or dismissive"}, "gender": "n", "note": "Ringa keeps the noun neutral; use *man* when the male reference must be explicit."},
+        {"word": "femuboi", "pos": "n", "meaning": "femboy (a typically young person with a feminine presentation, often male or non-binary; internet and queer slang; a presentation, not an orientation)", "etymology": {"en": "femboy, femboi", "de": "Femboy, Femboi", "nl": "femboy", "sv": "femboy", "fr": "femboy", "es": "femboy", "pt": "femboy", "ru": "fem boy (фембой)", "uk": "fem boy (фембой)", "lt": "fembojus", "comment": "international internet/queer slang; originally pejorative, now often self-described"}, "gender": "n", "note": "Presentation term, not an orientation. Ringa keeps the noun neutral; use *man* or *yungen* when the male/young reference must be explicit."},
+        {"word": "tomuboi", "pos": "n", "meaning": "tomboy (a girl or young woman with a masculine presentation)", "etymology": {"en": "tomboy", "de": "Tomboy", "nl": "tomboy", "sv": "tomboy", "fr": "tomboy", "es": "tomboy", "pt": "tomboy", "comment": "English-origin loan; not as widely borrowed as *femboy*, kept as the user's chosen exception"}, "gender": "n", "note": "Ringa keeps the noun neutral; use *meida* when the female reference must be explicit."},
+        {"word": "gosu", "pos": "adj", "meaning": "goth (of the subculture or aesthetic); use *peso gosu* for a goth person", "etymology": {"en": "goth", "de": "Goth (scene), Gothic", "nl": "gothic", "sv": "goth", "es": "gótico, goth", "fr": "gothique, goth", "pt": "gótico, goth", "ru": "got (гот)", "ja": "gosu (ゴス)", "comment": "international subculture loan; WARN neighbours *gasu*, *godu*, *posu* are unrelated"}},
+        {"word": "emo", "pos": "adj", "meaning": "emo (of the music, subculture or aesthetic)", "etymology": {"en": "emo", "de": "Emo", "nl": "emo", "sv": "emo", "es": "emo", "fr": "emo", "pt": "emo", "ru": "emo (эмо)", "ja": "emo (エモ)", "comment": "international music/subculture loan; one-letter neighbour *eto* \"it\" is unrelated"}},
+        {"word": "panku", "pos": "adj", "meaning": "punk (of the music, subculture or aesthetic)", "etymology": {"en": "punk", "de": "Punk", "nl": "punk", "sv": "punk", "es": "punk", "fr": "punk", "pt": "punk", "ru": "punk (панк)", "ja": "panku (パンク)", "comment": "international music/subculture loan"}}
+      ]
+    }
+  ]
+}
