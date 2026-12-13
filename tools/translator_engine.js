@@ -70,8 +70,8 @@ const EN_EXTRA = {
   ship: 'boto', street: 'ruta', town: 'dorupu', village: 'dorupu', listen: 'hore', talk: 'tara',
   shut: 'shuda', close: 'shuda', look: 'veda', watch: 'veda', fix: 'repara', ask: 'furaga', best: 'purima',
   first: 'purima', ill: 'siku', hurt: 'siku', nice: 'gudo', great: 'subera', big: 'guroto', large: 'guroto',
-  little: 'piti', tiny: 'piti', hard: 'difi', beast: 'besha', strawberry: 'beri', alcohol: 'vina',
-  liquor: 'vina', drive: 'rija', learn: 'apuna', study: 'apuna', glad: 'gurado', afraid: 'tima', mad: 'ira',
+  little: 'piti', tiny: 'piti', hard: 'difi', beast: 'besuta',
+  liquor: 'arukoru', drive: 'rija', learn: 'apuna', study: 'apuna', glad: 'gurado', afraid: 'tima', mad: 'ira',
   loud: 'rauto', pretty: 'bera', lovely: 'bera', silent: 'sira', light: null,
 };
 function enLookup(w) {
@@ -418,7 +418,7 @@ function npRinga(np, opts = {}) {
   if (np.and) s += ' ' + np.and.op + ' ' + npRinga(np.and.np);
   return s;
 }
-const MASS_R = new Set(['vata', 'kafe', 'cha', 'meruku', 'sapu', 'pan', 'rizu', 'meso', 'suka', 'sara', 'vina', 'muzika', 'mone', 'eretiri', 'regen', 'sunegu', 'ribu']);
+const MASS_R = new Set(['vata', 'kafe', 'cha', 'meruku', 'sapu', 'pan', 'rizu', 'meso', 'suka', 'sara', 'vina', 'arukoru', 'muzika', 'mone', 'eretiri', 'regen', 'sunegu', 'ribu']);
 
 // One clause: English tokens -> Ringa words.
 const WEATHER = { rain: ['regen', 'fall'], rains: ['regen', 'falls'], rained: ['regen', 'fell'], raining: ['regen', 'falling'],

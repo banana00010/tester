@@ -1,4 +1,4 @@
-# 03 — Ringa Lexicon (1,013 words: core + Part 2, v2)
+# 03 — Ringa Lexicon (1,017 words: core + Part 2, v2)
 
 Every entry: **word** — part of speech — meaning — etymology (the international word it descends from). All words obey the phonology grid (01-phonology.md). The filter is Japanese-style (no /l/, clusters busted, 1–4 morae) but **not one entry is a Japanese word**: every root is international. Since 2026-12-01 the mix is balanced: global loanwords (*takusi, kafe, banana, radio*), roots that English, German, Dutch and Scandinavian share (*hausu, vata, buku, gudo, komen*), Latin roots that English also uses (*nashon, muzika, difi*), and Slavic roots where they reach further (*oko, vesuna, eda*). A root is kept only if speakers of more than one language family would recognize it.
 
@@ -128,14 +128,14 @@ Abbreviations: n noun, v verb, adj adjective, int interrogative, adv adverb, int
 | anana | n | pineapple | international *ananas* (final s dropped) |
 | orani | n | orange | *orange* |
 | duruva | n | grape | Sv *druva*, Da/No *drue*, Nl *druif*, De *Traube* |
-| beri | n | berry, strawberry | *berry*, *Beere*, *bes*, *bær* |
+| beri | n | berry (any kind; for strawberry see *eruberi*) | *berry*, *Beere*, *bes*, *bær* |
 | remon | n | lemon | *limone* (l→r!) |
 | choko | n | chocolate | international *chocolate* |
 | piza | n | pizza | international *pizza* |
 | sarata | n | salad | *salata/salad* |
 | suka | n | sugar | *sucre/zucker* |
 | sara | n | salt | *sal/sale* |
-| vina | n | wine, alcohol | *vino/vin/wine* |
+| vina | n | wine (for alcohol in general see *arukoru*) | *vino/vin/wine* |
 | eda | v | eat | Ru *eda* "food", *est'* "eat", Pl *jeść*, La *edere*, De *essen*, Nl *eten*, Sv *äta*, En *eat* (one root) |
 | dirinka | v | drink | *drink*, *trinken*, *drinken*, *dricka* |
 | koke | v | cook | *cook*, *kochen*, *koken*, *koka* |
@@ -542,7 +542,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | igeru | n | hedgehog | De *Igel*, Nl *egel*, Sv *igelkott*, Ru *yozh* |
 | eruku | n | elk, moose | De *Elch*, Sv *älg*, En *elk*, La *alces* |
 | gorira | n | gorilla | international *gorilla* |
-| kurahe | n | crow, raven | De *Krähe*, Nl *kraai*, Sv *kråka*, En *crow* |
+| kurahe | n | crow | De *Krähe*, Nl *kraai*, Sv *kråka*, En *crow* |
+| rabe | n | raven | De *Rabe*, Nl *raaf*, Da/No *ravn*, Is *hrafn*, En *raven* (all from Proto-Germanic *\*hrabnaz*) |
 | duve | n | dove, pigeon | Nl *duif*, Sv *duva*, En *dove*, De *Taube* |
 | suwan | n | swan | En *swan*, De *Schwan*, Nl *zwaan*, Sv *svan* |
 | kuku | n | cuckoo | De *Kuckuck*, Nl *koekoek*, Ru *kukushka*, Fr *coucou* (sound word; an unrelated, obscure Japanese *kuku* "times table" exists) |
@@ -693,7 +694,7 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | furashe | n | bottle, flask | De *Flasche*, Nl *fles*, Sv *flaska*, En *flask* |
 | kuhina | n | kitchen | Pl *kuchnia*, Ru *kukhnya*, De *Küche*, Nl *keuken*, Sv *kök* |
 | ofen | n | oven, stove | De *Ofen*, Nl *oven*, En *oven*, Sv *ugn* |
-| keteru | n | kettle, pot | De *Kessel*, Nl *ketel*, Sv *kittel*, En *kettle* |
+| keteru | n | kettle (for a cooking pot see *topu*) | De *Kessel*, Nl *ketel*, Sv *kittel*, En *kettle* |
 | fane | n | frying pan | De *Pfanne*, Nl *pan*, Sv *panna*, En *pan* |
 | topu | n | pot, cooking pot | De *Topf*, Nl *pot*, En *pot*, Sv *potta* |
 | sumaku | v | taste (have a flavour; try a flavour) | Ru/Pl/Sv/No/Da *smak*, De *schmecken/Geschmack*, Nl *smaak* |
@@ -713,6 +714,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | kaneru | n | cinnamon | Nl *kaneel*, Sv/No/Da *kanel*, Fr *cannelle* |
 | chiri | n | chili pepper | international *chili* (Nahuatl *chīlli*) |
 | kebabu | n | kebab, grilled meat | international *kebab* (Ar/Tr *kebap*) |
+| eruberi | n | strawberry | "earth-berry", *eru(de)* + *beri*: De *Erdbeere*, Nl *aardbei*, Da/No *jordbær*, Sv *jordgubbe*, Ru *zemlyanika* (wild strawberry, from *zemlya* "earth"); *erude* clipped to *eru* to keep 4 morae |
+| arukoru | n | alcohol (as a substance or drinks in general) | international *alcohol* (Ar *al-kuḥl*): De *Alkohol*, Nl *alcohol*, Sv *alkohol*, Ru *alkogol'*, Pl *alkohol*, Tr *alkol* (l→r) |
 
 ## 19. More home & things
 
@@ -1076,7 +1079,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | vurukan | n | volcano | De *Vulkan*, Nl *vulkaan*, Sv *vulkan*, Ru *vulkan* |
 | sutaubu | n | dust | De *Staub*, Nl *stof*, Sv *stoft* |
 | hohure | n | cave | De *Höhle*, Nl *hol*, Sv *håla*, En *hollow/hole* |
-| faruke | n | falcon, hawk | De *Falke*, Nl *valk*, Sv *falk*, En *falcon* |
+| faruke | n | falcon | De *Falke*, Nl *valk*, Sv *falk*, En *falcon* |
+| hauku | n | hawk | En *hawk*, Is *haukur*, Sv *hök*, Da/No *høg*, Nl *havik*, De *Habicht* (all from Proto-Germanic *\*habukaz*); Fi *haukka* is a loan from the same word |
 | adere | n | eagle | De *Adler*, Nl *adelaar*, Old En *earn* |
 | kuraute | n | herb | De *Kraut*, Nl *kruid*, Sv *krydda* (spice) |
 | pirogu | n | pie, pastry | Ru *pirog*, Pl *pieróg*, Uk *pyrih* |
@@ -1206,7 +1210,7 @@ Added 2026-12-13. These words are international loans: most languages took them 
 
 ### Lexicon statistics
 
-- Entries: 1,013 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the core (§1–§12) plus the words added on 2026-12-12 (Part 2, §13–§31) and the gender & sexuality words of 2026-12-13 (§32), each with its etymology.
+- Entries: 1,017 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the core (§1–§12) plus the words added on 2026-12-12 (Part 2, §13–§31) and the gender & sexuality words of 2026-12-13 (§32), each with its etymology.
 - Japanese-derived entries: **0**. International words that Japanese also borrowed (*pan, takusi, kamera, remon*) are kept; Japanese words and particles (*ocha, namae, mori* "forest", *ka, na*) were removed on 2026-11-30. Since 2026-12-13 a word is judged only by its etymology, not by whether it looks Japanese, so the particle *na* "to" is back with a Slavic/Dutch source. Some short words happen to match unrelated Japanese words (*man* 10,000, *na*, *hara*, *sage*, *kan*, *taku*, *futo*); they are kept because their international source is clear.
 - Every word: grid-legal, no /l/, no clusters, no geminates, no final consonant except n. `tools/check_ringa.py` enforces this and checks that every example sentence uses dictionary words.
 - Gender: neutral by default. Gendered forms exist only for family words and pronouns, each with a neutral -u partner (§1).
