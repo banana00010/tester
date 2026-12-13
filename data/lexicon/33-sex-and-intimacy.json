@@ -23,16 +23,18 @@
     },
     {"heading": "Casual words"},
     {
-      "text": "Nobody says \"I'm about to orgasm\" or \"touch my testicles\" in bed. Like most languages, Ringa gets its casual sex words by giving ordinary words a second sense: *come*, *balls*, *hot*. Each sense below follows a metaphor that several real languages share (see each word's etymology). Words marked *vulgar* are fine between partners but rude elsewhere."
+      "text": "Nobody says \"I'm about to orgasm\" or \"touch my testicles\" in bed. Like most languages, Ringa gets its casual sex words by giving ordinary words a second sense: *come*, *balls*, *hot*. Each sense below follows a metaphor that several real languages share (see each word's etymology). The one new root is *faku*, a plain verb for sex that takes an object, so nobody has to say \"do the act of sex with\". Words marked *vulgar* are fine between partners but rude elsewhere."
     },
     {
       "entries": [
         {"see": "komen", "meaning": "come (have an orgasm; casual)"},
-        {"see": "kugeru", "meaning": "balls, nuts (testicles; casual)"},
+        {"see": "boru", "meaning": "balls, nuts (testicles; casual)"},
         {"see": "shuwantsu", "meaning": "dick, cock (penis; casual, vulgar)"},
         {"see": "kato", "meaning": "pussy (vulva; casual, vulgar)"},
         {"see": "meron", "meaning": "boobs (breasts; casual)"},
-        {"see": "heisu", "meaning": "hot, sexy; horny (casual)"}
+        {"see": "heisu", "meaning": "hot, sexy; horny (casual)"},
+        {"see": "toreke", "meaning": "jerk off, wank (casual)"},
+        {"word": "faku", "pos": ["v", "interj"], "meaning": "fuck (have sex with; casual, vulgar); fuck! (swear word)", "etymology": {"en": "fuck", "de": "ficken", "nl": "fokken \"breed\"", "ja": "fakku (ファック)", "comment": "En *fuck* is probably from the Germanic root of Nl *fokken* and De *ficken*; *fuck* is also borrowed as a swear word across Europe (De, Nl, Sv). Takes an object like any verb: *Mi obu faku!* \"Fuck me!\""}}
       ]
     },
     {

@@ -35,7 +35,7 @@
         {"word": "intora", "pos": "v", "meaning": "enter", "etymology": {"la": "intrare", "it": "entrare", "es": "entrar", "pt": "entrar", "fr": "entrer", "ro": "intra", "en": "enter", "comment": "cluster *ntr* busted with o"}},
         {"word": "ekuso", "pos": "v", "meaning": "exit", "etymology": {"la": "exire", "en": "exodus"}},
         {"word": "pusha", "pos": "v", "meaning": "push", "etymology": {"fr": "pousser", "la": "pulsare", "en": "push"}},
-        {"word": "toreke", "pos": "v", "meaning": "pull", "etymology": {"nl": "trekken", "da": "trække", "no": "trekke", "nds": "trecken", "en": "trek"}},
+        {"word": "toreke", "pos": "v", "meaning": "pull; jerk off, wank (casual)", "etymology": {"nl": "trekken", "da": "trække", "no": "trekke", "nds": "trecken", "en": "trek", "comment": "casual sense \"masturbate\" as in Nl *aftrekken* \"pull off\", En *jerk off*, Es (Mexico) *jalársela* (from *jalar* \"pull\")"}},
         {"word": "kupa", "pos": "v", "meaning": "buy", "etymology": {"de": "kaufen", "nl": "kopen", "sv": "köpa", "sla": "kupit'"}},
         {"word": "seru", "pos": "v", "meaning": "sell", "etymology": {"en": "sell", "no": "selge", "sv": "sälja"}},
         {"word": "bureku", "pos": "v", "meaning": "break", "etymology": {"en": "break", "de": "brechen", "nl": "breken", "no": "brekke"}},
