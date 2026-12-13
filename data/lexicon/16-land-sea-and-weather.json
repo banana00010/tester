@@ -40,6 +40,20 @@
         {"word": "purasuti", "pos": "n", "meaning": "plastic", "etymology": {"de": "Plastik", "ru": "plastik", "comment": "international *plastic*"}},
         {"word": "sutofu", "pos": "n", "meaning": "material, fabric, stuff", "etymology": {"de": "Stoff", "nl": "stof", "sv": "stoff", "en": "stuff"}}
       ]
+    },
+    {"heading": "Natural disasters"},
+    {
+      "text": "Meanings without a dedicated noun use these phrases: **shute de erude** earthquake, **veteru toroke** drought, **fare de erude** landslide, **fuya de fore** wildfire, **sutorumu de sunegu** blizzard, **hitse guroto** heatwave, **sutorumu de sando** sandstorm, **sutorumu de sutaubu** dust storm, **hunga guroto** famine."
+    },
+    {
+      "entries": [
+        {"word": "tonado", "pos": "n", "meaning": "tornado", "etymology": {"es": "tornado (from tronada \"thunderstorm\")", "en": "tornado", "de": "Tornado", "nl": "tornado", "sv": "tornado", "ru": "tornado (торнадо)", "pl": "tornado", "it": "tornado", "pt": "tornado", "fr": "tornade", "ja": "torunēdo (トルネード)", "comment": "international *tornado*; clipped to 3 morae (the r is lost)"}},
+        {"word": "orukan", "pos": "n", "meaning": "hurricane", "etymology": {"nl": "orkaan", "sv": "orkan", "no": "orkan", "da": "orkan", "de": "Hurrikan", "en": "hurricane", "fr": "ouragan", "it": "uragano", "es": "huracán", "ru": "uragan (ураган)", "pl": "huragan", "comment": "international *hurricane*; the Dutch/Scandinavian shape *orkan*"}},
+        {"word": "saisuma", "pos": "n", "meaning": "tsunami, seismic sea wave", "etymology": {"el": "seismos \"earthquake\"", "en": "seismic", "de": "seismisch", "nl": "seismisch", "sv": "seismisk", "ru": "seysmicheskiy (сейсмический)", "pl": "sejsmiczny", "es": "sísmico", "it": "sismico", "fr": "sismique", "comment": "from international *seismic*; a seismic sea wave"}},
+        {"word": "furudo", "pos": "n", "meaning": "flood", "etymology": {"en": "flood", "de": "Flut", "nl": "vloed", "sv": "flod", "no": "flod", "da": "flod", "comment": "Germanic *flōduz*; unrelated one-letter neighbours *burudo* brother, *furido* peace, *furuto* fruit"}},
+        {"word": "ravina", "pos": "n", "meaning": "avalanche", "etymology": {"de": "Lawine", "nl": "lawine", "sv": "lavin", "no": "lavine", "ru": "lavina (лавина)", "pl": "lawina", "cs": "lavina", "comment": "l→r; En *avalanche* is the other branch"}},
+        {"word": "disasuta", "pos": "n", "meaning": "disaster, catastrophe", "etymology": {"it": "disastro", "en": "disaster", "de": "Desaster", "es": "desastre", "fr": "désastre", "pt": "desastre", "comment": "from La *dis-* + *astrum* \"ill-starred\"; De *Katastrophe* is the other common branch"}}
+      ]
     }
   ]
 }

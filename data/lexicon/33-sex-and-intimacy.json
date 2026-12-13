@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 33,
+  "title": "Sex & intimacy",
+  "part": 2,
+  "blocks": [
+    {
+      "text": "Added 2026-12-13. Clinical international terms for sex and anatomy; all are neutral and not slang. Verbs can stand as nouns for the act or result (02-grammar §3.2)."
+    },
+    {
+      "entries": [
+        {"word": "sekusu", "pos": "n", "meaning": "sex (the act), sexual intercourse", "etymology": {"la": "sexus \"gender, sex\"", "en": "sex", "de": "Sex", "nl": "seks", "sv": "sex", "ru": "seks (секс)", "pl": "seks", "tr": "seks", "es": "sexo", "it": "sesso", "fr": "sexe", "pt": "sexo", "ja": "sekkusu (セックス)", "comment": "international *sex*; one letter from *asekusu* (asexual), a different part of speech"}},
+        {"word": "penisu", "pos": "n", "meaning": "penis", "etymology": {"la": "penis", "en": "penis", "de": "Penis", "nl": "penis", "sv": "penis", "ru": "penis (пенис)", "pl": "penis", "es": "pene", "it": "pene", "pt": "pênis", "fr": "pénis", "ja": "penisu (ペニス)", "comment": "clinical; unrelated one-letter neighbour *tenisu* tennis"}},
+        {"word": "vagina", "pos": "n", "meaning": "vagina", "etymology": {"la": "vagina \"sheath\"", "en": "vagina", "de": "Vagina", "nl": "vagina", "sv": "vagina", "ru": "vagina (вагина)", "pl": "wagina", "es": "vagina", "it": "vagina", "pt": "vagina", "fr": "vagin", "ja": "vajina (ヴァギナ)", "comment": "clinical"}},
+        {"word": "anuso", "pos": "n", "meaning": "anus", "etymology": {"la": "anus \"ring, anus\"", "en": "anus", "de": "Anus", "nl": "anus", "sv": "anus", "ru": "anus (анус)", "es": "ano", "it": "ano", "fr": "anus", "pt": "ânus", "comment": "clinical"}},
+        {"word": "tesutiko", "pos": "n", "meaning": "testicle", "etymology": {"la": "testiculus", "en": "testicle", "de": "Testikel", "nl": "testikel", "sv": "testikel", "ru": "testikula (тестикула)", "pl": "testykuły", "es": "testículo", "it": "testicolo", "fr": "testicule", "comment": "clinical"}},
+        {"word": "superuma", "pos": "n", "meaning": "semen, sperm", "etymology": {"el": "sperma \"seed\"", "en": "sperm", "de": "Sperma", "nl": "sperma", "sv": "sperma", "ru": "sperma (сперма)", "pl": "sperma", "es": "esperma", "it": "sperma", "fr": "sperme", "pt": "esperma", "comment": "international *sperm*; clusters busted with u"}},
+        {"word": "ogazu", "pos": "n", "meaning": "orgasm", "etymology": {"el": "orgasmos", "en": "orgasm", "de": "Orgasmus", "nl": "orgasme", "sv": "orgasm", "ru": "orgazm (оргазм)", "pl": "orgazm", "es": "orgasmo", "it": "orgasmo", "fr": "orgasme", "pt": "orgasmo", "comment": "clipped from international *orgasm*"}},
+        {"word": "masuturu", "pos": "v", "meaning": "masturbate", "etymology": {"la": "masturbari", "en": "masturbate", "de": "masturbieren", "nl": "masturberen", "sv": "masturbera", "ru": "masturbirovat' (мастурбировать)", "pl": "masturbować", "es": "masturbarse", "it": "masturbarsi", "fr": "masturber", "comment": "cut to 4 morae"}},
+        {"word": "kondomu", "pos": "n", "meaning": "condom", "etymology": {"en": "condom", "de": "Kondom", "nl": "condoom", "sv": "kondom", "ru": "kondom (кондом)", "pl": "kondom", "es": "condón", "pt": "preservativo", "it": "preservativo", "fr": "préservatif", "comment": "international *condom*; It/Fr/Pt use the *preservativo* branch"}},
+        {"word": "genita", "pos": "n", "meaning": "genitals", "etymology": {"la": "genitalis \"of birth, generation\"", "en": "genitals", "de": "Genitalien", "nl": "genitaliën", "sv": "genitalier", "ru": "genitalii (гениталии)", "pl": "genitalia", "es": "genitales", "it": "genitali", "fr": "génitaux", "comment": "umbrella term"}}
+      ]
+    }
+  ]
+}
