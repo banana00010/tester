@@ -1,4 +1,4 @@
-# 03 — Ringa Lexicon (1,017 words: core + Part 2, v2)
+# 03 — Ringa Lexicon (1,020 words: core + Part 2, v2)
 
 Every entry: **word** — part of speech — meaning — etymology (the international word it descends from). All words obey the phonology grid (01-phonology.md). The filter is Japanese-style (no /l/, clusters busted, 1–4 morae) but **not one entry is a Japanese word**: every root is international. Since 2026-12-01 the mix is balanced: global loanwords (*takusi, kafe, banana, radio*), roots that English, German, Dutch and Scandinavian share (*hausu, vata, buku, gudo, komen*), Latin roots that English also uses (*nashon, muzika, difi*), and Slavic roots where they reach further (*oko, vesuna, eda*). A root is kept only if speakers of more than one language family would recognize it.
 
@@ -536,7 +536,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | pingin | n | penguin | international *penguin*: De *Pinguin*, Nl *pinguïn*, Ru *pingvin* |
 | nesu | n | nest | En/De/Nl *nest/Nest*, Sv *näste*, Ru *gnezdo*, La *nidus* |
 | eseru | n | donkey | De *Esel*, Nl *ezel*, Ru *osel*, Pl *osioł*, La *asinus* |
-| okusu | n | ox, bull | En *ox*, De *Ochse*, Nl *os*, Sv/No *oxe* |
+| okusu | n | ox | En *ox*, De *Ochse*, Nl *os*, Sv/No *oxe* |
+| toro | n | bull | La *taurus*, Es/It *toro*, Pt *touro*, Gr *tavros*, De/Nl *Stier/stier*, Sv *tjur*, Da *tyr*, Ru *tur* (aurochs), Lt *tauras*; one Indo-European root |
 | rakusu | n | salmon | De *Lachs*, Sv *lax*, Nl *zalm*, Ru *losos'*, En *lox* |
 | hamusuta | n | hamster | De/Nl/Sv/En *Hamster/hamster*, Ru *khomyak* |
 | igeru | n | hedgehog | De *Igel*, Nl *egel*, Sv *igelkott*, Ru *yozh* |
@@ -702,7 +703,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | gemuse | n | vegetable(s) | De *Gemüse*, Nl *groente* is the other branch (German root, allowed) |
 | bonbon | n | sweet, candy | international *bonbon*: De/Nl/Sv/Ru *bonbon*, Fr *bonbon* |
 | shinke | n | ham | De *Schinken*, Sv *skinka*, Nl *schenkel* (shank) |
-| supeku | n | bacon, fat | De *Speck*, Nl *spek*, Sv *späck* |
+| supeku | n | bacon | De *Speck*, Nl *spek*, Sv *späck* |
+| feto | n | fat (the substance: in food, cooking or the body) | De *Fett*, Nl *vet*, Sv/No *fett*, Da *fedt*, En *fat* |
 | korubasa | n | sausage | Ru *kolbasa*, Pl *kiełbasa*, Cs *klobása*, Hu *kolbász* |
 | senefu | n | mustard | De *Senf*, Sv *senap*, No/Da *sennep*, Gr *sinapi* |
 | esige | n | vinegar | De *Essig*, Nl *azijn*, Sv *ättika*, La *acetum* |
@@ -763,7 +765,8 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | kunopu | n | button, knob | De *Knopf*, Nl *knoop*, Sv *knapp*, En *knob* |
 | kisute | n | crate, chest, box | De *Kiste*, Nl *kist*, Sv *kista*, En *chest* |
 | eima | n | bucket | De *Eimer*, Nl *emmer*, Sv *ämbar* |
-| shuroso | n | lock; castle | De *Schloss*, Nl *slot*, Sv *slott* (castle), En *slot* |
+| shuroso | n | lock (on a door, box or bike) | De *Schloss* (lock), Nl *slot* (lock) |
+| kasuteru | n | castle | La *castellum*: Nl *kasteel*, En *castle*, Es *castillo*, It *castello*, Pt *castelo*, Da *kastel*, Pl *kasztel* (l→r) |
 | munte | n | coin | De *Münze*, Nl *munt*, Sv *mynt*, En *mint*, La *moneta* |
 | sutoku | n | stick, cane | De *Stock*, Nl *stok*, Sv *stock*, En *stick/stock* |
 | viru | n | wheel | En *wheel*, Nl *wiel*, Sv *hjul*, Is *hjól* |
@@ -1210,7 +1213,7 @@ Added 2026-12-13. These words are international loans: most languages took them 
 
 ### Lexicon statistics
 
-- Entries: 1,017 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the core (§1–§12) plus the words added on 2026-12-12 (Part 2, §13–§31) and the gender & sexuality words of 2026-12-13 (§32), each with its etymology.
+- Entries: 1,020 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the core (§1–§12) plus the words added on 2026-12-12 (Part 2, §13–§31) and the gender & sexuality words of 2026-12-13 (§32), each with its etymology.
 - Japanese-derived entries: **0**. International words that Japanese also borrowed (*pan, takusi, kamera, remon*) are kept; Japanese words and particles (*ocha, namae, mori* "forest", *ka, na*) were removed on 2026-11-30. Since 2026-12-13 a word is judged only by its etymology, not by whether it looks Japanese, so the particle *na* "to" is back with a Slavic/Dutch source. Some short words happen to match unrelated Japanese words (*man* 10,000, *na*, *hara*, *sage*, *kan*, *taku*, *futo*); they are kept because their international source is clear.
 - Every word: grid-legal, no /l/, no clusters, no geminates, no final consonant except n. `tools/check_ringa.py` enforces this and checks that every example sentence uses dictionary words.
 - Gender: neutral by default. Gendered forms exist only for family words and pronouns, each with a neutral -u partner (§1).
