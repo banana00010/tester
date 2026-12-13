@@ -4,4 +4,6 @@ docs/data/lexicon.json
 docs/data/lexicon.js
 docs/assets/Shibo-Regular.woff2
 docs/assets/Shibo-Sans.woff2
+docs/assets/ShiboLatin-Regular.woff2
+docs/assets/ShiboLatin-Sans.woff2
 __pycache__/

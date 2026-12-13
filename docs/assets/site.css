@@ -4,6 +4,8 @@
    Type: Dela Gothic One for headings (a heavy poster gothic), Zen Kaku Gothic New for text. */
 @font-face{font-family:"Shibo";src:url(Shibo-Regular.woff2) format("woff2");font-display:block}
 @font-face{font-family:"Shibo Sans";src:url(Shibo-Sans.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Shibo Latin";src:url(ShiboLatin-Regular.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Shibo Latin Sans";src:url(ShiboLatin-Sans.woff2) format("woff2");font-display:block}
 
 :root{
   color-scheme:light dark;
@@ -22,12 +24,13 @@
   --display:"Dela Gothic One","Zen Kaku Gothic New",system-ui,sans-serif;
   --text:"Zen Kaku Gothic New",system-ui,sans-serif;
   --shibo:"Shibo";
+  --shibo-latin:"Shibo Latin";
   /* names the page scripts still use */
   --bg:var(--paper);--soft:var(--faint);--seal:var(--red);--indigo:var(--pen);--teal:var(--green);--gold:var(--ochre);--grid:var(--faint);
 }
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
-:root[data-shibo-font=sans]{--shibo:"Shibo Sans"}
+:root[data-shibo-font=sans]{--shibo:"Shibo Sans";--shibo-latin:"Shibo Latin Sans"}
 
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
@@ -348,3 +351,20 @@ table.chart{border-collapse:separate;border-spacing:3px;width:100%;min-width:560
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* Script page: the keyboard pad. The text is plain letters; the Shibo Latin font draws them as Shibo. */
+.typepad{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.typepad .pad{background:var(--sheet);border:2px solid var(--ink);border-radius:4px;box-shadow:8px 8px 0 var(--marker)}
+.typepad textarea{display:block;width:100%;min-height:180px;resize:none;overflow:hidden;border:0;background:transparent;color:var(--pen);font:clamp(36px,5vw,54px)/1.5 var(--shibo-latin);padding:18px clamp(16px,3vw,30px);caret-color:var(--red);background-image:linear-gradient(var(--faint) 1.5px,transparent 1.5px);background-size:100% 1.5em;background-position:0 calc(18px + 1.4em)}
+.typepad textarea:focus{outline:none}
+.typepad .under{border-top:2px solid var(--ink);padding:12px clamp(16px,3vw,30px);display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.typepad .plain{font:500 16px/1.4 var(--text);color:var(--muted);overflow-wrap:anywhere}
+.typepad .plain b{color:var(--ink);font-weight:500}
+.typepad .rules{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.typepad .rules li{display:grid;grid-template-columns:88px 1fr;gap:4px 14px;align-items:baseline}
+.typepad .rules code{font:600 15px/1.3 ui-monospace,Menlo,Consolas,monospace;background:var(--faint);padding:2px 7px;border-radius:3px;white-space:nowrap}
+.typepad .rules .sh{font-size:30px;line-height:1.2;color:var(--pen);white-space:nowrap}
+.typepad .rules span{color:var(--muted);font-size:15px}
+.typepad .btns{display:flex;flex-wrap:wrap;gap:8px}
+.typepad .btns .btn{padding:10px 14px;font-size:14px}
+@media (max-width:860px){.typepad{grid-template-columns:minmax(0,1fr)}.typepad .rules{margin-top:12px}}

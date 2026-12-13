@@ -150,6 +150,8 @@ def main():
         'window.RINGA_LEXICON = ' + data + ';\n')
     shutil.copy(os.path.join(SRC, 'font', 'Shibo-Regular.woff2'), os.path.join(OUT, 'assets', 'Shibo-Regular.woff2'))
     shutil.copy(os.path.join(SRC, 'font', 'Shibo-Sans.woff2'), os.path.join(OUT, 'assets', 'Shibo-Sans.woff2'))
+    for latin in ('ShiboLatin-Regular.woff2', 'ShiboLatin-Sans.woff2'):   # the fonts that read plain letters
+        shutil.copy(os.path.join(SRC, 'font', latin), os.path.join(OUT, 'assets', latin))
     print(f'{len(entries)} dictionary entries, {len({e["word"] for e in entries})} distinct words -> docs/data/')
 
 

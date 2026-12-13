@@ -47,6 +47,27 @@ SIGN_NAMES = {'n-hook': 'final -n hook', '.': 'full stop', ',': 'comma',
               '?': 'question mark', '!': 'exclamation mark'}
 
 
+# U+EEC0-U+EEDA: the Shibo LETTERS. One code point per letter of the Ringa alphabet, at
+# U+EEC0 + its position in a-z (so l, q and x stay unassigned), plus U+EEDA, the
+# separator (the apostrophe of kan'a). They are only ever the INPUT of the font's
+# ligatures: a run of letters such as k a t o is shaped into the syllable signs ka to.
+# The syllable, bare-mora and punctuation signs above (U+EE00-U+EEBF) are never
+# ligature components, so text written with them is drawn exactly as encoded.
+LETTERS_START = 0xEEC0
+RINGA_LETTERS = 'abcdefghijkmnoprstuvwyz'
+SEPARATOR = 0xEEDA
+
+
+def letter_codepoint(ch):
+    """Code point of a Ringa letter (a-z without l, q, x) or of the separator (')."""
+    if ch == "'":
+        return SEPARATOR
+    ch = ch.lower()
+    if ch not in RINGA_LETTERS:
+        raise ValueError(f'{ch!r} is not a letter of the Ringa alphabet')
+    return LETTERS_START + ord(ch) - ord('a')
+
+
 def codepoint(cons, vowel):
     """Code point of a syllable (vowel in aeiou) or bare mora (vowel None)."""
     row = CONSONANTS.index(cons)
@@ -402,4 +423,37 @@ def from_shibo(text):
             out.append("n'" if starts in ('', 'y', 'ny') else 'n')
         else:
             out.append(label)
+    return ''.join(out)
+
+
+def to_letters(text):
+    """Convert romanized Ringa to Shibo LETTER code points (U+EEC0-U+EEDA).
+    The text keeps its spelling letter for letter; a font with the Shibo ligatures
+    draws it as syllable signs. Punctuation becomes the Shibo signs, spaces stay."""
+    out = []
+    for tok in re.findall(r"[A-Za-z']+|[.,?!]|\s+|.", text):
+        if tok[0].isalpha() or tok[0] == "'":
+            syllabify(tok)  # refuse anything the spelling rules refuse
+            out.extend(chr(letter_codepoint(ch)) for ch in tok)
+        elif tok in SIGNS:
+            out.append(chr(sign_codepoint(tok)))
+        elif tok.isspace():
+            out.append(tok)
+        else:
+            raise RingaSpellingError(f'{tok!r} is not part of Ringa writing')
+    return ''.join(out)
+
+
+def from_letters(text):
+    """Shibo LETTER code points back to romanized Ringa (other characters pass through)."""
+    back = {sign_codepoint(k): k for k in SIGNS if k != 'n-hook'}
+    out = []
+    for ch in text:
+        c = ord(ch)
+        if c == SEPARATOR:
+            out.append("'")
+        elif LETTERS_START <= c < SEPARATOR:
+            out.append(chr(ord('a') + c - LETTERS_START))
+        else:
+            out.append(back.get(c, ch))
     return ''.join(out)

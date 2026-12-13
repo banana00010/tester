@@ -85,11 +85,40 @@
   </div>
 </section>
 
+<section class="band paper">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">Shibo on your keyboard</p><h2>Type plain letters, read Shibo</h2></div>
+      <p class="muted">The Shibo fonts can spell. Type <i>kato</i> and the font joins <i>k</i> + <i>a</i> into <i>ka</i> and <i>t</i> + <i>o</i> into <i>to</i> as ligatures. The pad below is set in <b>Shibo Latin</b>, so what you type stays ordinary letters: copy it, search it, paste it anywhere.</p>
+    </div>
+    <div class="typepad">
+      <div class="pad">
+        <textarea id="pad" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Type romanized Ringa; it is shown in Shibo">Hayo! Kato su eda. Kan'a, chao.</textarea>
+        <div class="under">
+          <p class="plain" id="plain"></p>
+          <div class="btns">
+            <button class="btn ghost" id="cpLatin">Copy as letters</button>
+            <button class="btn ghost" id="cpPua" title="Shibo letter code points U+EEC0–U+EEDA, drawn by the main Shibo font">Copy as Shibo letters</button>
+          </div>
+        </div>
+      </div>
+      <ul class="rules" aria-label="Spelling rules the font follows">
+        <li><span class="sh" data-shibo="pan"></span><p style="margin:0"><code>pan</code> <span>an <i>n</i> that no vowel follows is the final hook</span></p></li>
+        <li><span class="sh" data-shibo="kan'a"></span><p style="margin:0"><code>kan'a</code> <span>an apostrophe keeps the hook before a vowel or <i>y</i>; it is not drawn</span></p></li>
+        <li><span class="sh" data-shibo="katta"></span><p style="margin:0"><code>katta</code> <span>a doubled consonant is a small bare sign (<i>tts</i>, <i>ssh</i>, <i>tch</i> too)</span></p></li>
+        <li><span class="sh" data-shibo="ai"></span><p style="margin:0"><code>ai</code> <span>a vowel on its own is the ring-headed vowel sign</span></p></li>
+        <li><span class="sh" data-shibo="? !"></span><p style="margin:0"><code>. , ? !</code> <span>become Shibo punctuation; a hyphen joins words and is not drawn</span></p></li>
+      </ul>
+    </div>
+    <p class="muted" style="margin:26px 0 0">Two fonts, one set of rules. <b>Shibo</b> (the main font) keeps everything in the Private Use Area: the syllable signs at U+EE00–U+EEBF, and the <b>Shibo letters</b> at U+EEC0–U+EEDA that ligate into syllables. <b>Shibo Latin</b> applies the same ligatures to plain ASCII. Get them from <a href="https://github.com/pastelrbx/tester/tree/main/ringa/font">ringa/font</a>: <code>Shibo-Regular</code>, <code>ShiboLatin-Regular</code>, and the Sans versions.</p>
+  </div>
+</section>
+
 <section class="band ink">
   <div class="wrap narrow">
     <p class="eyebrow">For the technically curious</p>
     <h2>Shibo in Unicode</h2>
-    <p>Shibo lives in the Private Use Area at <b>U+EE00–U+EEFF</b>, a range that the ConScript registries leave free. Each sign's code point is <code>U+EE00 + 8 × row + column</code>, where row is the consonant (0 = none) and column is the vowel (a e i o u, then 5 = bare). The <a href="https://github.com/pastelrbx/tester/tree/main/ringa/font">Shibo font</a> (TTF and WOFF2) is free to use, and the text you type above can be copied as real Shibo characters.</p>
+    <p>Shibo lives in the Private Use Area at <b>U+EE00–U+EEFF</b>, a range that the ConScript registries leave free. Each sign's code point is <code>U+EE00 + 8 × row + column</code>, where row is the consonant (0 = none) and column is the vowel (a e i o u, then 5 = bare). The Shibo letters at <b>U+EEC0–U+EEDA</b> (one per letter, U+EEC0 + its place in a–z) are drawn as syllables by the font's ligatures, and never mix with the signs. The <a href="https://github.com/pastelrbx/tester/tree/main/ringa/font">Shibo font</a> (TTF and WOFF2) is free to use, and the text you type above can be copied as real Shibo characters.</p>
     <p style="margin:0"><button class="btn seal" id="copy">Copy the converter's Shibo text</button> <span id="copied" class="muted" style="margin-left:10px"></span></p>
   </div>
 </section>
@@ -143,6 +172,16 @@
   $('signs').innerHTML = [['n', 'final -n hook'], ['.', 'full stop'], [',', 'comma'], ['?', 'question'], ['!', 'exclamation']].map(([k, l]) =>
     `<div class="feat"><span class="sh">${ch(SIGN[k])}</span><b>${k === 'n' ? '-n' : k}</b><small>${l} · U+${SIGN[k].toString(16).toUpperCase()}</small></div>`).join('');
   render();
+
+  // keyboard pad: the textarea's text is plain letters, the Shibo Latin font draws Shibo
+  const pad = $('pad'), plain = $('plain');
+  const showPlain = () => { plain.innerHTML = 'The text is: <b>' + esc(pad.value || ' ') + '</b>'; };
+  const fit = () => { pad.style.height = 'auto'; pad.style.height = pad.scrollHeight + 'px'; };
+  pad.addEventListener('input', () => { showPlain(); fit(); }); showPlain();
+  document.fonts.ready.then(fit); addEventListener('resize', fit);
+  const copy = async (btn, text) => { const was = btn.textContent; try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied'; } catch (e) { btn.textContent = 'Blocked here'; } setTimeout(() => btn.textContent = was, 1400); };
+  $('cpLatin').onclick = e => copy(e.currentTarget, pad.value);
+  $('cpPua').onclick = e => copy(e.currentTarget, S.toLetters(pad.value));
 })();
 </script>
 </body>

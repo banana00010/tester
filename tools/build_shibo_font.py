@@ -5,7 +5,13 @@ Usage:  pip install fonttools shapely brotli
         python3 tools/build_shibo_font.py
 
 Output: ringa/font/Shibo-Regular.ttf and ringa/font/Shibo-Regular.woff2
-Every sign is mapped to its code point in the Private Use Area block U+EE00-U+EEFF.
+Every sign is mapped to its code point in the Private Use Area block U+EE00-U+EEFF,
+and the Shibo LETTERS (U+EEC0-U+EEDA) are shaped into syllables by ligatures
+(tools/shibo_ligatures.py).
+
+It also writes the alternate fonts that read plain ASCII romanization through the same
+ligatures: ringa/font/ShiboLatin-Regular.ttf/.woff2, and, from the hand-made
+Shibo Sans, ShiboLatin-Sans.ttf/.woff2 (Shibo-Sans.ttf itself gets the letter ligatures).
 """
 import os
 import sys
@@ -16,6 +22,7 @@ from shapely.geometry.polygon import orient
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import shibo
+import shibo_ligatures
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'ringa', 'font')
@@ -124,6 +131,8 @@ def build():
     from fontTools.misc.timeTools import timestampNow
     fb.setupHead(unitsPerEm=UPM, created=timestampNow(), modified=timestampNow())
 
+    shibo_ligatures.add_ligatures(fb.font)
+
     os.makedirs(OUT, exist_ok=True)
     ttf = os.path.join(OUT, 'Shibo-Regular.ttf')
     fb.save(ttf)
@@ -133,6 +142,18 @@ def build():
     write_specimen(woff2)
     print(f'wrote {ttf} ({os.path.getsize(ttf)//1024} KB) and {woff2} ({os.path.getsize(woff2)//1024} KB), '
           f'{len(cmap) - 2} Shibo signs')
+    build_alternates(ttf)
+
+
+def build_alternates(regular_ttf):
+    """The Latin-reading fonts, and the letter ligatures for the hand-made Shibo Sans."""
+    out = [shibo_ligatures.process(regular_ttf, os.path.join(OUT, 'ShiboLatin-Regular.ttf'), 'Shibo Latin')]
+    sans = os.path.join(OUT, 'Shibo-Sans.ttf')
+    if os.path.exists(sans):
+        out.append(shibo_ligatures.process(sans, sans))
+        out.append(shibo_ligatures.process(sans, os.path.join(OUT, 'ShiboLatin-Sans.ttf'), 'Shibo Latin Sans'))
+    for f in out:
+        print('wrote', f, 'and .woff2')
 
 
 if __name__ == '__main__':

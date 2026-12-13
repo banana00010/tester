@@ -37,6 +37,11 @@ jobs:
       - name: Check the lexicon and grammar
         run: python3 tools/check_ringa.py
 
+      - name: Test the Shibo ligature fonts
+        run: |
+          pip install fonttools uharfbuzz shapely
+          python3 tools/test_shibo_ligatures.py
+
       - name: Build dictionary data and fonts
         run: python3 tools/build_site.py
 

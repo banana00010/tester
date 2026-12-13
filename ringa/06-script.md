@@ -114,7 +114,39 @@ Row 23 holds the signs: **U+EEB8** final-*n* hook, **U+EEB9** full stop, **U+EEB
 
 Examples: *pa* = EE00 + 8×1 + 0 = **U+EE08**. *chu* = EE00 + 8×22 + 4 = **U+EEB4**. Bare *k* = EE00 + 8×5 + 5 = **U+EE2D**.
 
-142 code points are used (115 syllables, 22 bare consonants, the hook and 4 punctuation marks). The rest of the block is free for later additions, such as numerals.
+142 code points are used for signs (115 syllables, 22 bare consonants, the hook and 4 punctuation marks), U+EE00–U+EEBF.
+
+### 8a. Shibo letters and ligatures
+
+Shibo can also be written **letter by letter**, the way you type romanization, and the font joins the letters into signs with OpenType ligatures. The letters have their own code points, **U+EEC0–U+EEDA**, after the signs and never overlapping them:
+
+```
+letter code point = U+EEC0 + position in a–z     a = U+EEC0, k = U+EECA, z = U+EED9
+U+EEDA = separator (the apostrophe of kan'a)     l, q, x (U+EECB, U+EED0, U+EED7) stay unassigned
+```
+
+So *kato* can be stored two ways, and both look the same in the Shibo font:
+
+| Stored as | Code points | Good for |
+|---|---|---|
+| signs | U+EE28 U+EE1B (*ka*, *to*) | one character per sign; the canonical form |
+| letters | U+EECA U+EEC0 U+EED3 U+EECE (*k a t o*) | typing with a keyboard layout; keeps the exact spelling |
+
+The two never mix: **only letters are ligature input**. A sign is never part of a ligature, so a run of signs is always drawn exactly as encoded, whatever stands next to it (tested for every pair of signs).
+
+**Shibo Latin** is the alternate font: the same ligatures on plain ASCII letters, so ordinary text such as *Kato su eda.* is shown in Shibo but stays Latin for copying, searching and spell-checking. Capitals look the same as small letters.
+
+The ligature rules are exactly the converter's spelling rules (01-phonology.md §4a and §9), applied left to right, longest match first:
+
+1. **Syllables.** A consonant (one letter or *sh ny ts dz ch*) plus a vowel is one sign: *k a* → *ka*, *t s u* → *tsu*. A vowel on its own is the bare vowel sign.
+2. **Final -n.** An *n* that is not followed by a vowel or *y* is the hook: *pan*, *kanto*. Before *n* it is also the hook: *anna* = *a* + hook + *na*. An *n* that follows no syllable (*n* standing alone) is the bare *n* sign.
+3. **The separator.** *n'* is always the hook, so *kan'a* = *ka* + hook + *a* and *kan'ya* = *ka* + hook + *ya* (without it, *kanya* = *ka* + *nya*). The apostrophe itself is not drawn.
+4. **Bare consonants.** A consonant that starts no syllable is its small bare sign: *kk* in *takki*, a word-final *sh*. Doubled digraphs follow Hepburn: *tts*, *ssh*, *tch*, *ddz* before a vowel give the bare *ts*, *sh*, *ch*, *dz*.
+5. **Punctuation and spaces.** `. , ? !` become the Shibo signs, spaces stay spaces, and in Shibo Latin a hyphen joins words without being drawn. A letter Ringa does not use (*c* on its own, *l*, *q*, *x*) shows as a small empty box.
+
+The ligatures are registered as `rlig` (as well as `liga` and `calt`), so they cannot be switched off by letter-spacing or by turning off "common ligatures".
+
+The rest of the block (U+EEDB–U+EEFF, and columns 6–7 of every row) is free for later additions, such as numerals.
 
 Word spaces, line breaks and digits stay ordinary Unicode characters.
 
@@ -124,9 +156,13 @@ Word spaces, line breaks and digits stay ordinary Unicode characters.
 |---|---|
 | `font/Shibo-Regular.ttf` | The Shibo font. Install it like any font, then type or paste Shibo text. |
 | `font/Shibo-Regular.woff2` | The same font for web pages (`@font-face`). |
+| `font/ShiboLatin-Regular.ttf` / `.woff2` | The alternate font: type plain romanized Ringa and it is drawn as Shibo (§8a). |
+| `font/Shibo-Sans.*`, `font/ShiboLatin-Sans.*` | The Sans style, in both versions. |
 | `font/specimen.html` | Open in a browser: the chart, and a live box that turns romanized Ringa into Shibo as you type. |
 | `tools/shibo.py` | The single source of truth: the drawing of every sign, the code point table and the spelling rules. |
-| `tools/build_shibo_font.py` | Rebuilds the font from `shibo.py` (`pip install fonttools shapely brotli`). |
+| `tools/build_shibo_font.py` | Rebuilds all the fonts from `shibo.py` (`pip install fonttools shapely brotli`): Shibo, Shibo Latin, and the letter ligatures for both Sans fonts. |
+| `tools/shibo_ligatures.py` | Writes the letter glyphs and the ligature rules of §8a into a font. |
+| `tools/test_shibo_ligatures.py` | Shapes every dictionary word and example sentence with HarfBuzz in all four fonts and checks it against the converter (`pip install uharfbuzz`). |
 | `tools/generate_shibo.py` | Redraws `shibo-chart.svg` / `.png`. |
 | `tools/render_shibo_text.py` | Converts text: `"Pan obu kindu su eda!"` → Shibo text, `--codes` for code points, `--back` to romanize Shibo text, or give an output `.png` to draw it. |
 

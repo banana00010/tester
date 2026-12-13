@@ -64,6 +64,22 @@
     return s;
   }
 
+  /* Romanized Ringa -> Shibo LETTERS (U+EEC0 + position in a-z, U+EEDA = apostrophe).
+     The spelling is kept letter for letter; the Shibo font's ligatures draw it as syllables.
+     Unknown bits are dropped, like convert(). */
+  const LETTERS = 0xEEC0, SEP = 0xEEDA;
+  function toLetters(text) {
+    let s = '';
+    for (const t of text.match(/[A-Za-z']+|[.,?!]|\s+|./g) || []) {
+      if (/^[A-Za-z']/.test(t)) {
+        try { syllabify(t); } catch (e) { continue; }
+        for (const c of t.toLowerCase()) s += ch(c === "'" ? SEP : LETTERS + c.charCodeAt(0) - 97);
+      } else if (SIGN[t] && t !== 'n') s += ch(SIGN[t]);
+      else if (/^\s+$/.test(t)) s += t;
+    }
+    return s;
+  }
+
   /* Shibo (Private Use Area) -> romanized Ringa, the reverse of convert().
      Lets search boxes accept Shibo text (issues 16 and 20). Non-Shibo characters pass through. */
   const SIGN_R = Object.fromEntries(Object.entries(SIGN).map(([k, v]) => [v, k]));
@@ -76,6 +92,8 @@
     for (let i = 0; i < cps.length; i++) {
       const n = at(i);
       if (n < BASE || n > BASE + 0xFF) { out += cps[i]; continue; }
+      if (n >= LETTERS && n < SEP) { out += String.fromCharCode(97 + n - LETTERS); continue; }   // Shibo letters
+      if (n === SEP) { out += "'"; continue; }
       if (SIGN_R[n] === 'n') {                 // -n hook; before a vowel or y-syllable write n' so it is not read as na/ya...
         const nx = at(i + 1), row = (nx - BASE) >> 3, col = (nx - BASE) & 7;
         out += (nx >= BASE && nx < SIGN.n && (row === 0 || C[row] === 'y') && col < 5) ? "n'" : 'n';
@@ -95,5 +113,5 @@
     return out;
   }
 
-  root.Shibo = { V, C, BASE, SIGN, PLACE, cp, ch, syllabify, units, convert, toLatin, hasShibo };
+  root.Shibo = { V, C, BASE, SIGN, PLACE, LETTERS, SEP, cp, ch, syllabify, units, convert, toLetters, toLatin, hasShibo };
 })(window);
