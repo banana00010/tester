@@ -114,7 +114,7 @@ Row 23 holds the signs: **U+EEB8** final-*n* hook, **U+EEB9** full stop, **U+EEB
 
 Examples: *pa* = EE00 + 8×1 + 0 = **U+EE08**. *chu* = EE00 + 8×22 + 4 = **U+EEB4**. Bare *k* = EE00 + 8×5 + 5 = **U+EE2D**.
 
-142 code points are used for signs (115 syllables, 22 bare consonants, the hook and 4 punctuation marks), U+EE00–U+EEBF.
+{{count:codepoints}} code points are used for signs ({{count:syllables}} syllables, {{count:bare}} bare consonants, the hook and 4 punctuation marks), U+EE00–U+EEBF.
 
 ### 8a. Shibo letters and ligatures
 

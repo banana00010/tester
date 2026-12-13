@@ -12,21 +12,26 @@
 
 ## File map
 
+These files are **templates**: the prose is written by hand, and the `{{table:...}}`, `{{count:...}}` and `{{words}}` placeholders are filled from [`data/`](../data/) by `tools/build_docs.py`, which writes the finished pages to `docs/ringa/` (and the website). The dictionary itself has no template: it lives in [`data/lexicon/`](../data/lexicon/).
+
 | File | Contents |
 |---|---|
 | [PLAN.md](PLAN.md) | Design brief, the v2 rework rationale, research log, decisions, milestones |
 | [01-phonology.md](01-phonology.md) | Vowels, consonants, the complete 115-syllable grid, phonotactics, the l→r loan lens, orthography |
 | [02-grammar.md](02-grammar.md) | OSV order, 10 coined particles, tense/negation/plural prefixes, adjectives, prepositions, clauses |
-| [03-lexicon.md](03-lexicon.md) | 1,020-word dictionary with etymologies, by semantic field (357-word core + the 2026-12 expansion) |
+| [03-lexicon.md](03-lexicon.md) | {{words}}-word dictionary with etymologies, by semantic field (357-word core + the 2026-12 expansion). Generated from [`data/lexicon/`](../data/lexicon/) by `tools/build_docs.py`; read it on the website or build it locally |
 | [04-lessons.md](04-lessons.md) | 10-lesson course with exercises + answer key + graduation text |
 | [05-reference.md](05-reference.md) | One-page cheat sheet: grid, particles, prefixes, 40 power words, courtesy phrases |
 | [06-script.md](06-script.md) | Shibo: the native featural syllabary in brush strokes — 4 heads, 4 changes, voicing marks, 5 stem endings; its Unicode block U+EE00–U+EEFF |
+| [07-gender.md](07-gender.md) | What is gendered and what is not: the policy, every gender set, and how the checker enforces it |
 | [font/](font/) | The Shibo font (`Shibo-Regular.ttf`, `.woff2`) and `specimen.html`, a live romanization → Shibo converter |
 | `tools/shibo.py` | Single source of truth: every sign's drawing, its code point, and the spelling rules |
 | `tools/build_shibo_font.py` | Builds the font from `shibo.py` |
 | `tools/generate_shibo.py` | Draws the code chart of all 142 signs (`shibo-chart.svg` / `.png`) |
 | `tools/render_shibo_text.py` | Converts romanized Ringa to Shibo text (Unicode) or a picture, and back |
-| `tools/check_ringa.py` | Checks the whole dictionary and docs; `--candidate WORD ...` checks proposed new words |
+| `tools/check_ringa.py` | Checks the whole dictionary and docs (phonology, etymology, gender, examples); `--candidate WORD ...` checks proposed new words |
+| `tools/build_docs.py` | Builds these docs into `docs/ringa/` (Markdown and HTML), filling the `{{...}}` placeholders from `data/` |
+| `tools/build_all.py` | Runs every check and generator, in the same order as CI |
 | [`../prompts/ringa-word-suggester.md`](../prompts/ringa-word-suggester.md) | Agent prompt that suggests new Ringa words by the rules and checks them for clashes |
 | [../docs/translator.html](../docs/translator.html) | English ↔ Ringa translator with word-by-word breakdown and Shibo output. Built on deploy by GitHub Actions (not kept in git); to preview locally run `python3 tools/build_translator.py`, test with `node tools/test_translator.js` |
 
@@ -49,4 +54,4 @@ Ringa is written in **Shibo** — a flowing, brush-written featural syllabary wi
 - Grammar: ~30 items (see 02-grammar.md §15).
 - Sounds: 22 consonants + 5 vowels, one reading rule each, plus the loan filter (l→r).
 - Core conversation: the top ~120 words.
-- A motivated learner can hold simple conversations after a weekend; the 357-word core is a week of casual study (the full dictionary now has 1,020 words).
+- A motivated learner can hold simple conversations after a weekend; the 357-word core is a week of casual study (the full dictionary now has {{words}} words).

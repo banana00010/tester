@@ -1,32 +1,8 @@
 # 05 — Ringa Quick Reference (the one-page cheat sheet, v2)
 
-## The grid (all 115 syllables)
+## The grid (all {{count:syllables}} syllables)
 
-| | a | e | i | o | u |
-|---|---|---|---|---|---|
-| Ø | a | e | i | o | u |
-| p | pa | pe | pi | po | pu |
-| b | ba | be | bi | bo | bu |
-| t | ta | te | ti | to | tu |
-| d | da | de | di | do | du |
-| k | ka | ke | ki | ko | ku |
-| g | ga | ge | gi | go | gu |
-| f | fa | fe | fi | fo | fu |
-| v | va | ve | vi | vo | vu |
-| s | sa | se | si | so | su |
-| z | za | ze | zi | zo | zu |
-| sh | sha | she | shi | sho | shu |
-| j | ja | je | ji | jo | ju |
-| h | ha | he | hi | ho | hu |
-| m | ma | me | mi | mo | mu |
-| n | na | ne | ni | no | nu |
-| ny | nya | nye | nyi | nyo | nyu |
-| w | wa | we | wi | wo | wu |
-| r | ra | re | ri | ro | ru |
-| y | ya | ye | yi | yo | yu |
-| ts | tsa | tse | tsi | tso | tsu |
-| dz | dza | dze | dzi | dzo | dzu |
-| ch | cha | che | chi | cho | chu |
+{{table:grid-short}}
 
 No gaps. No /l/ (l→r is the loan filter). Syllable = (C)V(n); a bare consonant mora may also end a word or precede its own consonant (loans and expressives only: *tak*, *takki*). No other clusters, no diphthongs, every vowel pronounced.
 
@@ -36,29 +12,13 @@ No gaps. No /l/ (l→r is the loan filter). Syllable = (C)V(n); a bare consonant
 [PP] – OBJECT obu SUBJECT su VERB – (po) – (kue/ya)
 ```
 
-## Particles (10)
+## Particles ({{count:particles}})
 
-| | | |
-|---|---|---|
-| su | subject (from *subject*) | mi su veda |
-| obu | object (from *object*) | apo obu eda |
-| tema | topic (from *theme/tema*) | apo tema ... |
-| de | of (*de*) | noma de kato — the cat's name |
-| na | to/toward (Ru *na*, Nl *naar*, De *nach*) | hausu na va |
-| bi | at/with (*by*) | foruka bi eda — eat with a fork |
-| kue | question (*question*) | komen kue? |
-| anka | also (*ankaŭ*) | mi anka |
-| e | and/with (*y/e*) | mama e papa |
-| ya | "right?" (German/Dutch tag *..., ja?*) | gusuta ya? |
+{{table:particles-short}}
 
-## Prefixes (4)
+## Prefixes ({{count:prefixes}})
 
-| | | |
-|---|---|---|
-| zo- | past | zoveda — saw |
-| zi- | future | ziveda — will see |
-| nyu- | not | nyuveda — not see |
-| ju- | plural | jukato — cats |
+{{table:prefixes-short}}
 
 Invented on purpose, from the *z, j, ny* rows that no root starts with. Back vowel *o* = behind (past), front vowel *i* = ahead (future). Order on verbs: **nyu- + tense + verb** (nyuzoveda — did not see).
 

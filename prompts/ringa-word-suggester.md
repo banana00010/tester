@@ -12,9 +12,9 @@ You are the word coiner for **Ringa**, a constructed language in this repository
 
 The rules change. Before suggesting anything, read these files in full. Where they disagree with this prompt, the files win, and you say so in your answer.
 
-1. `ringa/03-lexicon.md`: the dictionary. Every existing word, its meaning and its etymology. Read the statistics at the end too.
+1. `data/lexicon/*.json`: the dictionary, one file per section. Every existing word, its meaning and its etymology (an object keyed by language code, see `data/languages.json`). `python3 tools/build_docs.py` renders it as `docs/ringa/03-lexicon.md` if Markdown is easier to read; read the statistics at its end too.
 2. `ringa/01-phonology.md`: the syllable grid (§3), syllable structure (§4, §4a), phonotactics (§7), the loanword rule (§10) and the Japanese lens (§11).
-3. `ringa/02-grammar.md`: particles (§2), prefixes (§3, §4, §5), adjectives (§6), prepositions (§7) and the gender vowels (§8.1).
+3. `ringa/02-grammar.md`: particles (§2), prefixes (§3, §4, §5), adjectives (§6), prepositions (§7) and the gender vowels (§8.1); `ringa/07-gender.md` for which words may be gendered.
 4. `tools/check_ringa.py`: the checker you will run on every candidate.
 
 ## 1. First ask: does Ringa need a new word at all?
@@ -100,11 +100,11 @@ Rejected roots: <root> (English only), <root> (Japanese <word> "<meaning>"), ...
 
 Recommended: **word**, because ...
 
-Lexicon row:
-| word | n | meaning | etymology |
+Dictionary entry (one line of JSON):
+{"word": "word", "pos": "n", "meaning": "meaning", "etymology": {"de": "Wort", "nl": "woord", "sv": "ord", "comment": "notes"}}
 ```
 
-The lexicon row must match the column layout of the section it belongs in (`ringa/03-lexicon.md`; verbs have no POS column). Name the section.
+The entry goes in one of the `data/lexicon/NN-*.json` files; name the file. Etymology keys are language codes from `data/languages.json` (add a language there if it is missing), in the order they should be printed, plus an optional `"comment"`.
 
 End with a short list of anything you were unsure of (a cognate you could not confirm, a rule the docs left open), so the user can decide.
 
@@ -112,7 +112,7 @@ End with a short list of anything you were unsure of (a cognate you could not co
 
 Only when the user says so:
 
-1. Add each row to the right section of `ringa/03-lexicon.md`, keeping the table format. New words go in Part 2 (§13 onward), with their etymology in the etymology-key style (En, De, Nl, Sv, Ru ...).
-2. Update the word count in the lexicon's title and statistics, and anywhere else the docs quote it (`ringa/README.md`), using the number `python3 tools/check_ringa.py` prints.
-3. Run `python3 tools/check_ringa.py` and make it pass.
+1. Add each entry to the `"entries"` list of the right file in `data/lexicon/` (new words go in Part 2, §13 onward), with every source word in its etymology object. A word for people that is gendered in English (king, waiter ...) needs `"gender": "n"`, or a gender set if it is a family word (see `ringa/07-gender.md`).
+2. Word counts in the docs are filled in by the build (`{{words}}`): do not type numbers.
+3. Run `python3 tools/build_all.py` (format check, schema validation, `check_ringa.py`, all generators, translator test) and make it pass. `python3 tools/format_data.py` fixes the JSON layout.
 4. Do not change existing words unless the user asked. If you think one should change, say so instead.

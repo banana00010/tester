@@ -1,6 +1,8 @@
 // Ringa <-> English translation engine. Pure functions, no DOM.
 // tools/build_translator.py inlines this file into docs/translator.html.
-// Grammar source: ringa/02-grammar.md. Dictionary: ringa/03-lexicon.md (passed in as LEX).
+// Grammar source: ringa/02-grammar.md. Dictionary: data/lexicon/ (passed in as LEX by tools/build_translator.py).
+// FUNC below gives the parser each grammar word's role; tools/test_translator.js checks that every one
+// of them is a dictionary word, so the engine cannot invent grammar words the data does not have.
 function makeRinga(LEX) {
 'use strict';
 
@@ -977,6 +979,6 @@ function search(q) {
   return hits.sort((a, b) => a[0] - b[0]).map(x => x[1]).slice(0, 40);
 }
 
-return { enToRinga, ringaToEn, ringaGloss, analyze, search, size: new Set(LEX.map(e => e.r).concat(Object.keys(FUNC))).size };
+return { enToRinga, ringaToEn, ringaGloss, analyze, search, FUNC, size: new Set(LEX.map(e => e.r).concat(Object.keys(FUNC))).size };
 }
 if (typeof module !== 'undefined') module.exports = makeRinga;

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 27,
+  "title": "Home life, writing & everyday things",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "seruvete", "pos": "n", "meaning": "napkin", "etymology": {"de": "Serviette", "nl": "servet", "ru": "salfetka", "fr": "serviette"}},
+        {"word": "seiru", "pos": "n", "meaning": "rope", "etymology": {"de": "Seil", "nl": "zeel", "sv": "sele (harness)"}},
+        {"word": "kete", "pos": "n", "meaning": "chain", "etymology": {"de": "Kette", "nl": "keten", "sv": "kedja", "en": "chain", "la": "catena"}},
+        {"word": "sukeru", "pos": "n", "meaning": "bowl; shell", "etymology": {"de": "Schale", "nl": "schaal", "sv": "skål \"bowl\"", "en": "shell/scale"}},
+        {"word": "keruze", "pos": "n", "meaning": "candle", "etymology": {"de": "Kerze", "nl": "kaars"}},
+        {"word": "sukatu", "pos": "n", "meaning": "treasure", "etymology": {"de": "Schatz", "nl": "schat", "sv": "skatt", "en": "scot (as in *scot-free*)"}},
+        {"word": "shuruse", "pos": "n", "meaning": "apron", "etymology": {"de": "Schürze", "nl": "schort", "en": "shirt/skirt (same root)"}},
+        {"word": "risute", "pos": "n", "meaning": "list", "etymology": {"de": "Liste", "nl": "lijst", "sv": "lista", "ru": "list \"sheet\"", "en": "list"}},
+        {"word": "sida", "pos": "n", "meaning": "page; side", "etymology": {"sv": "sida", "no": "side", "da": "side", "de": "Seite", "nl": "zijde", "en": "side"}},
+        {"word": "tsifura", "pos": "n", "meaning": "digit, figure (written number)", "etymology": {"de": "Ziffer", "nl": "cijfer", "sv": "siffra", "ru": "tsifra", "ar": "ṣifr"}},
+        {"word": "tafe", "pos": "n", "meaning": "board, blackboard", "etymology": {"de": "Tafel", "nl": "tafel", "sv": "tavla", "la": "tabula"}},
+        {"word": "hefuto", "pos": "n", "meaning": "notebook, exercise book", "etymology": {"de": "Heft", "comment": "Nl *schrift* is the other branch"}},
+        {"word": "rinie", "pos": "n", "meaning": "line", "etymology": {"de": "Linie", "nl": "lijn", "sv": "linje", "ru": "liniya", "en": "line"}},
+        {"word": "punkuto", "pos": "n", "meaning": "point, dot, full stop", "etymology": {"de": "Punkt", "nl": "punt", "sv": "punkt", "ru": "punkt", "en": "point"}},
+        {"word": "kuraisu", "pos": "n", "meaning": "circle", "etymology": {"de": "Kreis", "nl": "kring", "sv": "krets", "ru": "krug"}},
+        {"word": "taburete", "pos": "n", "meaning": "pill, tablet", "etymology": {"de": "Tablette", "nl": "tablet", "sv": "tablett", "ru": "tabletka"}},
+        {"word": "husuten", "pos": "v", "meaning": "cough; a cough", "etymology": {"de": "husten/Husten", "nl": "hoesten", "sv": "hosta"}},
+        {"word": "kehure", "pos": "n", "meaning": "throat", "etymology": {"de": "Kehle", "nl": "keel"}},
+        {"word": "tsehe", "pos": "n", "meaning": "toe", "etymology": {"de": "Zeh(e)", "nl": "teen", "sv": "tå", "en": "toe"}}
+      ]
+    }
+  ]
+}

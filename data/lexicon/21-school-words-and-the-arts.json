@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 21,
+  "title": "School, words & the arts",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "burefu", "pos": "n", "meaning": "letter (mail)", "etymology": {"de": "Brief", "nl": "brief", "sv": "brev", "no": "brev", "da": "brev", "comment": "from La *breve*"}},
+        {"word": "rita", "pos": "n", "meaning": "letter (of the alphabet), character", "etymology": {"la": "littera", "en": "letter", "fr": "lettre", "es": "letra", "ru": "litera", "comment": "l→r"}},
+        {"word": "kurase", "pos": "n", "meaning": "class (at school), grade", "etymology": {"de": "Klasse", "nl": "klas", "sv": "klass", "ru": "klass", "en": "class"}},
+        {"word": "voruto", "pos": "n", "meaning": "word", "etymology": {"de": "Wort", "nl": "woord", "sv": "ord", "en": "word"}},
+        {"word": "satse", "pos": "n", "meaning": "sentence", "etymology": {"de": "Satz", "sv": "sats", "comment": "Nl *zin* is the other branch"}},
+        {"word": "ringa", "pos": "n", "meaning": "language, tongue (also the name of this language)", "etymology": {"la": "lingua", "it": "lingua", "fr": "langue", "es": "lengua", "en": "language/linguistics", "comment": "l→r"}},
+        {"word": "anto", "pos": "v", "meaning": "answer; an answer", "etymology": {"de": "Antwort", "nl": "antwoord", "en": "answer (all \"against-word\")"}},
+        {"word": "sutori", "pos": "n", "meaning": "story, tale", "etymology": {"en": "story", "it": "storia", "ru": "istoriya", "el": "historia"}},
+        {"word": "hisutori", "pos": "n", "meaning": "history", "etymology": {"en": "history", "de": "Historie", "ru": "istoriya", "el": "historia"}},
+        {"word": "neusu", "pos": "n", "meaning": "news", "etymology": {"nl": "nieuws", "en": "news", "de": "Neues", "ru": "novosti"}},
+        {"word": "sangu", "pos": "n", "meaning": "song", "etymology": {"en": "song", "de": "Gesang", "nl": "zang", "sv": "sång"}},
+        {"word": "kunsuto", "pos": "n", "meaning": "art", "etymology": {"de": "Kunst", "nl": "kunst", "sv": "konst"}},
+        {"word": "numeru", "pos": "n", "meaning": "number", "etymology": {"de": "Nummer", "nl": "nummer", "sv": "nummer", "ru": "nomer", "la": "numerus"}},
+        {"word": "tesuto", "pos": "n", "meaning": "test, exam", "etymology": {"comment": "international *test*"}},
+        {"word": "idea", "pos": "n", "meaning": "idea", "etymology": {"de": "Idee", "ru": "ideya", "comment": "international *idea*"}},
+        {"word": "puran", "pos": "n", "meaning": "plan", "etymology": {"comment": "international *plan*"}},
+        {"word": "suporutu", "pos": "n", "meaning": "sport", "etymology": {"comment": "international *sport*"}},
+        {"word": "gitara", "pos": "n", "meaning": "guitar", "etymology": {"de": "Gitarre", "ru": "gitara", "comment": "international *guitar*"}},
+        {"word": "piano", "pos": "n", "meaning": "piano", "etymology": {"comment": "international *piano*"}},
+        {"word": "toromu", "pos": "n", "meaning": "drum", "etymology": {"de": "Trommel", "nl": "trom", "sv": "trumma", "en": "drum"}},
+        {"word": "furote", "pos": "n", "meaning": "flute", "etymology": {"de": "Flöte", "nl": "fluit", "sv": "flöjt", "ru": "fleyta", "en": "flute"}},
+        {"word": "viorin", "pos": "n", "meaning": "violin", "etymology": {"de": "Violine", "ru": "violin (archaic)", "comment": "international *violin*"}},
+        {"word": "tenisu", "pos": "n", "meaning": "tennis", "etymology": {"comment": "international *tennis*"}},
+        {"word": "gorufu", "pos": "n", "meaning": "golf", "etymology": {"comment": "international *golf*"}},
+        {"word": "tekun", "pos": "n", "meaning": "sign, symbol, token", "etymology": {"nl": "teken", "sv": "tecken", "de": "Zeichen", "en": "token"}},
+        {"word": "vise", "pos": "v", "meaning": "show", "etymology": {"no": "vise", "da": "vise", "sv": "visa", "de": "weisen", "la": "videre/visus"}}
+      ]
+    }
+  ]
+}

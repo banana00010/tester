@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 20,
+  "title": "More body & health",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "arumu", "pos": "n", "meaning": "arm", "etymology": {"en": "arm", "de": "Arm", "nl": "arm", "sv": "arm", "la": "armus (shoulder)"}},
+        {"word": "bein", "pos": "n", "meaning": "leg", "etymology": {"de": "Bein", "nl": "been", "sv": "ben", "en": "bone (same root)"}},
+        {"word": "fingu", "pos": "n", "meaning": "finger", "etymology": {"en": "finger", "de": "Finger", "nl": "finger", "sv": "finger"}},
+        {"word": "kunie", "pos": "n", "meaning": "knee", "etymology": {"en": "knee", "de": "Knie", "nl": "knie", "sv": "knä"}},
+        {"word": "rukun", "pos": "n", "meaning": "back (of the body)", "etymology": {"de": "Rücken", "nl": "rug", "sv": "rygg", "en": "ridge"}},
+        {"word": "bauku", "pos": "n", "meaning": "belly", "etymology": {"de": "Bauch", "nl": "buik", "sv": "buk"}},
+        {"word": "magen", "pos": "n", "meaning": "stomach", "etymology": {"de": "Magen", "nl": "maag", "sv": "mage", "en": "maw"}},
+        {"word": "neke", "pos": "n", "meaning": "neck", "etymology": {"en": "neck", "nl": "nek", "sv": "nacke", "de": "Nacken"}},
+        {"word": "shurute", "pos": "n", "meaning": "shoulder", "etymology": {"de": "Schulter", "nl": "schouder", "sv": "skuldra", "en": "shoulder"}},
+        {"word": "gezi", "pos": "n", "meaning": "face", "etymology": {"de": "Gesicht", "nl": "gezicht (from *sehen/zien* \"see\")"}},
+        {"word": "hudu", "pos": "n", "meaning": "skin", "etymology": {"sv": "hud", "no": "hud", "da": "hud", "de": "Haut", "nl": "huid", "en": "hide"}},
+        {"word": "kurevu", "pos": "n", "meaning": "blood", "etymology": {"ru": "krov'", "pl": "krew", "cs": "krev", "sr": "krv", "la": "cruor"}},
+        {"word": "kosuti", "pos": "n", "meaning": "bone", "etymology": {"ru": "kost'", "pl": "kość", "cs": "kost", "la": "costa (rib)"}},
+        {"word": "burein", "pos": "n", "meaning": "brain", "etymology": {"en": "brain", "nl": "brein", "fy": "brein"}},
+        {"word": "tungu", "pos": "n", "meaning": "tongue", "etymology": {"en": "tongue", "de": "Zunge", "nl": "tong", "sv": "tunga"}},
+        {"word": "ripe", "pos": "n", "meaning": "lip", "etymology": {"de": "Lippe", "nl": "lip", "sv": "läpp", "en": "lip", "la": "labium"}},
+        {"word": "barute", "pos": "n", "meaning": "beard", "etymology": {"de": "Bart", "nl": "baard", "ru": "boroda", "la": "barba", "en": "beard"}},
+        {"word": "nagu", "pos": "n", "meaning": "nail (finger, toe)", "etymology": {"de": "Nagel", "nl": "nagel", "sv": "nagel", "ru": "nogot'", "en": "nail"}},
+        {"word": "erubo", "pos": "n", "meaning": "elbow", "etymology": {"de": "Ellbogen", "nl": "elleboog", "sv": "armbåge", "en": "elbow"}},
+        {"word": "musukeru", "pos": "n", "meaning": "muscle", "etymology": {"de": "Muskel", "sv": "muskel", "ru": "muskul", "comment": "international *muscle*"}},
+        {"word": "rebere", "pos": "n", "meaning": "liver", "etymology": {"de": "Leber", "nl": "lever", "sv": "lever", "en": "liver"}},
+        {"word": "burusuto", "pos": "n", "meaning": "chest, breast", "etymology": {"de": "Brust", "nl": "borst", "sv": "bröst", "en": "breast"}},
+        {"word": "sumerutsu", "pos": "n", "meaning": "pain, ache", "etymology": {"de": "Schmerz", "nl": "smart", "sv": "smärta", "en": "smart (to sting)"}},
+        {"word": "fiba", "pos": "n", "meaning": "fever", "etymology": {"en": "fever", "de": "Fieber", "sv": "feber", "la": "febris"}},
+        {"word": "taren", "pos": "n", "meaning": "tear (from the eye)", "etymology": {"de": "Träne", "nl": "traan", "sv": "tår", "en": "tear"}},
+        {"word": "atemu", "pos": "v", "meaning": "breathe; breath", "etymology": {"de": "Atem/atmen", "nl": "adem", "sv": "anda", "el": "atmos"}},
+        {"word": "sutemu", "pos": "n", "meaning": "voice", "etymology": {"de": "Stimme", "nl": "stem", "sv": "stämma"}},
+        {"word": "virusu", "pos": "n", "meaning": "virus", "etymology": {"comment": "international *virus*"}},
+        {"word": "vitamin", "pos": "n", "meaning": "vitamin", "etymology": {"comment": "international *vitamin*"}},
+        {"word": "kurire", "pos": "v", "meaning": "heal, cure", "etymology": {"de": "kurieren", "nl": "kureren", "sv": "kurera", "en": "cure", "la": "curare"}},
+        {"word": "nate", "pos": "adj", "meaning": "wet", "etymology": {"nl": "nat", "de": "nass", "sv": "våt (Dutch/German root)"}},
+        {"word": "toroke", "pos": "adj", "meaning": "dry", "etymology": {"de": "trocken", "nl": "droog", "sv": "torr", "en": "dry"}}
+      ]
+    }
+  ]
+}

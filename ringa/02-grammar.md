@@ -62,20 +62,9 @@ No copula, no aru/iru-style split (Japanese needs two existence verbs; Ringa nee
 
 ## 2. Particles (the entire closed set)
 
-Ten particles. Each has exactly one job. Every one is mnemonizable from an international word — none is a Japanese particle.
+{{count:particles}} particles. Each has exactly one job. Every one is mnemonizable from an international word — none is a Japanese particle.
 
-| Particle | From | Function | Example |
-|---|---|---|---|
-| **su** | *subject* | marks the doer/subject | *Mi su veda.* — I see. |
-| **obu** | *object* | marks the patient/object | *Apo obu eda.* — Eat an apple. |
-| **tema** | *theme/tema* | marks old/known information; replaces `su`/`obu` | *Apo tema...* — As for the apple... |
-| **de** | *de/di/of* | "of": **possessed de possessor** | *noma de kato* — the cat's name (name of cat) |
-| **na** | Ru/Pl/Cs *na* "onto, to", Nl *naar*, De *nach* | to, toward (goal of motion), at (goal-like location) | *hausu na va* — go to the house |
-| **bi** | *by* | at (place of action), by means of | *foruka bi eda* — eat with a fork |
-| **kue** | *question*, Spanish *¿qué?* | makes any statement a yes/no question | *Tu su va kue?* — You're going? |
-| **anka** | *ankaŭ/also* | "also, too" | *mi anka* — me too |
-| **e** | *y/e (and)* | connects nouns, "with"; chains verbs | *papa e mama* — dad and mom |
-| **ya** | German/Dutch tag *..., ja?* | "right? / isn't it?" | *Gusuta po ya?* — Tasty, right? (polite) |
+{{table:particles}}
 
 ### 2.1 Particle position and stacking ban
 
@@ -201,21 +190,9 @@ The prefixes do this only in the description slot, at the end of the sentence. B
 
 Ringa has **prepositions**: they come *before* the noun phrase — a deliberate typological rebellion (OV languages are usually postpositional; we break the Greenberg correlation on purpose, per the design brief).
 
-| Preposition | From | Meaning | Example |
-|---|---|---|---|
-| **in-** | *in* | at/in (locative prefix on the noun) | *in-hausu* — at home; *in-tokio* — in Tokyo |
-| **poru** | *por/for* | for (benefit) | *poru tu* — for you |
-| **kontora** | *contra* | against | *kontora vindo* — against the wind |
-| **minu** | *minus* | without | *minu mone* — without money |
-| **bifo** | *before/vor/voor* | before (time) | *bifo nota* — before night |
-| **posu** | *post* | after | *posu nota* — after night |
-| **supura** | *super* | above | *supura tabu* — above the table |
-| **subu** | *sub* | under | *subu tabu* — under the table |
-| **toran** | *trans* | through | *toran sutado* — through the city |
-| **intera** | *inter* | between | *intera jumonta* — between the mountains |
-| **fon** | *von / van / från / from* | from (place, time, source) | *fon sutado* — from the city |
+{{table:prepositions}}
 
-Eleven internationally transparent prepositions (*fon* "from" was added on 2026-12-12), all **before** the noun, never after. A PP slots into the template **before the object**:
+{{count:prepositions}} internationally transparent prepositions, counting the locative *in-* (*fon* "from" was added on 2026-12-12), all **before** the noun, never after. A PP slots into the template **before the object**:
 
 ```
 [PP] – OBJECT – SUBJECT – VERB
@@ -225,17 +202,7 @@ Eleven internationally transparent prepositions (*fon* "from" was added on 2026-
 
 ## 8. Pronouns
 
-| Person | Ringa | From |
-|---|---|---|
-| I / me | **mi** | *mi/moi/me* |
-| you (sg) | **tu** | *tu/tú/ti* |
-| they (one person, neutral; the default) | **onu** | Slavic *on/ona/ono*, with Ringa's neutral -u (see §8.1) |
-| he | **ono** | Slavic *on* |
-| she | **ona** | Slavic *ona* |
-| it | **eto** | Russian *eto* "it, this" |
-| we | **jumi** | ju- + mi |
-| you (pl) | **jutu** | ju- + tu |
-| they (pl) | **juonu** (neutral, default) / **juono** (all male) / **juona** (all female) | ju- + onu/ono/ona |
+{{table:pronouns}}
 
 ### 8.1 The gender vowel system: o / a / u
 
@@ -252,6 +219,8 @@ Third-person pronouns, and every family word that has gendered forms, are built 
 - **Mi obu onu su zoveda.** — They saw me. (object *mi* first, subject *onu* second, as always)
 
 Words that are not about family have only one form and no gender: *patonu* (partner, spouse), *mesutoro* (teacher), *dokuta* (doctor), *furen* (friend). There is no female form of any job title.
+
+The full gender policy, with every gender set and every deliberately neutral word, is in [07-gender.md](07-gender.md).
 
 *Eto* (it) stays strictly inanimate. Using it of a person is dehumanizing, as in English.
 

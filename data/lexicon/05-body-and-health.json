@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 5,
+  "title": "Body & health",
+  "part": 1,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "oko", "pos": "n", "meaning": "eye", "etymology": {"sla": "oko", "de": "Auge", "nl": "oog", "no": "øye"}},
+        {"word": "ore", "pos": "n", "meaning": "ear", "etymology": {"en": "ear", "de": "Ohr", "nl": "oor", "no": "øre", "da": "øre"}},
+        {"word": "naso", "pos": "n", "meaning": "nose", "etymology": {"en": "nose", "de": "Nase", "nl": "neus", "sla": "nos"}},
+        {"word": "mun", "pos": "n", "meaning": "mouth", "etymology": {"de": "Mund", "nl": "mond", "no": "munn", "en": "mouth"}},
+        {"word": "hando", "pos": "n", "meaning": "hand", "etymology": {"en": "hand", "de": "Hand", "nl": "hand", "da": "hånd", "no": "hånd"}},
+        {"word": "futo", "pos": "n", "meaning": "foot", "etymology": {"en": "foot", "de": "Fuß", "nl": "voet", "sv": "fot", "no": "fot"}},
+        {"word": "kapo", "pos": "n", "meaning": "head", "etymology": {"de": "Kopf", "nl": "kop", "la": "caput"}},
+        {"word": "harutsu", "pos": "n", "meaning": "heart", "etymology": {"en": "heart", "de": "Herz", "nl": "hart", "sv": "hjärta"}},
+        {"word": "hara", "pos": "n", "meaning": "hair", "etymology": {"de": "Haar", "nl": "haar", "sv": "hår", "da": "hår", "no": "hår", "is": "hár", "en": "hair"}},
+        {"word": "denta", "pos": "n", "meaning": "tooth", "etymology": {"it": "dente"}},
+        {"word": "koropu", "pos": "n", "meaning": "body", "etymology": {"de": "Körper", "sv": "kropp", "la": "corpus"}},
+        {"word": "sunda", "pos": "adj", "meaning": "healthy", "etymology": {"de": "gesund", "nl": "gezond", "sv": "sund", "da": "sund", "no": "sund", "en": "sound"}},
+        {"word": "siku", "pos": ["adj", "v"], "meaning": "sick, hurt", "etymology": {"en": "sick", "nl": "ziek", "no": "syk", "de": "siech"}},
+        {"word": "faruma", "pos": "n", "meaning": "medicine", "etymology": {"en": "pharma", "fr": "pharmacie"}},
+        {"word": "doma", "pos": "v", "meaning": "sleep", "etymology": {"es": "dormir", "fr": "dormir", "it": "dormire"}},
+        {"word": "veka", "pos": "v", "meaning": "wake up, wake", "etymology": {"en": "wake", "de": "wecken", "nl": "wekken", "no": "vekke"}},
+        {"word": "doromu", "pos": "n", "meaning": "dream", "etymology": {"en": "dream", "de": "Traum", "nl": "droom", "da": "drøm", "no": "drøm"}},
+        {"word": "fati", "pos": "adj", "meaning": "tired", "etymology": {"fr": "fatigué", "es": "fatigado", "it": "affaticato", "en": "fatigue"}},
+        {"word": "mori", "pos": "v", "meaning": "die", "etymology": {"la": "mori", "fr": "mourir"}},
+        {"word": "viva", "pos": "v", "meaning": "live", "etymology": {"la": "vivere", "it": "vivere"}}
+      ]
+    }
+  ]
+}

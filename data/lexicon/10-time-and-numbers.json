@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 10,
+  "title": "Time & numbers",
+  "part": 1,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "un", "pos": "num", "meaning": "1", "etymology": {"en": "one", "fr": "un", "es": "uno", "la": "unus", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "du", "pos": "num", "meaning": "2", "etymology": {"en": "two", "la": "duo", "it": "due", "ru": "dva", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "tiri", "pos": "num", "meaning": "3", "etymology": {"en": "three", "la": "tres", "ru": "tri", "nl": "drie", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "fia", "pos": "num", "meaning": "4", "etymology": {"de": "vier", "nl": "vier", "en": "four", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "fifu", "pos": "num", "meaning": "5", "etymology": {"de": "fünf", "nl": "vijf", "en": "five", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "se", "pos": "num", "meaning": "6", "etymology": {"en": "six", "de": "sechs", "ru": "shest'", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "sete", "pos": "num", "meaning": "7", "etymology": {"en": "seven", "de": "sieben", "ru": "sem'", "it": "sette", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "oto", "pos": "num", "meaning": "8", "etymology": {"en": "eight", "de": "acht", "it": "otto", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "nove", "pos": "num", "meaning": "9", "etymology": {"en": "nine", "de": "neun", "it": "nove", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "deka", "pos": "num", "meaning": "10", "etymology": {"en": "ten", "grc": "deka", "comment": "the numerals Germanic, Romance and Slavic share; *four* and *five* from the Germanic side (grid-adapted)"}},
+        {"word": "sento", "pos": "num", "meaning": "100", "etymology": {"it": "cento", "fr": "cent"}},
+        {"word": "kiro", "pos": "num", "meaning": "1000", "etymology": {"en": "kilo-", "el": "chili-"}},
+        {"word": "-esu", "pos": "suf", "meaning": "ordinal: N-esu", "etymology": {"it": "-esimo"}},
+        {"word": "purima", "pos": "adj", "meaning": "first, best", "etymology": {"it": "prima / primo"}},
+        {"word": "nun", "pos": "adv", "meaning": "now", "etymology": {"de": "nun", "nl": "nu", "en": "now"}},
+        {"word": "hoite", "pos": "adv", "meaning": "today", "etymology": {"de": "heute", "nl": "heden", "en": "today"}},
+        {"word": "gesuta", "pos": "adv", "meaning": "yesterday", "etymology": {"de": "gestern", "nl": "gisteren", "en": "yester-"}},
+        {"word": "imogen", "pos": "adv", "meaning": "tomorrow", "etymology": {"sv": "i morgon", "da": "i morgen", "no": "i morgen", "is": "á morgun", "de": "morgen", "nl": "morgen", "comment": "\"in the morning\" → \"tomorrow\". One word, so it never clashes with *in-mogen* \"in the morning\""}},
+        {"see": "dagu"},
+        {"see": "nota"},
+        {"see": "mogen"},
+        {"see": "aben"},
+        {"word": "wiku", "pos": "n", "meaning": "week", "etymology": {"en": "week", "nl": "week", "de": "Woche", "sv": "vecka"}},
+        {"see": "runa"},
+        {"word": "anyo", "pos": "n", "meaning": "year", "etymology": {"es": "año", "it": "anno"}},
+        {"word": "tenpo", "pos": "n", "meaning": "time", "etymology": {"it": "tempo", "comment": "cluster busted"}},
+        {"word": "ora", "pos": "n", "meaning": "hour", "etymology": {"en": "hour", "de": "Uhr", "nl": "uur", "la": "hora", "es": "hora"}},
+        {"word": "wen", "pos": "int", "meaning": "when", "etymology": {"en": "when", "de": "wann", "nl": "wanneer"}},
+        {"word": "wa", "pos": "int", "meaning": "why", "etymology": {"nl": "waarom", "de": "warum", "en": "why", "comment": "clipped"}},
+        {"word": "aga", "pos": "conj", "meaning": "if (ends its clause)", "etymology": {"hi": "agar", "ur": "agar", "fa": "agar", "tr": "eğer", "kk": "eger"}},
+        {"word": "mera", "pos": "adv", "meaning": "more", "etymology": {"sv": "mer/mera", "da": "mere", "no": "mere", "nl": "meer", "de": "mehr", "en": "more"}},
+        {"word": "masima", "pos": "adv", "meaning": "most", "etymology": {"es": "máximo"}}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 7,
+  "title": "Travel & modern world",
+  "part": 1,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "takusi", "pos": "n", "meaning": "taxi", "etymology": {"comment": "international *taxi* (grid-adapted)"}},
+        {"word": "hotere", "pos": "n", "meaning": "hotel", "etymology": {"en": "hotel", "comment": "l→r, final vowel added"}},
+        {"word": "otobu", "pos": "n", "meaning": "bus", "etymology": {"fr": "autobus", "it": "autobus", "nl": "autobus", "pl": "autobus", "es": "autobús", "ru": "avtobus"}},
+        {"word": "vagon", "pos": "n", "meaning": "train", "etymology": {"es": "vagón", "en": "wagon"}},
+        {"word": "avion", "pos": "n", "meaning": "airplane", "etymology": {"es": "avión"}},
+        {"word": "boto", "pos": "n", "meaning": "boat, ship", "etymology": {"en": "boat", "de": "Boot / boot", "nl": "Boot / boot", "sv": "båt"}},
+        {"word": "auto", "pos": "n", "meaning": "car", "etymology": {"de": "auto", "nl": "auto", "it": "auto", "es": "carro", "pt": "carro"}},
+        {"word": "pasupo", "pos": "n", "meaning": "passport", "etymology": {"en": "passport", "comment": "truncated"}},
+        {"word": "banka", "pos": "n", "meaning": "bank", "etymology": {"it": "banca"}},
+        {"word": "posuto", "pos": "n", "meaning": "post office, mail", "etymology": {"en": "post"}},
+        {"word": "terefon", "pos": "n", "meaning": "telephone", "etymology": {"de": "Telefon", "sv": "telefon", "da": "telefon", "no": "telefon", "pl": "telefon", "comment": "l→r"}},
+        {"word": "intane", "pos": "n", "meaning": "internet", "etymology": {"en": "internet", "comment": "final t dropped"}},
+        {"word": "wifi", "pos": "n", "meaning": "wifi", "etymology": {"comment": "international *wifi*"}},
+        {"word": "kamera", "pos": "n", "meaning": "camera", "etymology": {"en": "camera"}},
+        {"word": "tivi", "pos": "n", "meaning": "television", "etymology": {"it": "tivù", "comment": "the letters T-V read aloud"}},
+        {"word": "radio", "pos": "n", "meaning": "radio", "etymology": {"en": "radio"}},
+        {"word": "konpi", "pos": "n", "meaning": "computer", "etymology": {"en": "computer", "comment": "truncated"}},
+        {"word": "gazeta", "pos": "n", "meaning": "newspaper", "etymology": {"ru": "gazeta", "pl": "gazeta", "pt": "gazeta", "it": "gazzetta"}},
+        {"word": "metoro", "pos": "n", "meaning": "subway", "etymology": {"es": "metro", "it": "metro", "ru": "metro", "comment": "cluster split with o"}},
+        {"word": "paruku", "pos": "n", "meaning": "park", "etymology": {"en": "park"}},
+        {"word": "muzika", "pos": "n", "meaning": "music", "etymology": {"es": "música", "pt": "música", "comment": "the sc→sh filter!"}},
+        {"word": "gurashi", "pos": "interj", "meaning": "thanks", "etymology": {"es": "gracias", "it": "grazie", "pt": "graças", "la": "gratias"}}
+      ]
+    }
+  ]
+}

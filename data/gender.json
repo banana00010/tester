@@ -1,0 +1,34 @@
+{
+  "$schema": "schema/gender.schema.json",
+  "description": "Ringa gender policy (written out in ringa/07-gender.md). tools/check_ringa.py enforces it against every dictionary entry.",
+  "kinds": {
+    "family": "kinship words (parent, sibling, child, ...): one stem with -o male, -a female, -u neutral",
+    "pronoun": "third-person pronouns: onu/ono/ona and their plurals",
+    "person": "the plain words for an adult person: peson person, man man, fura woman"
+  },
+  "sets": {
+    "parent": {"kind": "family", "about": "parent"},
+    "child": {"kind": "family", "about": "child, offspring"},
+    "sibling": {"kind": "family", "about": "sibling"},
+    "grandparent": {"kind": "family", "about": "grandparent"},
+    "grandchild": {"kind": "family", "about": "grandchild"},
+    "auntuncle": {"kind": "family", "about": "aunt or uncle"},
+    "cousin": {"kind": "family", "about": "cousin"},
+    "nibling": {"kind": "family", "about": "sibling's child (nephew, niece)"},
+    "they": {"kind": "pronoun", "about": "third person singular"},
+    "they-plural": {"kind": "pronoun", "about": "third person plural"},
+    "adult": {"kind": "person", "about": "adult person"}
+  },
+  "irregular": {
+    "mama": "universal nursery word; kept as is although it does not end in the -a/-o/-u pattern by design",
+    "papa": "universal nursery word; male although it ends in -a",
+    "opa": "informal nursery word (De/Nl/Sv Opa); male although it ends in -a",
+    "oma": "informal nursery word (De/Nl/Sv Oma)",
+    "paren": "neutral member of the parent set; no -u because it keeps the international form",
+    "man": "male member of the person set; international form",
+    "fura": "female member of the person set",
+    "peson": "neutral member of the person set; international form"
+  },
+  "auditWords": ["man", "men", "woman", "women", "boy", "girl", "king", "queen", "prince", "princess", "husband", "wife", "boyfriend", "girlfriend", "bride", "groom", "widow", "widower", "waiter", "waitress", "actor", "actress", "steward", "stewardess", "lady", "gentleman", "sir", "madam", "lord", "duke", "duchess", "emperor", "empress", "monk", "nun", "priest", "priestess", "hero", "heroine", "god", "goddess", "wizard", "witch", "mother", "father", "mom", "dad", "son", "daughter", "brother", "sister", "uncle", "aunt", "nephew", "niece", "grandfather", "grandmother", "grandson", "granddaughter", "grandpa", "grandma", "he", "she", "male", "female", "lesbian", "spouse", "monarch", "policeman", "fireman", "chairman", "businessman", "host", "hostess", "masculine", "feminine"],
+  "auditNote": "An entry whose meaning uses one of these English words must say how it handles gender: \"gender\": \"m\" or \"f\" inside a set, or \"gender\": \"n\" for a deliberately neutral word (partner, monarch, hero, ...)."
+}

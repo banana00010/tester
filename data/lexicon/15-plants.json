@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 15,
+  "title": "Plants",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "puranta", "pos": "n", "meaning": "plant", "etymology": {"en": "plant", "nl": "plant", "de": "Pflanze", "sv": "planta", "ru": "plantatsiya \"plantation\"", "la": "planta"}},
+        {"word": "gurasu", "pos": "n", "meaning": "grass", "etymology": {"en": "grass", "de": "Gras", "nl": "gras", "sv": "gräs"}},
+        {"word": "burata", "pos": "n", "meaning": "leaf", "etymology": {"de": "Blatt", "nl": "blad", "sv": "blad", "en": "blade (of grass)"}},
+        {"word": "worute", "pos": "n", "meaning": "root", "etymology": {"nl": "wortel", "de": "Wurzel", "en": "wort", "sv": "rot"}},
+        {"word": "keren", "pos": "n", "meaning": "seed, kernel, core", "etymology": {"de": "Kern", "nl": "kern", "sv": "kärna", "en": "kernel"}},
+        {"word": "houto", "pos": "n", "meaning": "wood (the material)", "etymology": {"nl": "hout", "de": "Holz", "sv": "holt (grove)", "en": "holt"}},
+        {"word": "roza", "pos": "n", "meaning": "rose", "etymology": {"de": "Rose", "nl": "roos", "sv": "ros", "ru": "roza", "la": "rosa", "comment": "international *rose*"}},
+        {"word": "tomato", "pos": "n", "meaning": "tomato", "etymology": {"comment": "international *tomato* (Nahuatl *tomatl*)"}},
+        {"word": "karutofu", "pos": "n", "meaning": "potato", "etymology": {"de": "Kartoffel", "ru": "kartofel'", "pl": "kartofel", "comment": "Sv *potatis* is the other branch"}},
+        {"word": "morotu", "pos": "n", "meaning": "carrot", "etymology": {"sv": "morot", "ru": "morkov'", "pl": "marchew", "de": "Möhre"}},
+        {"word": "maisu", "pos": "n", "meaning": "corn, maize", "etymology": {"de": "Mais", "nl": "maïs", "sv": "majs", "ru": "mais", "tnq": "mahiz"}},
+        {"word": "bona", "pos": "n", "meaning": "bean", "etymology": {"de": "Bohne", "nl": "boon", "sv": "böna", "en": "bean"}},
+        {"word": "nusu", "pos": "n", "meaning": "nut", "etymology": {"de": "Nuss", "nl": "noot", "sv": "nöt", "en": "nut"}},
+        {"word": "keresu", "pos": "n", "meaning": "cherry", "etymology": {"de": "Kirsche", "nl": "kers", "sv": "körsbär", "en": "cherry", "fr": "cerise"}},
+        {"word": "birune", "pos": "n", "meaning": "pear", "etymology": {"de": "Birne", "nl": "peer", "sv": "päron", "en": "pear", "la": "pirum"}},
+        {"word": "meron", "pos": "n", "meaning": "melon", "etymology": {"comment": "international *melon*"}},
+        {"word": "mango", "pos": "n", "meaning": "mango", "etymology": {"comment": "international *mango* (Tamil *mānkāy*)"}},
+        {"word": "purumu", "pos": "n", "meaning": "plum", "etymology": {"en": "plum", "de": "Pflaume", "nl": "pruim", "sv": "plommon"}},
+        {"word": "bereza", "pos": "n", "meaning": "birch", "etymology": {"de": "Birke", "nl": "berk", "sv": "björk", "ru": "beryoza", "en": "birch"}},
+        {"word": "eike", "pos": "n", "meaning": "oak", "etymology": {"de": "Eiche", "nl": "eik", "sv": "ek", "en": "oak"}},
+        {"word": "turupe", "pos": "n", "meaning": "tulip", "etymology": {"de": "Tulpe", "nl": "tulp", "sv": "tulpan", "ru": "tyul'pan", "tr": "tülbent"}},
+        {"word": "parume", "pos": "n", "meaning": "palm tree", "etymology": {"de": "Palme", "nl": "palm", "sv": "palm", "ru": "pal'ma"}},
+        {"word": "mosa", "pos": "n", "meaning": "moss", "etymology": {"de": "Moos", "nl": "mos", "sv": "mossa", "ru": "mokh", "en": "moss"}},
+        {"word": "bushu", "pos": "n", "meaning": "bush, shrub", "etymology": {"de": "Busch", "nl": "bos (wood)", "sv": "buske", "en": "bush"}}
+      ]
+    }
+  ]
+}

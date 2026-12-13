@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 1,
+  "title": "People & family",
+  "subtitle": "nursery universals first",
+  "part": 1,
+  "blocks": [
+    {
+      "text": "**Gender rule.** Words are gender-neutral unless gender is the point. Family words come in sets built on Ringa's gender vowels (see 02-grammar §8.1): **-o** male, **-a** female, **-u** neutral. Use the **-u** form whenever gender is unknown or doesn't matter. Partners and job titles have only one, neutral word (*patonu* partner, like Norwegian *kjæreste*; *mesutoro* teacher, never a female form). The full policy, and the checks that enforce it, are in [07-gender.md](07-gender.md)."
+    },
+    {
+      "entries": [
+        {"word": "mama", "pos": "n", "meaning": "mother, mom", "etymology": {"comment": "universal nursery word (Jakobson)"}, "gender": "f", "genderSet": "parent"},
+        {"word": "papa", "pos": "n", "meaning": "father, dad", "etymology": {"comment": "universal nursery word"}, "gender": "m", "genderSet": "parent"},
+        {"word": "paren", "pos": "n", "meaning": "parent (neutral)", "etymology": {"fr": "parent", "it": "parente", "la": "parens", "en": "parent"}, "gender": "n", "genderSet": "parent"},
+        {"word": "kindo", "pos": "n", "meaning": "son", "etymology": {"de": "Kind", "nl": "Kind", "comment": "international via *kindergarten*"}, "gender": "m", "genderSet": "child"},
+        {"word": "kinda", "pos": "n", "meaning": "daughter", "etymology": {"de": "Kind", "nl": "Kind", "comment": "international via *kindergarten*"}, "gender": "f", "genderSet": "child"},
+        {"word": "kindu", "pos": "n", "meaning": "child (someone's offspring, or any young child; neutral)", "etymology": {"de": "Kind", "nl": "Kind", "comment": "international via *kindergarten*"}, "gender": "n", "genderSet": "child"},
+        {"word": "burudo", "pos": "n", "meaning": "brother", "etymology": {"en": "brother", "de": "Bruder", "nl": "broeder", "sv": "bror", "da": "bror", "no": "bror", "sla": "brat"}, "gender": "m", "genderSet": "sibling"},
+        {"word": "buruda", "pos": "n", "meaning": "sister", "etymology": {"en": "brother", "de": "Bruder", "nl": "broeder", "sv": "bror", "da": "bror", "no": "bror", "sla": "brat"}, "gender": "f", "genderSet": "sibling"},
+        {"word": "burudu", "pos": "n", "meaning": "sibling (neutral)", "etymology": {"en": "brother", "de": "Bruder", "nl": "broeder", "sv": "bror", "da": "bror", "no": "bror", "sla": "brat"}, "gender": "n", "genderSet": "sibling"},
+        {"word": "gurando", "pos": "n", "meaning": "grandfather", "etymology": {"en": "grand-, grandpa"}, "gender": "m", "genderSet": "grandparent"},
+        {"word": "guranda", "pos": "n", "meaning": "grandmother", "etymology": {"en": "grand-, grandpa"}, "gender": "f", "genderSet": "grandparent"},
+        {"word": "gurandu", "pos": "n", "meaning": "grandparent (neutral)", "etymology": {"en": "grand-, grandpa"}, "gender": "n", "genderSet": "grandparent"},
+        {"word": "opa", "pos": "n", "meaning": "grandpa (informal nursery word; breaks the -o/-a pattern, like *papa*)", "etymology": {"de": "Opa", "nl": "Opa", "gmq": "Opa"}, "gender": "m", "genderSet": "grandparent"},
+        {"word": "oma", "pos": "n", "meaning": "grandma (informal nursery word)", "etymology": {"de": "Oma", "nl": "Oma", "gmq": "Oma"}, "gender": "f", "genderSet": "grandparent"},
+        {"word": "onko", "pos": "n", "meaning": "uncle", "etymology": {"en": "uncle", "de": "Onkel", "fr": "oncle", "sv": "onkel", "da": "onkel", "no": "onkel"}, "gender": "m", "genderSet": "auntuncle"},
+        {"word": "onka", "pos": "n", "meaning": "aunt", "etymology": {"en": "uncle", "de": "Onkel", "fr": "oncle", "sv": "onkel", "da": "onkel", "no": "onkel"}, "gender": "f", "genderSet": "auntuncle"},
+        {"word": "onku", "pos": "n", "meaning": "aunt-or-uncle (neutral)", "etymology": {"en": "uncle", "de": "Onkel", "fr": "oncle", "sv": "onkel", "da": "onkel", "no": "onkel"}, "gender": "n", "genderSet": "auntuncle"},
+        {"word": "patonu", "pos": "n", "meaning": "partner, spouse (any gender; boyfriend, girlfriend, husband, wife)", "etymology": {"en": "partner", "de": "Partner", "nl": "partner", "ru": "partnyor", "comment": "*partner* is the same in English, German, Dutch, Scandinavian and Russian"}, "gender": "n"},
+        {"word": "bebe", "pos": "n", "meaning": "baby", "etymology": {"fr": "bébé", "es": "bebé", "it": "bebè", "pt": "bebê", "tr": "bebek"}},
+        {"word": "peson", "pos": "n", "meaning": "person", "etymology": {"en": "person", "de": "Person", "nl": "persoon", "la": "persona", "es": "persona", "it": "persona"}, "gender": "n", "genderSet": "adult"},
+        {"word": "man", "pos": "n", "meaning": "man", "etymology": {"en": "man", "de": "Mann", "nl": "man", "sv": "man"}, "gender": "m", "genderSet": "adult"},
+        {"word": "fura", "pos": "n", "meaning": "woman", "etymology": {"de": "Frau", "nl": "vrouw", "sv": "fru", "da": "frue (wife, Mrs.)", "no": "frue (wife, Mrs.)", "comment": "ends in Ringa's female *-a*"}, "gender": "f", "genderSet": "adult"},
+        {"word": "mi", "pos": "pron", "meaning": "I, me", "etymology": {"es": "mi", "it": "mi", "fr": "moi", "en": "me", "de": "mich/mir", "ru": "menya/mne", "la": "me"}},
+        {"word": "tu", "pos": "pron", "meaning": "you (sg)", "etymology": {"la": "tu", "fr": "tu", "it": "tu", "es": "tú", "de": "du", "sv": "du", "da": "du", "no": "du", "ru": "ty", "pl": "ty"}},
+        {"word": "onu", "pos": "pron", "meaning": "they (one person, neutral; the default)", "etymology": {"sla": "on/ona/ono", "comment": "with the neutral -u (see 02-grammar §8.1)"}, "gender": "n", "genderSet": "they"},
+        {"word": "ono", "pos": "pron", "meaning": "he", "etymology": {"sla": "on"}, "gender": "m", "genderSet": "they"},
+        {"word": "ona", "pos": "pron", "meaning": "she", "etymology": {"sla": "ona"}, "gender": "f", "genderSet": "they"},
+        {"word": "eto", "pos": "pron", "meaning": "it", "etymology": {"ru": "eto \"this, it\" (*eto khorosho* \"it is good\")", "comment": "Uk *ce* is the other branch"}},
+        {"word": "jumi", "pos": "pron", "meaning": "we", "etymology": {"comment": "ju- + mi"}},
+        {"word": "jutu", "pos": "pron", "meaning": "you (pl)", "etymology": {"comment": "ju- + tu"}},
+        {"word": "juonu", "pos": "pron", "meaning": "they (pl, neutral; the default)", "etymology": {"comment": "ju- + onu"}, "gender": "n", "genderSet": "they-plural"},
+        {"word": "juono", "pos": "pron", "meaning": "they (all male", "etymology": {"comment": "ju- + ono / ona"}, "gender": "m", "genderSet": "they-plural"},
+        {"word": "juona", "pos": "pron", "meaning": "all female)", "etymology": {"comment": "ju- + ono / ona"}, "gender": "f", "genderSet": "they-plural"},
+        {"word": "furen", "pos": "n", "meaning": "friend", "etymology": {"en": "friend", "de": "Freund", "nl": "vriend", "da": "frende", "no": "frende"}},
+        {"word": "famiya", "pos": "n", "meaning": "family", "etymology": {"la": "familia", "es": "familia"}},
+        {"word": "mesutoro", "pos": "n", "meaning": "teacher", "etymology": {"it": "maestro (teacher)", "es": "maestro (teacher)", "nl": "meester (school teacher)", "de": "Meister", "sv": "mästare", "la": "magister"}},
+        {"word": "sutuden", "pos": "n", "meaning": "student", "etymology": {"en": "student", "de": "Student", "nl": "student", "comment": "identical in English, German, Dutch, Scandinavian, Russian"}},
+        {"word": "dokuta", "pos": "n", "meaning": "doctor", "etymology": {"en": "doctor", "de": "Doktor", "sv": "doktor", "da": "doktor", "no": "doktor"}},
+        {"word": "noma", "pos": "n", "meaning": "name", "etymology": {"la": "nomen", "it": "nome", "pt": "nome"}},
+        {"word": "wi", "pos": "int", "meaning": "who", "etymology": {"nl": "wie", "de": "wer", "sv": "vem", "da": "hvem", "no": "hvem", "is": "hver"}}
+      ]
+    }
+  ]
+}

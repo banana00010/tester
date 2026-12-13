@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 32,
+  "title": "Gender & sexuality",
+  "part": 2,
+  "blocks": [
+    {
+      "text": "Added 2026-12-13. These words are international loans: most languages took them from English, so the source is the form that German, Dutch, the Scandinavian and Slavic languages (and often Japanese) actually use today. All are neutral and respectful, and none is gendered: *gei* covers gay men and lesbian women alike. They are adjectives, so they follow the noun (*human gei* \"a gay person\", *patonu toransu* \"trans partner\"), and like any adjective they also work as a description (*Ona su gei.* \"She is gay/lesbian.\"). *Hetero* ends in -o, but the -o is not gendered here."
+    },
+    {
+      "entries": [
+        {"word": "gei", "pos": "adj", "meaning": "gay, lesbian, homosexual (any gender)", "etymology": {"de": "gay", "nl": "gay", "sv": "gay", "no": "gay", "es": "gay", "fr": "gay", "ru": "gey (гей)", "uk": "hey (гей)", "pl": "gej", "sl": "gej", "sh": "gej", "ja": "gei (ゲイ)", "ko": "gei (게이)", "eo": "geja", "comment": "international *gay*"}, "gender": "n"},
+        {"word": "hetero", "pos": "adj", "meaning": "straight, heterosexual", "etymology": {"el": "heteros \"other\"", "de": "hetero", "nl": "hetero", "sv": "hetero", "pl": "hetero", "ru": "getero-", "es": "hetero", "it": "hetero", "en": "hetero"}},
+        {"word": "bisekusu", "pos": "adj", "meaning": "bisexual, bi", "etymology": {"la": "bi- \"two\" + *sexus*", "de": "bisexuell", "nl": "biseksueel", "sv": "bisexuell", "ru": "biseksual'nyy", "pl": "biseksualny", "es": "bisexual", "comment": "cluster busted"}},
+        {"word": "panse", "pos": "adj", "meaning": "pansexual, pan", "etymology": {"el": "pan \"all\" + La *sexus*", "de": "pansexuell", "nl": "panseksueel", "sv": "pansexuell", "es": "pansexual", "comment": "cut to fit 4 morae"}},
+        {"word": "asekusu", "pos": "adj", "meaning": "asexual, ace", "etymology": {"el": "a- \"not\" + La *sexus*", "de": "asexuell", "nl": "aseksueel", "sv": "asexuell", "ru": "aseksual'nyy", "pl": "aseksualny", "es": "asexual"}},
+        {"word": "aroman", "pos": "adj", "meaning": "aromantic, aro", "etymology": {"el": "a- \"not\" + *romantic*", "de": "aromantisch", "nl": "aromantisch", "sv": "aromantisk", "fr": "aromantique", "es": "arromántico"}},
+        {"word": "toransu", "pos": "adj", "meaning": "trans, transgender", "etymology": {"la": "trans \"across\"", "de": "trans", "nl": "trans", "sv": "trans", "es": "trans", "pt": "trans", "fi": "trans", "tr": "trans", "ru": "trans- (транс)", "pl": "trans", "ja": "toransu- (トランス)"}},
+        {"word": "sisu", "pos": "adj", "meaning": "cis, cisgender", "etymology": {"la": "cis \"on this side\"", "de": "cis", "nl": "cis", "sv": "cis", "es": "cis", "pt": "cis", "en": "cis"}},
+        {"word": "nonbi", "pos": "adj", "meaning": "non-binary, enby", "etymology": {"la": "non \"not\" + *binarius*", "nl": "non-binair", "fr": "non-binaire", "it": "non binario", "de": "non-binary", "es": "no binario", "comment": "clipped"}},
+        {"word": "intase", "pos": "adj", "meaning": "intersex", "etymology": {"la": "inter \"between\" + *sexus*", "de": "intersexuell/inter", "nl": "intersekse", "sv": "intersex", "ru": "interseks", "es": "intersexual", "comment": "cut to fit 4 morae"}},
+        {"word": "kuiru", "pos": "adj", "meaning": "queer; LGBTQ+ (as a whole)", "etymology": {"de": "queer", "nl": "queer", "sv": "queer", "fr": "queer", "es": "queer", "sh": "kvir (квир)", "az": "kvir", "ja": "kuia (クィア)", "comment": "international *queer*"}},
+        {"word": "puraido", "pos": "n", "meaning": "Pride (the LGBTQ+ celebration and parade)", "etymology": {"de": "Pride (*EuroPride*, *Stockholm Pride*)", "nl": "Pride (*EuroPride*, *Stockholm Pride*)", "sv": "Pride (*EuroPride*, *Stockholm Pride*)", "no": "Pride (*EuroPride*, *Stockholm Pride*)", "ja": "puraido (プライド)", "comment": "international *Pride*"}}
+      ]
+    },
+    {
+      "text": "*Coming out* needs no new word: **komen ausu** \"come out\", as in Sv *komma ut*, No *komme ut*, Nl *uit de kast komen*, De *Coming-out*.\n\n---"
+    }
+  ]
+}

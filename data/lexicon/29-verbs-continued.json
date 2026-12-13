@@ -1,0 +1,25 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 29,
+  "title": "Verbs, continued",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "furusute", "pos": "v", "meaning": "whisper", "etymology": {"de": "flüstern", "nl": "fluisteren"}},
+        {"word": "shurai", "pos": "v", "meaning": "scream, yell", "etymology": {"de": "schreien", "nl": "schreeuwen", "en": "shriek"}},
+        {"word": "gape", "pos": "v", "meaning": "yawn", "etymology": {"nl": "gapen", "de": "gähnen", "sv": "gapa", "en": "gape"}},
+        {"word": "niese", "pos": "v", "meaning": "sneeze", "etymology": {"de": "niesen", "nl": "niezen", "sv": "nysa", "en": "sneeze"}},
+        {"word": "suvete", "pos": "v", "meaning": "sweat; sweat", "etymology": {"de": "schwitzen", "nl": "zweten", "sv": "svettas", "en": "sweat"}},
+        {"word": "genise", "pos": "v", "meaning": "enjoy", "etymology": {"de": "genießen", "nl": "genieten", "sv": "njuta"}},
+        {"word": "erukare", "pos": "v", "meaning": "explain", "etymology": {"de": "erklären", "nl": "verklaren", "sv": "förklara"}},
+        {"word": "vete", "pos": "v", "meaning": "bet", "etymology": {"de": "wetten", "nl": "wedden", "en": "wed (pledge)"}},
+        {"word": "baden", "pos": "v", "meaning": "bathe, swim (for fun)", "etymology": {"de": "baden", "nl": "baden", "sv": "bada", "en": "bathe"}},
+        {"word": "rasiru", "pos": "v", "meaning": "shave", "etymology": {"de": "rasieren", "nl": "raseren (old)", "fr": "raser", "la": "radere"}},
+        {"word": "furuhe", "pos": "v", "meaning": "curse, swear", "etymology": {"de": "fluchen", "nl": "vloeken"}},
+        {"word": "nike", "pos": "v", "meaning": "nod", "etymology": {"de": "nicken", "nl": "knikken", "sv": "nicka", "en": "nick"}},
+        {"word": "tsitere", "pos": "v", "meaning": "tremble, shiver", "etymology": {"de": "zittern", "nl": "sidderen", "sv": "darra"}}
+      ]
+    }
+  ]
+}

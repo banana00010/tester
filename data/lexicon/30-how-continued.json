@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 30,
+  "title": "How, continued",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "seruten", "pos": "adv", "meaning": "rarely, seldom", "etymology": {"de": "selten", "nl": "zelden", "sv": "sällan", "en": "seldom"}},
+        {"word": "samen", "pos": "adv", "meaning": "together", "etymology": {"nl": "samen", "de": "zusammen", "sv": "tillsammans", "is": "saman"}},
+        {"word": "gerade", "pos": "adv", "meaning": "just (now); straight", "etymology": {"de": "gerade", "comment": "German root, allowed"}},
+        {"word": "virukin", "pos": "adv", "meaning": "really, truly", "etymology": {"de": "wirklich", "nl": "werkelijk", "sv": "verkligen"}},
+        {"word": "geren", "pos": "adv", "meaning": "gladly, willingly", "etymology": {"de": "gern", "nl": "graag", "sv": "gärna"}},
+        {"word": "ribe", "pos": "adv", "meaning": "rather, preferably", "etymology": {"de": "lieber", "nl": "liever", "en": "lief (old, \"I had as lief\")"}}
+      ]
+    }
+  ]
+}

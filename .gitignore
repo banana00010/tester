@@ -1,9 +1,13 @@
-# Built by tools/build_site.py and tools/build_translator.py (CI does this on deploy)
-docs/translator.html
+# Built by the tools (CI does this on every deploy): never edit or commit these.
+# tools/build_site.py
 docs/data/lexicon.json
 docs/data/lexicon.js
 docs/assets/Shibo-Regular.woff2
 docs/assets/Shibo-Sans.woff2
 docs/assets/ShiboLatin-Regular.woff2
 docs/assets/ShiboLatin-Sans.woff2
+# tools/build_translator.py
+docs/translator.html
+# tools/build_docs.py (the reference: Markdown and HTML from data/ and ringa/)
+docs/ringa/
 __pycache__/

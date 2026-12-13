@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 28,
+  "title": "Nature & food, continued",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "sutoran", "pos": "n", "meaning": "beach", "etymology": {"de": "Strand", "nl": "strand", "sv": "strand", "en": "strand"}},
+        {"word": "voge", "pos": "n", "meaning": "wave (of water)", "etymology": {"de": "Woge", "sv": "våg", "en": "wave"}},
+        {"word": "hagere", "pos": "n", "meaning": "hail", "etymology": {"de": "Hagel", "nl": "hagel", "sv": "hagel", "en": "hail"}},
+        {"word": "komete", "pos": "n", "meaning": "comet", "etymology": {"de": "Komet", "nl": "komeet", "ru": "kometa", "comment": "international *comet*"}},
+        {"word": "vurukan", "pos": "n", "meaning": "volcano", "etymology": {"de": "Vulkan", "nl": "vulkaan", "sv": "vulkan", "ru": "vulkan"}},
+        {"word": "sutaubu", "pos": "n", "meaning": "dust", "etymology": {"de": "Staub", "nl": "stof", "sv": "stoft"}},
+        {"word": "hohure", "pos": "n", "meaning": "cave", "etymology": {"de": "Höhle", "nl": "hol", "sv": "håla", "en": "hollow/hole"}},
+        {"word": "faruke", "pos": "n", "meaning": "falcon", "etymology": {"de": "Falke", "nl": "valk", "sv": "falk", "en": "falcon"}},
+        {"word": "hauku", "pos": "n", "meaning": "hawk", "etymology": {"en": "hawk", "is": "haukur", "sv": "hök", "da": "høg", "no": "høg", "nl": "havik", "de": "Habicht", "comment": "(all from Proto-Germanic *\\*habukaz*); Fi *haukka* is a loan from the same word"}},
+        {"word": "adere", "pos": "n", "meaning": "eagle", "etymology": {"de": "Adler", "nl": "adelaar", "comment": "Old En *earn*"}},
+        {"word": "kuraute", "pos": "n", "meaning": "herb", "etymology": {"de": "Kraut", "nl": "kruid", "sv": "krydda (spice)"}},
+        {"word": "pirogu", "pos": "n", "meaning": "pie, pastry", "etymology": {"ru": "pirog", "pl": "pieróg", "uk": "pyrih"}},
+        {"word": "burin", "pos": "n", "meaning": "pancake", "etymology": {"ru": "blin", "pl": "blin", "uk": "mlynets'", "comment": "l→r"}},
+        {"word": "kasha", "pos": "n", "meaning": "porridge, cooked grain", "etymology": {"ru": "kasha", "pl": "kasza", "cs": "kaše"}},
+        {"word": "torute", "pos": "n", "meaning": "tart, layer cake", "etymology": {"de": "Torte", "nl": "taart", "sv": "tårta", "ru": "tort"}},
+        {"word": "kiwi", "pos": "n", "meaning": "kiwi (fruit and bird)", "etymology": {"comment": "international *kiwi* (Māori)"}},
+        {"word": "manderu", "pos": "n", "meaning": "almond", "etymology": {"de": "Mandel", "nl": "amandel", "sv": "mandel", "ru": "mindal'"}},
+        {"word": "kapusuta", "pos": "n", "meaning": "cabbage", "etymology": {"ru": "kapusta", "pl": "kapusta", "cs": "kapusta", "de": "Kappes (dial.)"}},
+        {"word": "guruke", "pos": "n", "meaning": "cucumber", "etymology": {"de": "Gurke", "nl": "augurk", "sv": "gurka", "ru": "ogurets", "pl": "ogórek"}}
+      ]
+    }
+  ]
+}

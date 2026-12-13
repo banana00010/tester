@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 12,
+  "title": "Sample derivation",
+  "subtitle": "composition in action",
+  "part": 1,
+  "blocks": [
+    {
+      "text": "| Form | Meaning | Parts |\n|---|---|---|\n| kato suvato | black cat | N + ADJ |\n| in-hausu | at home | in- + N |\n| noma de kato | the cat's name (name of cat) | N de N |\n| ju-peson | people | plural prefix |\n| guroto verude | become big | ADJ + verude |\n| mera dure | more expensive | mera + ADJ |\n| nota nota | night after night | reduplication |\n| un-esu | first (ordinal) | N + -esu |\n| mogen gudo! | good morning! | N + ADJ |\n| nota gudo! | good night! | N + ADJ |"
+    }
+  ]
+}

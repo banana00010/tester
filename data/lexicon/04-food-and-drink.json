@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 4,
+  "title": "Food & drink",
+  "subtitle": "the international core",
+  "part": 1,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "pan", "pos": "n", "meaning": "bread", "etymology": {"es": "pan", "it": "pane", "pt": "pão", "comment": "pan-European; cf. Japanese *pan*, which borrowed it from the same source"}},
+        {"word": "rizu", "pos": "n", "meaning": "rice", "etymology": {"it": "riso", "en": "rice"}},
+        {"word": "kafe", "pos": "n", "meaning": "coffee; cafe", "etymology": {"comment": "international *cafe/kahve*"}},
+        {"word": "cha", "pos": "n", "meaning": "tea", "etymology": {"comment": "international *cha/chai* (the cha side of the world tea split)"}},
+        {"word": "meruku", "pos": "n", "meaning": "milk", "etymology": {"en": "milk", "de": "Milch", "nl": "melk", "sv": "mjölk", "sla": "moloko"}},
+        {"word": "sapu", "pos": "n", "meaning": "juice", "etymology": {"nl": "sap (juice)", "de": "Saft", "sv": "saft", "da": "saft", "no": "saft", "en": "sap"}},
+        {"word": "egu", "pos": "n", "meaning": "egg", "etymology": {"en": "egg", "de": "Ei", "nl": "ei", "sv": "ägg"}},
+        {"word": "meso", "pos": "n", "meaning": "meat", "etymology": {"sr": "meso", "bg": "meso", "sl": "meso", "ru": "myaso", "pl": "mięso", "cs": "maso", "sq": "mish", "comment": "also Sanskrit *māṃsa*"}},
+        {"word": "furuto", "pos": "n", "meaning": "fruit", "etymology": {"en": "fruit", "de": "Frucht", "nl": "vrucht", "sv": "frukt", "no": "frukt", "da": "frukt", "ru": "frukt"}},
+        {"word": "apo", "pos": "n", "meaning": "apple", "etymology": {"en": "apple", "de": "Apfel"}},
+        {"word": "banana", "pos": "n", "meaning": "banana", "etymology": {"comment": "international *banana*"}},
+        {"word": "anana", "pos": "n", "meaning": "pineapple", "etymology": {"comment": "international *ananas* (final s dropped)"}},
+        {"word": "orani", "pos": "n", "meaning": "orange", "etymology": {"en": "orange"}},
+        {"word": "duruva", "pos": "n", "meaning": "grape", "etymology": {"sv": "druva", "da": "drue", "no": "drue", "nl": "druif", "de": "Traube"}},
+        {"word": "beri", "pos": "n", "meaning": "berry (any kind; for strawberry see *eruberi*)", "etymology": {"en": "berry", "de": "Beere", "nl": "bes", "da": "bær", "no": "bær"}},
+        {"word": "remon", "pos": "n", "meaning": "lemon", "etymology": {"it": "limone", "comment": "l→r"}},
+        {"word": "choko", "pos": "n", "meaning": "chocolate", "etymology": {"comment": "international *chocolate*"}},
+        {"word": "piza", "pos": "n", "meaning": "pizza", "etymology": {"comment": "international *pizza*"}},
+        {"word": "sarata", "pos": "n", "meaning": "salad", "etymology": {"el": "salata", "en": "salad"}},
+        {"word": "suka", "pos": "n", "meaning": "sugar", "etymology": {"fr": "sucre", "de": "Zucker"}},
+        {"word": "sara", "pos": "n", "meaning": "salt", "etymology": {"la": "sal", "es": "sal", "it": "sale"}},
+        {"word": "vina", "pos": "n", "meaning": "wine (for alcohol in general see *arukoru*)", "etymology": {"it": "vino", "es": "vino", "fr": "vin", "en": "wine"}},
+        {"word": "eda", "pos": "v", "meaning": "eat", "etymology": {"ru": "eda \"food\", est' \"eat\"", "pl": "jeść", "la": "edere", "de": "essen", "nl": "eten", "sv": "äta", "en": "eat", "comment": "one root"}},
+        {"word": "dirinka", "pos": "v", "meaning": "drink", "etymology": {"en": "drink", "de": "trinken", "nl": "drinken", "sv": "dricka"}},
+        {"word": "koke", "pos": "v", "meaning": "cook", "etymology": {"en": "cook", "de": "kochen", "nl": "koken", "sv": "koka"}},
+        {"word": "gusuta", "pos": "adj", "meaning": "delicious", "etymology": {"es": "gusto", "it": "gusto, gustoso", "pt": "gostoso \"tasty\"", "fr": "goût"}},
+        {"word": "ekeru", "pos": "adj", "meaning": "gross, disgusting", "etymology": {"de": "ekelig", "sv": "äcklig", "da": "ækel", "nl": "akelig (nasty)"}}
+      ]
+    }
+  ]
+}

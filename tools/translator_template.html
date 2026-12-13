@@ -199,7 +199,7 @@ h2{font:400 clamp(24px,3vw,32px)/1.15 "Dela Gothic One",sans-serif;margin:0 0 6p
   </div>
 </div>
 
-<div class="band" style="padding-top:0"><p class="wrap tfoot">Ringa translator. The dictionary is read from <code>ringa/03-lexicon.md</code> by <code>tools/build_translator.py</code>; the grammar rules follow <code>ringa/02-grammar.md</code>. Shibo text uses the Shibo font (Private Use Area U+EE00–EEFF).</p></div>
+<div class="band" style="padding-top:0"><p class="wrap tfoot">Ringa translator. The dictionary is read from <code>data/lexicon/</code> by <code>tools/build_translator.py</code>; the grammar rules follow <code>ringa/02-grammar.md</code>. Shibo text uses the Shibo font (Private Use Area U+EE00–EEFF).</p></div>
 <div class="toast" id="toast" hidden></div>
 <script src="assets/shibo.js"></script>
 <script src="assets/site.js"></script>
@@ -373,7 +373,7 @@ function renderDict() {
   const q = hasShibo(typed) ? fromShibo(typed).toLowerCase() : typed;
   const hits = q.trim() ? R.search(q) : [];
   if (!q.trim()) { $('dict').innerHTML = `<li class="empty">${R.size} words. Try <i>family</i>, <i>red</i>, <i>go</i> or <i>hausu</i>.</li>`; return; }
-  if (!hits.length) { $('dict').innerHTML = `<li class="empty">No match for “${hasShibo(typed) ? `<span class="sh">${esc(typed)}</span>” (read as ${esc(q.trim())})` : esc(q) + '”'}. The dictionary has ${R.size} core words; new ones are added in ringa/03-lexicon.md.</li>`; return; }
+  if (!hits.length) { $('dict').innerHTML = `<li class="empty">No match for “${hasShibo(typed) ? `<span class="sh">${esc(typed)}</span>” (read as ${esc(q.trim())})` : esc(q) + '”'}. The dictionary has ${R.size} core words; new ones are added in data/lexicon/.</li>`; return; }
   $('dict').innerHTML = hits.map(e => `<li data-r="${esc(e.r)}" data-m="${esc(e.m.split(/[,(;/]/)[0].trim())}" style="cursor:pointer"><span class="rw">${esc(e.r)}</span><span class="m">${esc(e.p === 'num' ? e.m + ' (number)' : e.m)}</span><span class="p">${esc(e.p)}</span><span class="s2"><span>${esc(e.e || e.s || '')}</span><span class="sh">${esc(wordToShibo(e.r) || '')}</span></span></li>`).join('');
 }
 

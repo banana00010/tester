@@ -50,7 +50,7 @@ class Shaper:
 
 
 def main():
-    words = sorted(check_ringa.lexicon())
+    words = sorted(check_ringa.words())
     sentences = [span for _, span, _ in check_ringa.example_sentences()]
     texts = []
     for t in words + TRICKY + sentences:

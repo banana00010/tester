@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 2,
+  "title": "Animals",
+  "subtitle": "maximum cross-language overlap",
+  "part": 1,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "kato", "pos": "n", "meaning": "cat", "etymology": {"es": "gato", "pt": "gato", "it": "gatto", "de": "Katze", "nl": "kat", "sv": "katt", "ru": "kot", "pl": "kot", "la": "cattus"}},
+        {"word": "hundo", "pos": "n", "meaning": "dog", "etymology": {"de": "Hund", "nl": "hond", "sv": "hund", "da": "hund", "no": "hund", "en": "hound"}},
+        {"word": "fogu", "pos": "n", "meaning": "bird", "etymology": {"de": "Vogel", "nl": "vogel", "da": "fugl", "no": "fugl", "en": "fowl"}},
+        {"word": "fisu", "pos": "n", "meaning": "fish", "etymology": {"en": "fish", "de": "Fisch", "nl": "vis", "sv": "fisk", "da": "fisk", "no": "fisk"}},
+        {"word": "kava", "pos": "n", "meaning": "horse", "etymology": {"es": "caballo", "it": "cavallo"}},
+        {"word": "vaka", "pos": "n", "meaning": "cow", "etymology": {"es": "vaca"}},
+        {"word": "poka", "pos": "n", "meaning": "pig", "etymology": {"fr": "porc", "it": "porco", "pt": "porco", "la": "porcus", "en": "pork", "comment": "Nl *varken* and Ru *porosyonok* \"piglet\" share the root"}},
+        {"word": "baru", "pos": "n", "meaning": "bear", "etymology": {"en": "bear", "de": "Bär", "nl": "beer", "sv": "björn"}},
+        {"word": "apa", "pos": "n", "meaning": "monkey, ape", "etymology": {"sv": "apa", "no": "ape", "da": "abe", "nl": "aap", "de": "Affe", "en": "ape"}},
+        {"word": "mausu", "pos": "n", "meaning": "mouse", "etymology": {"de": "Maus", "nl": "muis", "sv": "mus", "da": "mus", "no": "mus", "en": "mouse", "la": "mus", "ru": "mysh'"}},
+        {"word": "sepe", "pos": "n", "meaning": "snake", "etymology": {"la": "serpens"}},
+        {"word": "totu", "pos": "n", "meaning": "turtle", "etymology": {"es": "tortuga"}},
+        {"word": "fara", "pos": "n", "meaning": "butterfly", "etymology": {"it": "farfalla"}},
+        {"word": "bine", "pos": "n", "meaning": "bee", "etymology": {"de": "Biene", "nl": "bij", "en": "bee", "da": "bi"}},
+        {"word": "woru", "pos": "n", "meaning": "wolf", "etymology": {"en": "wolf", "de": "wolf", "nl": "wolf", "da": "ulv", "no": "ulv", "sla": "volk"}},
+        {"word": "rion", "pos": "n", "meaning": "lion", "etymology": {"fr": "lion", "en": "lion", "it": "leone", "comment": "l→r"}},
+        {"word": "tiga", "pos": "n", "meaning": "tiger", "etymology": {"es": "tigre", "fr": "tigre"}},
+        {"word": "hipo", "pos": "n", "meaning": "hippopotamus", "etymology": {"comment": "*hippopotamo*, truncated (from *hippopotamus*; the old entry gave no language)"}},
+        {"word": "kanga", "pos": "n", "meaning": "kangaroo", "etymology": {"en": "kangaroo", "comment": "truncated"}},
+        {"word": "zebura", "pos": "n", "meaning": "zebra", "etymology": {"comment": "international *zebra*"}},
+        {"word": "panda", "pos": "n", "meaning": "panda", "etymology": {"comment": "international *panda*"}},
+        {"word": "erefa", "pos": "n", "meaning": "elephant", "etymology": {"es": "elefante", "it": "elefante", "pt": "elefante"}},
+        {"word": "kodi", "pos": "n", "meaning": "crocodile", "etymology": {"eo": "krokodilo", "comment": "truncated"}},
+        {"word": "besuta", "pos": "n", "meaning": "animal, beast", "etymology": {"nl": "beest (animal)", "it": "bestia", "es": "bestia", "de": "Biest", "fr": "bête", "en": "beast"}}
+      ]
+    }
+  ]
+}

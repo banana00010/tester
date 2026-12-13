@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 8,
+  "title": "Qualities",
+  "subtitle": "core adjectives",
+  "part": 1,
+  "blocks": [
+    {"heading": "Colors"},
+    {
+      "entries": [
+        {"word": "roto", "pos": "adj", "meaning": "red", "etymology": {"de": "rot", "nl": "rood", "sv": "röd", "da": "rød", "no": "rød", "en": "red"}},
+        {"word": "vaito", "pos": "adj", "meaning": "white", "etymology": {"de": "weiß", "sv": "vit", "nl": "wit", "en": "white"}},
+        {"word": "suvato", "pos": "adj", "meaning": "black", "etymology": {"de": "schwarz", "nl": "zwart", "sv": "svart", "no": "svart"}},
+        {"word": "burau", "pos": "adj", "meaning": "blue", "etymology": {"de": "blau", "nl": "blauw", "sv": "blå", "fr": "bleu", "en": "blue"}},
+        {"word": "gurun", "pos": "adj", "meaning": "green", "etymology": {"de": "grün", "nl": "groen", "sv": "grön", "en": "green"}},
+        {"word": "geru", "pos": "adj", "meaning": "yellow", "etymology": {"de": "gelb", "nl": "geel", "sv": "gul", "da": "gul", "no": "gul", "is": "gulur", "ru": "zholtyy (same root)", "en": "yellow"}},
+        {"word": "buran", "pos": "adj", "meaning": "brown", "etymology": {"de": "braun", "nl": "bruin", "sv": "brun", "da": "brun", "no": "brun", "fr": "brun", "en": "brown"}},
+        {"word": "viora", "pos": "adj", "meaning": "purple", "etymology": {"it": "viola", "es": "violeta", "de": "violett", "ru": "fioletovyy", "comment": "l→r"}},
+        {"word": "donka", "pos": "adj", "meaning": "dark", "etymology": {"de": "dunkel", "nl": "donker", "sv": "dunkel"}},
+        {"word": "kura", "pos": "adj", "meaning": "bright, clear", "etymology": {"la": "clarus", "es": "claro", "it": "chiaro", "de": "klar", "sv": "klar", "da": "klar", "no": "klar", "nl": "klaar", "en": "clear"}}
+      ]
+    },
+    {"heading": "Size & weight & temperature"},
+    {
+      "entries": [
+        {"word": "guroto", "pos": "adj", "meaning": "big", "etymology": {"de": "groß", "nl": "groot", "en": "great"}},
+        {"word": "piti", "pos": "adj", "meaning": "small", "etymology": {"fr": "petit", "ca": "petit", "en": "petite, petty"}},
+        {"word": "rongo", "pos": "adj", "meaning": "long", "etymology": {"de": "lang", "nl": "lang", "sv": "lång", "en": "long", "la": "longus"}},
+        {"word": "kuta", "pos": "adj", "meaning": "short", "etymology": {"de": "kurz", "nl": "kort", "sv": "kort", "da": "kort", "la": "curtus", "it": "corto", "es": "corto", "ru": "korotkiy"}},
+        {"word": "peza", "pos": "adj", "meaning": "heavy", "etymology": {"es": "pesado", "pt": "pesado", "it": "pesante"}},
+        {"word": "reti", "pos": "adj", "meaning": "light, easy", "etymology": {"de": "leicht", "sv": "lätt", "da": "let", "no": "lett", "ru": "lyogkiy", "nl": "licht", "en": "light", "comment": "in German, Swedish, Danish, Norwegian and Russian one word means both \"light\" and \"easy\", so *reti* does too"}},
+        {"word": "heisu", "pos": "adj", "meaning": "hot", "etymology": {"de": "heiß", "nl": "heet", "sv": "het", "en": "hot"}},
+        {"word": "korudo", "pos": "adj", "meaning": "cold", "etymology": {"en": "cold", "de": "kalt", "nl": "koud", "sv": "kall"}},
+        {"word": "varumu", "pos": "adj", "meaning": "warm", "etymology": {"de": "warm", "nl": "warm", "en": "warm", "sv": "varm", "da": "varm", "no": "varm"}}
+      ]
+    },
+    {"heading": "Evaluation & price"},
+    {
+      "entries": [
+        {"word": "gudo", "pos": "adj", "meaning": "good", "etymology": {"de": "gut", "nl": "goed", "sv": "god", "da": "god", "no": "god", "en": "good"}},
+        {"word": "maru", "pos": "adj", "meaning": "bad", "etymology": {"es": "malo", "it": "male", "pt": "mau", "fr": "mal", "la": "malus", "comment": "and the international prefix *mal-* (De *Malheur*, En *malware*)"}},
+        {"see": "gusuta"},
+        {"see": "ekeru"},
+        {"word": "bera", "pos": "adj", "meaning": "beautiful", "etymology": {"it": "bella", "es": "bello", "fr": "belle", "pt": "belo"}},
+        {"word": "gurimu", "pos": "adj", "meaning": "ugly", "etymology": {"da": "grim \"ugly\"", "no": "grim \"ugly\"", "sv": "grym \"cruel\"", "de": "grimmig", "nl": "grimmig", "en": "grim"}},
+        {"word": "rein", "pos": "adj", "meaning": "clean", "etymology": {"de": "rein \"clean, pure\"", "nl": "rein \"clean, pure\"", "sv": "ren", "da": "ren", "no": "ren"}},
+        {"word": "sumutsu", "pos": "adj", "meaning": "dirty", "etymology": {"sv": "smutsig \"dirty\"", "de": "schmutzig", "da": "smudsig", "no": "smussig", "en": "smut"}},
+        {"word": "difi", "pos": "adj", "meaning": "difficult", "etymology": {"la": "difficilis", "fr": "difficile", "it": "difficile", "es": "difícil", "en": "difficult"}},
+        {"word": "sinpe", "pos": "adj", "meaning": "simple, plain", "etymology": {"fr": "simple", "es": "simple", "de": "simpel", "nl": "simpel", "sv": "simpel"}},
+        {"word": "dure", "pos": "adj", "meaning": "expensive", "etymology": {"nl": "duur", "de": "teuer", "sv": "dyr", "da": "dyr", "no": "dyr", "en": "dear (old sense \"costly\")"}},
+        {"word": "birigu", "pos": "adj", "meaning": "cheap", "etymology": {"de": "billig", "sv": "billig", "da": "billig", "no": "billig"}}
+      ]
+    },
+    {"heading": "Speed, strength, age & sameness"},
+    {
+      "entries": [
+        {"word": "rapa", "pos": "adj", "meaning": "fast", "etymology": {"es": "rápido", "it": "rapido", "fr": "rapide", "en": "rapid"}},
+        {"word": "rangusa", "pos": "adj", "meaning": "slow", "etymology": {"de": "langsam", "nl": "langzaam", "sv": "långsam", "da": "langsom", "no": "langsom"}},
+        {"word": "sutaku", "pos": "adj", "meaning": "strong", "etymology": {"de": "stark", "sv": "stark", "nl": "sterk", "da": "stærk"}},
+        {"word": "debi", "pos": "adj", "meaning": "weak", "etymology": {"es": "débil", "pt": "débil", "it": "debole", "fr": "débile", "la": "debilis"}},
+        {"word": "nova", "pos": "adj", "meaning": "new", "etymology": {"la": "novus", "ru": "novyy", "pl": "nowy", "it": "nuovo", "de": "neu", "sv": "ny", "en": "new"}},
+        {"word": "aruto", "pos": "adj", "meaning": "old", "etymology": {"de": "alt", "en": "old", "nl": "oud (same root)"}},
+        {"word": "samu", "pos": "adj", "meaning": "same", "etymology": {"sv": "samma", "da": "samme", "no": "samme", "en": "same", "ru": "samyy \"the very\""}},
+        {"word": "varia", "pos": "adj", "meaning": "different", "etymology": {"la": "varius", "es": "vario", "it": "vario"}}
+      ]
+    },
+    {"heading": "Emotion & manner"},
+    {
+      "entries": [
+        {"word": "gurado", "pos": "adj", "meaning": "happy", "etymology": {"sv": "glad \"happy\"", "da": "glad \"happy\"", "no": "glad \"happy\"", "is": "glaður", "en": "glad"}},
+        {"word": "torisuto", "pos": "adj", "meaning": "sad", "etymology": {"fr": "triste", "es": "triste", "it": "triste", "pt": "triste", "nl": "triest", "da": "trist", "no": "trist"}},
+        {"word": "amusa", "pos": "adj", "meaning": "fun", "etymology": {"fr": "amusant", "nl": "amusant", "de": "amüsant", "en": "amusing"}},
+        {"word": "tima", "pos": "adj", "meaning": "scared", "etymology": {"la": "timere \"to fear\"", "it": "temere", "es": "temer", "fr": "timide"}},
+        {"word": "ira", "pos": "adj", "meaning": "angry", "etymology": {"la": "ira \"anger\"", "es": "ira \"anger\"", "it": "ira \"anger\"", "en": "ire"}},
+        {"word": "sira", "pos": "adj", "meaning": "quiet", "etymology": {"la": "silere \"be silent\"", "es": "silencio", "it": "silenzio", "en": "silent", "comment": "l→r"}},
+        {"word": "rauto", "pos": "adj", "meaning": "noisy", "etymology": {"de": "laut", "nl": "luid", "en": "loud", "comment": "l→r"}},
+        {"word": "sote", "pos": "adj", "meaning": "cute, sweet (in taste and in manner)", "etymology": {"sv": "söt", "no": "søt", "da": "sød (each \"cute\" and \"sweet\")", "de": "süß", "nl": "zoet", "en": "sweet", "comment": "merged with *susa* \"sweet\" on 2026-12-13: the Scandinavian words already mean both"}},
+        {"word": "rika", "pos": "adj", "meaning": "rich", "etymology": {"de": "reich", "nl": "rijk", "sv": "rik", "es": "rico", "fr": "riche", "en": "rich"}},
+        {"word": "pobure", "pos": "adj", "meaning": "poor", "etymology": {"es": "pobre", "pt": "pobre", "it": "povero", "fr": "pauvre", "la": "pauper"}},
+        {"word": "foru", "pos": "adj", "meaning": "full", "etymology": {"sv": "full", "de": "voll", "nl": "vol", "da": "fuld", "en": "full"}},
+        {"word": "vaki", "pos": "adj", "meaning": "empty", "etymology": {"la": "vacuus", "es": "vacío", "it": "vuoto", "en": "vacant"}},
+        {"word": "subera", "pos": "adj", "meaning": "wonderful", "etymology": {"la": "superbus", "it": "superbo", "fr": "superbe", "en": "superb"}},
+        {"see": "sunda"},
+        {"see": "fati"}
+      ]
+    },
+    {"heading": "Added 2026-12-12"},
+    {
+      "entries": [
+        {"word": "yungu", "pos": "adj", "meaning": "young", "etymology": {"en": "young", "de": "jung", "nl": "jong", "sv": "ung", "la": "iuvenis"}},
+        {"word": "hogu", "pos": "adj", "meaning": "high, tall", "etymology": {"de": "hoch", "nl": "hoog", "sv": "hög", "en": "high"}},
+        {"word": "vare", "pos": "adj", "meaning": "true, real", "etymology": {"de": "wahr", "nl": "waar", "la": "verus", "ru": "verny", "fr": "vrai"}},
+        {"word": "harudo", "pos": "adj", "meaning": "hard", "etymology": {"en": "hard", "de": "hart", "nl": "hard", "sv": "hård"}},
+        {"word": "vaiku", "pos": "adj", "meaning": "soft", "etymology": {"de": "weich", "nl": "week", "sv": "vek"}}
+      ]
+    },
+    {
+      "text": "**Count: {{section.adj}} here** (*izi* \"easy\" was merged into *reti* on 2026-12-13), plus more adjectives in Part 2 (§25 and others marked *adj*). Adjectives are an open class: new ones can be added like any other word."
+    }
+  ]
+}

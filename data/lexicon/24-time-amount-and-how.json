@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 24,
+  "title": "Time, amount & how",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "ime", "pos": "adv", "meaning": "always", "etymology": {"de": "immer", "nl": "immer (old)", "sv": "immer (old)", "da": "immer"}},
+        {"word": "nimere", "pos": "adv", "meaning": "never", "etymology": {"de": "nimmer", "nl": "nimmer", "en": "never", "ru": "nikogda"}},
+        {"word": "ofute", "pos": "adv", "meaning": "often", "etymology": {"de": "oft", "sv": "ofta", "en": "often"}},
+        {"word": "vide", "pos": "adv", "meaning": "again", "etymology": {"de": "wieder", "nl": "weder (old), weer", "sv": "åter", "en": "with- (as in *withstand*)"}},
+        {"word": "shon", "pos": "adv", "meaning": "already", "etymology": {"de": "schon", "nl": "al", "comment": "Swiss *scho*"}},
+        {"word": "noku", "pos": "adv", "meaning": "still, yet", "etymology": {"de": "noch", "nl": "nog", "sv": "ännu"}},
+        {"word": "barudu", "pos": "adv", "meaning": "soon", "etymology": {"de": "bald", "nl": "boud (old)", "en": "bold (old sense \"quickly\")"}},
+        {"word": "supeto", "pos": "adv", "meaning": "late", "etymology": {"de": "spät", "nl": "spade (old)", "comment": "Sv *sent* is the other branch"}},
+        {"word": "furoge", "pos": "adv", "meaning": "early", "etymology": {"nl": "vroeg", "de": "früh", "da": "fro (old)"}},
+        {"word": "sere", "pos": "adv", "meaning": "very", "etymology": {"de": "sehr", "nl": "zeer", "en": "sore (old sense \"very\")"}},
+        {"word": "aren", "pos": "adv", "meaning": "only, alone", "etymology": {"de": "allein", "nl": "alleen", "en": "alone", "sv": "allena"}},
+        {"word": "mogu", "pos": "adv", "meaning": "maybe, perhaps", "etymology": {"ru": "mozhet", "pl": "może", "de": "mag/möglich", "en": "may"}},
+        {"word": "fasuto", "pos": "adv", "meaning": "almost, nearly", "etymology": {"de": "fast", "nl": "vast (old)", "comment": "Sv *nästan* is the other branch"}},
+        {"word": "genu", "pos": "adv", "meaning": "enough", "etymology": {"de": "genug", "nl": "genoeg", "sv": "nog", "en": "enough"}},
+        {"word": "aro", "pos": "det", "meaning": "all, every (before the noun, like a number)", "etymology": {"de": "all(e)", "nl": "al(le)", "sv": "all(a)", "en": "all"}},
+        {"word": "manige", "pos": "det", "meaning": "many, a lot of (before the noun)", "etymology": {"en": "many", "sv": "mange/många", "no": "mange/många", "da": "mange/många", "nl": "menig", "de": "manch"}},
+        {"word": "venigu", "pos": "det", "meaning": "few, little (before the noun)", "etymology": {"de": "wenig", "nl": "weinig", "ang": "wēnig"}},
+        {"word": "anda", "pos": "det", "meaning": "other, another", "etymology": {"de": "ander", "nl": "ander", "sv": "annan", "en": "other"}},
+        {"word": "harufu", "pos": "num", "meaning": "half", "etymology": {"en": "half", "de": "halb", "nl": "half", "sv": "halv"}},
+        {"word": "nuro", "pos": "num", "meaning": "zero", "etymology": {"de": "null", "nl": "nul", "sv": "noll", "ru": "nol'", "la": "nullus"}},
+        {"word": "miriyon", "pos": "num", "meaning": "million", "etymology": {"ru": "million", "de": "Million", "comment": "international *million*"}},
+        {"word": "gantsu", "pos": "adv", "meaning": "completely, quite, whole", "etymology": {"de": "ganz", "nl": "gans (old)", "sv": "ganska \"quite\""}},
+        {"word": "darumu", "pos": "conj", "meaning": "so, therefore", "etymology": {"de": "darum", "nl": "daarom", "sv": "därför"}},
+        {"word": "dane", "pos": "adv", "meaning": "then, after that", "etymology": {"de": "dann", "nl": "dan", "sv": "då", "en": "then"}},
+        {"word": "sekun", "pos": "n", "meaning": "second (of time)", "etymology": {"de": "Sekunde", "ru": "sekunda", "nl": "seconde", "comment": "international *second*"}},
+        {"word": "minuta", "pos": "n", "meaning": "minute", "etymology": {"ru": "minuta", "de": "Minute", "pl": "minuta", "comment": "international *minute*"}},
+        {"word": "momen", "pos": "n", "meaning": "moment", "etymology": {"de": "Moment", "ru": "moment", "comment": "international *moment*"}},
+        {"word": "ferie", "pos": "n", "meaning": "holiday, vacation", "etymology": {"de": "Ferien", "sv": "ferie/ferier", "no": "ferie/ferier", "da": "ferie/ferier", "es": "feria", "la": "feriae"}},
+        {"word": "midagu", "pos": "n", "meaning": "noon, midday", "etymology": {"de": "Mittag", "nl": "middag", "sv": "middag", "en": "mid-day"}},
+        {"word": "fon", "pos": "prep", "meaning": "from (place, time, source)", "etymology": {"de": "von", "nl": "van", "sv": "från", "en": "from"}, "example": {"ringa": "fon sutado", "english": "from the city"}, "gloss": "from"},
+        {"word": "bisu", "pos": "prep", "meaning": "until, up to", "etymology": {"de": "bis", "comment": "Nl *tot* is the other branch (German root, allowed)"}},
+        {"word": "oke", "pos": "interj", "meaning": "okay, all right", "etymology": {"comment": "international *OK/okay* (spelled *oke* in Indonesian and Dutch chat)"}},
+        {"word": "buravo", "pos": "interj", "meaning": "bravo! well done!", "etymology": {"comment": "international *bravo*"}}
+      ]
+    }
+  ]
+}

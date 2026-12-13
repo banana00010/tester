@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 22,
+  "title": "Mind, feelings & ideas",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "fureude", "pos": "n", "meaning": "joy", "etymology": {"de": "Freude", "nl": "vreugde", "sv": "fröjd"}},
+        {"word": "angusu", "pos": "n", "meaning": "fear, anxiety", "etymology": {"de": "Angst", "nl": "angst", "sv": "ångest", "en": "anguish/angst"}},
+        {"word": "shamu", "pos": "n", "meaning": "shame", "etymology": {"en": "shame", "de": "Scham", "nl": "schaamte", "sv": "skam"}},
+        {"word": "muto", "pos": "n", "meaning": "courage", "etymology": {"de": "Mut", "nl": "moed", "sv": "mod", "en": "mood"}},
+        {"word": "ere", "pos": "n", "meaning": "honour", "etymology": {"de": "Ehre", "nl": "eer", "sv": "ära"}},
+        {"word": "guruku", "pos": "n", "meaning": "luck, good fortune", "etymology": {"de": "Glück", "nl": "geluk", "sv": "lycka", "en": "luck"}},
+        {"word": "gurunto", "pos": "n", "meaning": "reason, cause", "etymology": {"de": "Grund", "nl": "grond", "sv": "grund", "en": "ground (\"on the grounds that\")"}},
+        {"word": "sinu", "pos": "n", "meaning": "sense, meaning", "etymology": {"de": "Sinn", "nl": "zin", "sv": "sinne", "en": "sense"}},
+        {"word": "kurafu", "pos": "n", "meaning": "power, strength, force", "etymology": {"de": "Kraft", "nl": "kracht", "sv": "kraft", "en": "craft"}},
+        {"word": "gefaru", "pos": "n", "meaning": "danger", "etymology": {"de": "Gefahr", "nl": "gevaar", "sv": "fara"}},
+        {"word": "fehuru", "pos": "n", "meaning": "mistake, error, fault", "etymology": {"de": "Fehler", "sv": "fel", "nl": "fout", "en": "fail"}},
+        {"word": "vegu", "pos": "n", "meaning": "way, path, method", "etymology": {"de": "Weg", "nl": "weg", "sv": "väg", "en": "way"}},
+        {"word": "tsiru", "pos": "n", "meaning": "goal, aim, target", "etymology": {"de": "Ziel", "pl": "cel", "ru": "tsel'", "cs": "cíl (a German word Slavic borrowed)"}},
+        {"word": "endo", "pos": "v", "meaning": "end, finish; an end", "etymology": {"en": "end", "de": "Ende/enden", "nl": "einde", "sv": "ände"}},
+        {"word": "begin", "pos": "v", "meaning": "begin, start", "etymology": {"en": "begin", "de": "beginnen", "nl": "beginnen", "sv": "begynna"}},
+        {"word": "shansu", "pos": "n", "meaning": "chance", "etymology": {"de": "Chance", "nl": "kans", "sv": "chans", "ru": "shans", "comment": "international *chance*"}},
+        {"word": "soruto", "pos": "n", "meaning": "kind, type, sort", "etymology": {"de": "Sorte", "nl": "soort", "sv": "sort", "ru": "sort", "en": "sort"}},
+        {"word": "kurutura", "pos": "n", "meaning": "culture", "etymology": {"de": "Kultur", "ru": "kul'tura", "comment": "international *culture*"}},
+        {"word": "magi", "pos": "n", "meaning": "magic", "etymology": {"de": "Magie", "nl": "magie", "sv": "magi", "ru": "magiya", "el": "mageia"}},
+        {"see": "herupu", "meaning": "help, aid (the verb *herupu* used as a noun)", "pos": "n"},
+        {"word": "hopu", "pos": "v", "meaning": "hope; hope", "etymology": {"en": "hope", "de": "hoffen", "nl": "hopen", "sv": "hoppas"}},
+        {"word": "wunshu", "pos": "v", "meaning": "wish; a wish", "etymology": {"de": "Wunsch/wünschen", "nl": "wens", "sv": "önska", "en": "wish"}},
+        {"word": "rugen", "pos": "v", "meaning": "lie, tell a lie; a lie", "etymology": {"de": "lügen/Lüge", "nl": "liegen/leugen", "sv": "ljuga/lögn", "en": "lie"}},
+        {"word": "sorugu", "pos": "v", "meaning": "worry, care (about); a worry", "etymology": {"de": "Sorge", "nl": "zorg", "sv": "sorg", "en": "sorrow"}}
+      ]
+    }
+  ]
+}

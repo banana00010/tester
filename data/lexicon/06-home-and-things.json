@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 6,
+  "title": "Home & things",
+  "part": 1,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "hausu", "pos": "n", "meaning": "house, home", "etymology": {"en": "house", "de": "Haus", "nl": "huis", "sv": "hus", "da": "hus", "no": "hus"}},
+        {"word": "doa", "pos": "n", "meaning": "door", "etymology": {"en": "door", "de": "Tür", "nl": "deur", "da": "dør", "no": "dør", "sla": "dver'"}},
+        {"word": "fene", "pos": "n", "meaning": "window", "etymology": {"la": "fenestra", "fr": "fenêtre", "de": "Fenster", "nl": "venster", "sv": "fönster"}},
+        {"word": "tabu", "pos": "n", "meaning": "table", "etymology": {"la": "tabula", "en": "table", "fr": "table"}},
+        {"word": "foruka", "pos": "n", "meaning": "fork", "etymology": {"en": "fork", "it": "forchetta", "comment": "l→r"}},
+        {"word": "sutoru", "pos": "n", "meaning": "chair", "etymology": {"de": "Stuhl", "nl": "stoel", "sv": "stol", "da": "stol", "no": "stol", "sla": "stul", "en": "stool"}},
+        {"word": "beto", "pos": "n", "meaning": "bed", "etymology": {"en": "bed", "de": "Bett", "nl": "bed", "sv": "bädd"}},
+        {"word": "kave", "pos": "n", "meaning": "key", "etymology": {"pt": "chave", "es": "clave"}},
+        {"word": "rumo", "pos": "n", "meaning": "light (noun)", "etymology": {"it": "lume", "la": "lumen", "comment": "l→r"}},
+        {"word": "eretiri", "pos": "n", "meaning": "electricity", "etymology": {"en": "electric", "comment": "l→r, clusters split with i"}},
+        {"word": "kuro", "pos": "n", "meaning": "clock, watch", "etymology": {"sv": "klocka", "nl": "klok", "da": "klokke", "no": "klokke", "en": "clock", "de": "Glocke (bell)"}},
+        {"word": "tasha", "pos": "n", "meaning": "bag", "etymology": {"de": "Tasche", "nl": "tas", "cs": "taška", "hu": "táska", "it": "tasca (pocket)"}},
+        {"word": "buku", "pos": "n", "meaning": "book", "etymology": {"en": "book", "de": "Buch", "nl": "boek", "sv": "bok", "da": "bok", "no": "bok", "ms": "buku", "id": "buku"}},
+        {"word": "pape", "pos": "n", "meaning": "paper", "etymology": {"es": "papel", "pt": "papel", "fr": "papier", "nl": "papier"}},
+        {"word": "pen", "pos": "n", "meaning": "pen", "etymology": {"en": "pen", "it": "penna"}},
+        {"word": "mone", "pos": "n", "meaning": "money", "etymology": {"la": "moneta", "it": "moneta"}},
+        {"word": "vesuti", "pos": "n", "meaning": "clothes", "etymology": {"es": "vestido, vestir"}},
+        {"word": "shato", "pos": "n", "meaning": "shirt", "etymology": {"en": "shirt", "no": "skjorte"}},
+        {"word": "shu", "pos": "n", "meaning": "shoes", "etymology": {"en": "shoe", "de": "Schuh", "nl": "schoen", "sv": "sko", "da": "sko", "no": "sko"}},
+        {"word": "burire", "pos": "n", "meaning": "glasses", "etymology": {"de": "Brille", "nl": "bril", "da": "briller", "no": "briller"}}
+      ]
+    }
+  ]
+}

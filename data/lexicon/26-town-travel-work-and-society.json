@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/lexicon-section.schema.json",
+  "number": 26,
+  "title": "Town, travel, work & society",
+  "part": 2,
+  "blocks": [
+    {
+      "entries": [
+        {"word": "sutorase", "pos": "n", "meaning": "street", "etymology": {"de": "Straße", "nl": "straat", "en": "street", "sv": "stråt (old)", "la": "strata"}},
+        {"word": "kanaru", "pos": "n", "meaning": "canal, channel", "etymology": {"de": "Kanal", "nl": "kanaal", "ru": "kanal", "comment": "international *canal*"}},
+        {"word": "tuneru", "pos": "n", "meaning": "tunnel", "etymology": {"de": "Tunnel", "ru": "tonnel'", "comment": "international *tunnel*"}},
+        {"word": "punpu", "pos": "n", "meaning": "pump", "etymology": {"en": "pump", "de": "Pumpe", "nl": "pomp", "sv": "pump", "ru": "pompa"}},
+        {"word": "rakete", "pos": "n", "meaning": "rocket", "etymology": {"de": "Rakete", "nl": "raket", "sv": "raket", "ru": "raketa", "en": "rocket"}},
+        {"word": "kofa", "pos": "n", "meaning": "suitcase", "etymology": {"de": "Koffer", "nl": "koffer", "sv": "koffert", "ru": "kofr"}},
+        {"word": "pakete", "pos": "n", "meaning": "parcel, package", "etymology": {"de": "Paket", "nl": "pakket", "sv": "paket", "ru": "paket", "en": "packet"}},
+        {"word": "maruke", "pos": "n", "meaning": "stamp; brand", "etymology": {"de": "Marke", "nl": "merk", "sv": "märke", "en": "mark"}},
+        {"word": "rohun", "pos": "n", "meaning": "wage, pay", "etymology": {"de": "Lohn", "nl": "loon", "sv": "lön", "en": "loan (old sense \"reward\")"}},
+        {"word": "reken", "pos": "v", "meaning": "calculate, reckon; a bill, an invoice", "etymology": {"de": "rechnen/Rechnung", "nl": "rekenen/rekening", "sv": "räkna", "en": "reckon"}},
+        {"word": "aruba", "pos": "n", "meaning": "job, task, labour", "etymology": {"de": "Arbeit", "nl": "arbeid", "sv": "arbete", "ru": "rabota", "comment": "same root as *roba*"}},
+        {"word": "kariera", "pos": "n", "meaning": "career", "etymology": {"de": "Karriere", "ru": "kar'yera", "pl": "kariera", "comment": "international *career*"}},
+        {"word": "geshefu", "pos": "n", "meaning": "business, deal, trade", "etymology": {"de": "Geschäft", "yi": "gesheft", "pl": "geszeft"}},
+        {"word": "eruben", "pos": "n", "meaning": "inheritance", "etymology": {"de": "Erbe", "nl": "erfenis", "sv": "arv", "en": "orphan (same root)"}},
+        {"word": "kamerado", "pos": "n", "meaning": "colleague, comrade (one neutral word; the -o is not gendered)", "etymology": {"de": "Kamerad", "nl": "kameraad", "sv": "kamrat", "ru": "kamrad"}},
+        {"word": "dibu", "pos": "n", "meaning": "thief", "etymology": {"de": "Dieb", "nl": "dief", "sv": "tjuv", "en": "thief"}},
+        {"word": "riteru", "pos": "n", "meaning": "knight", "etymology": {"de": "Ritter", "nl": "ridder", "sv": "riddare", "ru": "rytsar'"}},
+        {"word": "hekuse", "pos": "n", "meaning": "witch, sorcerer (any gender)", "etymology": {"de": "Hexe", "nl": "heks", "sv": "häxa", "en": "hag"}, "gender": "n"},
+        {"word": "riese", "pos": "n", "meaning": "giant", "etymology": {"de": "Riese", "nl": "reus", "sv": "rese (old)", "is": "risi"}},
+        {"word": "duverugu", "pos": "n", "meaning": "dwarf", "etymology": {"de": "Zwerg", "nl": "dwerg", "sv": "dvärg", "en": "dwarf"}},
+        {"word": "dorake", "pos": "n", "meaning": "dragon", "etymology": {"nl": "draak", "sv": "drake", "de": "Drache", "ru": "drakon", "en": "dragon"}},
+        {"word": "pasutoru", "pos": "n", "meaning": "priest, pastor, minister (any gender)", "etymology": {"de": "Pastor", "nl": "pastoor", "sv": "pastor", "ru": "pastor"}, "gender": "n"},
+        {"word": "keisa", "pos": "n", "meaning": "emperor, empress (one neutral word)", "etymology": {"de": "Kaiser", "nl": "keizer", "sv": "kejsare", "ru": "tsar'", "la": "Caesar"}, "gender": "n"},
+        {"word": "buruge", "pos": "n", "meaning": "citizen", "etymology": {"de": "Bürger", "nl": "burger", "sv": "borgare", "en": "burgher"}},
+        {"word": "vaise", "pos": "n", "meaning": "orphan", "etymology": {"de": "Waise", "nl": "wees"}},
+        {"word": "kurone", "pos": "n", "meaning": "crown", "etymology": {"de": "Krone", "nl": "kroon", "sv": "krona", "ru": "korona", "en": "crown"}},
+        {"word": "parutei", "pos": "n", "meaning": "political party", "etymology": {"de": "Partei", "nl": "partij", "sv": "parti", "ru": "partiya"}},
+        {"word": "reguru", "pos": "n", "meaning": "rule", "etymology": {"de": "Regel", "nl": "regel", "sv": "regel", "en": "rule", "la": "regula"}},
+        {"word": "orudo", "pos": "n", "meaning": "order (tidiness; a command)", "etymology": {"de": "Ordnung/Order", "nl": "orde", "sv": "ordning", "en": "order"}}
+      ]
+    }
+  ]
+}

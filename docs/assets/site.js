@@ -7,8 +7,11 @@
     ['script.html', 'Shibo script'],
     ['texts.html', 'Texts'],
     ['translator.html', 'Translator'],
+    ['ringa/index.html', 'Reference'],
   ];
-  const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+  // reference pages live in ringa/ (built by tools/build_docs.py, with <base href="../">)
+  const here = /\/ringa\/[^/]*$/.test(location.pathname) ? 'ringa/index.html'
+    : (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   const S = window.Shibo;
 
   const stamp = S.convert('ri');
@@ -27,7 +30,7 @@
   foot.className = 'foot';
   foot.innerHTML = `<div class="wrap">
     <div><span class="sh" aria-hidden="true">${S.convert('ringa')}</span>Ringa, a constructed language, and Shibo, its script.</div>
-    <nav>${PAGES.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}<a href="https://github.com/pastelrbx/tester/tree/main/ringa">Source on GitHub</a></nav>
+    <nav>${PAGES.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}<a href="https://github.com/pastelrbx/tester/tree/main/data">Source on GitHub</a></nav>
   </div>`;
   document.body.append(foot);
 
