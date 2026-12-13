@@ -1,4 +1,4 @@
-# 03 — Ringa Lexicon (1,001 words: core + Part 2, v2)
+# 03 — Ringa Lexicon (1,013 words: core + Part 2, v2)
 
 Every entry: **word** — part of speech — meaning — etymology (the international word it descends from). All words obey the phonology grid (01-phonology.md). The filter is Japanese-style (no /l/, clusters busted, 1–4 morae) but **not one entry is a Japanese word**: every root is international. Since 2026-12-01 the mix is balanced: global loanwords (*takusi, kafe, banana, radio*), roots that English, German, Dutch and Scandinavian share (*hausu, vata, buku, gudo, komen*), Latin roots that English also uses (*nashon, muzika, difi*), and Slavic roots where they reach further (*oko, vesuna, eda*). A root is kept only if speakers of more than one language family would recognize it.
 
@@ -1181,11 +1181,32 @@ Added 2026-12-12 to grow the dictionary from 357 to about 1,000 words (1,001 aft
 | toronpe | n | trumpet | De *Trompete*, Nl *trompet*, Sv *trumpet*, Ru *truba* |
 | orugeru | n | organ (instrument) | De *Orgel*, Nl *orgel*, Sv *orgel*, Ru *organ*, En *organ* |
 
+## 32. Gender & sexuality
+
+Added 2026-12-13. These words are international loans: most languages took them from English, so the source is the form that German, Dutch, the Scandinavian and Slavic languages (and often Japanese) actually use today. All are neutral and respectful, and none is gendered: *gei* covers gay men and lesbian women alike. They are adjectives, so they follow the noun (*human gei* "a gay person", *patonu toransu* "trans partner"), and like any adjective they also work as a description (*Ona su gei.* "She is gay/lesbian."). *Hetero* ends in -o, but the -o is not gendered here.
+
+| Word | POS | Meaning | Etymology |
+|---|---|---|---|
+| gei | adj | gay, lesbian, homosexual (any gender) | international *gay*: De/Nl/Sv/No/Es/Fr *gay*, Ru *gey* (гей), Uk *hey* (гей), Pl/Sl/Sh *gej*, Ja *gei* (ゲイ), Ko *gei* (게이), Eo *geja* |
+| hetero | adj | straight, heterosexual | Gr *heteros* "other": De/Nl/Sv/Pl *hetero*, Ru *getero-*, Es/It *hetero*, En *hetero* |
+| bisekusu | adj | bisexual, bi | La *bi-* "two" + *sexus*: De *bisexuell*, Nl *biseksueel*, Sv *bisexuell*, Ru *biseksual'nyy*, Pl *biseksualny*, Es *bisexual* (cluster busted) |
+| panse | adj | pansexual, pan | Gr *pan* "all" + La *sexus*: De *pansexuell*, Nl *panseksueel*, Sv *pansexuell*, Es *pansexual* (cut to fit 4 morae) |
+| asekusu | adj | asexual, ace | Gr *a-* "not" + La *sexus*: De *asexuell*, Nl *aseksueel*, Sv *asexuell*, Ru *aseksual'nyy*, Pl *aseksualny*, Es *asexual* |
+| aroman | adj | aromantic, aro | Gr *a-* "not" + *romantic*: De *aromantisch*, Nl *aromantisch*, Sv *aromantisk*, Fr *aromantique*, Es *arromántico* |
+| toransu | adj | trans, transgender | La *trans* "across": De/Nl/Sv/Es/Pt/Fi/Tr *trans*, Ru *trans-* (транс), Pl *trans*, Ja *toransu-* (トランス) |
+| sisu | adj | cis, cisgender | La *cis* "on this side": De/Nl/Sv/Es/Pt *cis*, En *cis* |
+| nonbi | adj | non-binary, enby | La *non* "not" + *binarius*: Nl *non-binair*, Fr *non-binaire*, It *non binario*, De *non-binary*, Es *no binario* (clipped) |
+| intase | adj | intersex | La *inter* "between" + *sexus*: De *intersexuell/inter*, Nl *intersekse*, Sv *intersex*, Ru *interseks*, Es *intersexual* (cut to fit 4 morae) |
+| kuiru | adj | queer; LGBTQ+ (as a whole) | international *queer*: De/Nl/Sv/Fr/Es *queer*, Sh *kvir* (квир), Az *kvir*, Ja *kuia* (クィア) |
+| puraido | n | Pride (the LGBTQ+ celebration and parade) | international *Pride*: De/Nl/Sv/No *Pride* (*EuroPride*, *Stockholm Pride*), Ja *puraido* (プライド) |
+
+*Coming out* needs no new word: **komen ausu** "come out", as in Sv *komma ut*, No *komme ut*, Nl *uit de kast komen*, De *Coming-out*.
+
 ---
 
 ### Lexicon statistics
 
-- Entries: 1,001 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the core (§1–§12) plus the words added on 2026-12-12 (Part 2, §13–§31), each with its etymology.
+- Entries: 1,013 distinct words, counted by `tools/check_ringa.py` (cross-references counted once): the core (§1–§12) plus the words added on 2026-12-12 (Part 2, §13–§31) and the gender & sexuality words of 2026-12-13 (§32), each with its etymology.
 - Japanese-derived entries: **0**. International words that Japanese also borrowed (*pan, takusi, kamera, remon*) are kept; Japanese words and particles (*ocha, namae, mori* "forest", *ka, na*) were removed on 2026-11-30. Since 2026-12-13 a word is judged only by its etymology, not by whether it looks Japanese, so the particle *na* "to" is back with a Slavic/Dutch source. Some short words happen to match unrelated Japanese words (*man* 10,000, *na*, *hara*, *sage*, *kan*, *taku*, *futo*); they are kept because their international source is clear.
 - Every word: grid-legal, no /l/, no clusters, no geminates, no final consonant except n. `tools/check_ringa.py` enforces this and checks that every example sentence uses dictionary words.
 - Gender: neutral by default. Gendered forms exist only for family words and pronouns, each with a neutral -u partner (§1).
