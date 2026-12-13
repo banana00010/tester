@@ -35,46 +35,12 @@ body:
       placeholder: n
     validations:
       required: true
-  - type: dropdown
+  - type: input
     id: category
     attributes:
       label: Category
-      description: The dictionary section the word goes in. The Suggest a word page fills this in for you.
-      options:
-        # categories: written by python3 tools/add_suggestion.py --template from data/lexicon/ (do not edit by hand)
-        - "People & family (§1)"
-        - "Animals (§2)"
-        - "Nature (§3)"
-        - "Food & drink (§4)"
-        - "Body & health (§5)"
-        - "Home & things (§6)"
-        - "Travel & modern world (§7)"
-        - "Qualities (§8)"
-        - "Verbs (§9)"
-        - "Time & numbers (§10)"
-        - "Grammar words (§11)"
-        - "People, society & work (§13)"
-        - "More animals (§14)"
-        - "Plants (§15)"
-        - "Land, sea & weather (§16)"
-        - "Places & directions (§17)"
-        - "More food & cooking (§18)"
-        - "More home & things (§19)"
-        - "More body & health (§20)"
-        - "School, words & the arts (§21)"
-        - "Mind, feelings & ideas (§22)"
-        - "More verbs (§23)"
-        - "Time, amount & how (§24)"
-        - "More qualities (§25)"
-        - "Town, travel, work & society (§26)"
-        - "Home life, writing & everyday things (§27)"
-        - "Nature & food, continued (§28)"
-        - "Verbs, continued (§29)"
-        - "How, continued (§30)"
-        - "More of everything (§31)"
-        - "Gender & sexuality (§32)"
-        - "Sex & intimacy (§33)"
-        # end categories
+      description: "The dictionary section the word goes in. The Suggest a word page fills this in. By hand: a section title with its number, as in the dictionary, for example *Animals (§2)*."
+      placeholder: Animals (§2)
     validations:
       required: true
   - type: textarea
