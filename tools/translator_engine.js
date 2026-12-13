@@ -651,7 +651,8 @@ function ringaGloss(text) {
   for (const sent of (text.match(/[^.!?]+[.!?]*/g) || [])) {
     const toks = sent.match(/«[^»]*»|[A-Za-z][A-Za-z'-]*|[,.!?]/g) || [];
     let chunk = [];
-    const flush = role => { for (const c of chunk) if (!c.role) c.role = role; chunk = []; };
+    const used = new Set();
+    const flush = role => { for (const c of chunk) if (!c.role) c.role = role; chunk = []; if (role) used.add(role); };
     for (const t of toks) {
       if (/^[,.!?]$/.test(t)) { flush('other'); continue; }
       const isName = !t.startsWith('«') && /^[A-Z]/.test(t) && chunk.length + out.length > 0 && !isKnown(t);
@@ -668,7 +669,19 @@ function ringaGloss(text) {
       }
       if (a.loc) { o.role = 'goal'; continue; }
       if (posOf(a) === 'adv' && !['mera', 'masima'].includes(a.root) || posOf(a) === 'interj' || posOf(a) === 'int' && !chunk.length) { o.role = 'other'; continue; }
-      if (posOf(a) === 'v') { o.role = 'verb'; flush('other'); continue; }
+      if (posOf(a) === 'v') {
+        o.role = 'verb';
+        // casual speech: bare nouns before the verb get roles in OSV order (grammar §1.5)
+        if (chunk.length && chunk.every(c => c.a)) {
+          const groups = splitBare(chunk.map(c => c.a)).map(g => chunk.splice(0, g.length));
+          const free = ['obj', 'subj'].filter(r => !used.has(r));
+          const roles = used.has('topic') && groups.length === 1 ? [free.length === 2 && PRON_EN[groups[0][0].a.root] ? 'subj' : free[0] || 'other']
+            : groups.length >= 2 ? groups.map((g, k) => k === groups.length - 1 ? (free[1] || free[0] || 'other') : (free.length === 2 ? free[0] : 'other'))
+            : [free.includes('subj') ? 'subj' : free[0] || 'other'];
+          groups.forEach((g, k) => { for (const c of g) if (!c.role) c.role = roles[k] || 'other'; });
+        }
+        flush('other'); continue;
+      }
       chunk.push(o);
     }
     flush('other');
@@ -776,7 +789,22 @@ function rClause(toks, isQ, notes, unknown) {
   if (pendingPrep && chunk.length) { st.preps.push([pendingPrep, chunk]); chunk = []; }
   if (chunk.length) st.pred = chunk;
   if (st.tag) st.q = false;
-  if (!st.subj && st.pre.length) st.subj = st.pre.shift();
+  // casual speech (grammar §1.5): su/obu dropped. Bare noun phrases before the
+  // verb take the missing roles in OSV order: object first, then subject.
+  if (st.verbs.length || st.helpers.length) {
+    const bare = st.pre.flatMap(splitBare);
+    st.pre = [];
+    if (!st.subj && !st.obj && !st.topic && bare.length >= 2) {
+      st.obj = bare.length === 2 ? bare[0] : bare.slice(0, -1).flat(); st.subj = bare[bare.length - 1];
+      notes.add('Casual Ringa without su/obu: read in OSV order, so the first noun is the object and the second is the subject.');
+    } else if (bare.length) {
+      const np = bare.length === 1 ? bare[0] : bare.flat();
+      const isPron = np.length === 1 && !!PRON_EN[np[0].root];
+      // with a topic, a lone bare noun is the object unless it is a pronoun (Mi tema, kafe dirinka)
+      if (st.topic && !st.subj && !st.obj) { if (isPron) st.subj = np; else st.obj = np; }
+      else if (!st.subj) st.subj = np; else if (!st.obj && !st.topic) st.obj = np; else st.pre.push(np);
+    }
+  }
   // topic: fills the empty role
   if (st.topic) {
     if (!st.subj) st.subj = st.topic;
@@ -853,6 +881,24 @@ function rClause(toks, isQ, notes, unknown) {
   let s = [clause, ...tail].join(' ').replace(/\s+/g, ' ').trim();
   if (st.tag) s += ', right';
   return s;
+}
+// Split a run of words with no particle into noun phrases: a new phrase starts at a
+// pronoun, or at a noun / number / quantifier that follows a finished phrase (a noun,
+// pronoun or adjective), unless "de" or "e" joins them.
+function splitBare(words) {
+  const out = [];
+  let cur = [], done = false;
+  for (const a of words) {
+    const p = posOf(a);
+    const isPron = !!PRON_EN[a.root] && a.root !== 'dato' && a.root !== 'dito' || p === 'pron';
+    const starts = isPron || p === 'n' || p === 'num' || p === 'det' || a.root === 'dito' || a.root === 'dato';
+    if (cur.length && done && starts) { out.push(cur); cur = []; done = false; }
+    cur.push(a);
+    if (a.root === 'de' || a.root === 'e' || a.root === 'o') done = false;
+    else if (isPron || p === 'n' || p === 'adj' || p === '?') done = true;
+  }
+  if (cur.length) out.push(cur);
+  return out;
 }
 function verbPhrase(st, tense, neg, person, needAux) {
   // returns [aux, main verb words, words after the object]

@@ -22,6 +22,10 @@ Each lesson: explanation → examples → exercises. Answer key at the bottom. E
 - **Vata obu kato su dirinka.** — The cat drinks water.
 - **Kato su doma.** — The cat sleeps. (no object → S-V)
 
+Because the particles mark the roles, you may also move things around: *Mi su apo obu eda* and *Mi su eda apo obu* mean the same as *Apo obu mi su eda*. OSV is the default, so use it while you learn.
+
+Among friends people often drop `su` and `obu`: **Apo mi eda.** "I eat an apple." Then order is all that's left, so a casual sentence is always OSV with the verb last (Grammar §1.5).
+
 **Exercise 3.** Translate to Ringa:
 1. The dog sees the cat.
 2. I drink coffee.
