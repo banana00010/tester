@@ -44,7 +44,7 @@ Ringa is written in **Shibo** — a flowing, brush-written featural syllabary wi
 ## The language in five lines
 
 1. **Grid:** every consonant (p b t d k g f v s z sh j h m n ny w r y ts dz ch) × every vowel (a e i o u) — 110 syllables + 5 bare vowels, no gaps, no allophony, no /l/.
-2. **Order:** Object–Subject–Verb. *Apo obu mi su eda.* — "I eat an apple."
+2. **Order:** Object–Subject–Verb by default. *Apo obu mi su eda.* — "I eat an apple." Particles make other orders fine too (*Mi su apo obu eda*), and casual speech can drop them (*Apo mi eda*).
 3. **Particles:** su (subj), obu (obj), tema (topic), de (of), na (to), bi (at/with), kue (?), anka (also), e (and), ya (right?).
 4. **Prefixes:** zo- past, zi- future, nyu- not, ju- plural. Verbs never conjugate; nouns never decline.
 5. **Adjuncts:** adjectives *after* nouns (*kato suvato* — black cat), prepositions *before* nouns (*in-hausu* — at home), numbers *before* nouns (*tiri kato* — three cats).

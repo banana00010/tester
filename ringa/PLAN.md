@@ -90,7 +90,7 @@ Before writing 01–05, research and confirm (all done; findings in §7):
 - **No pitch accent, no tone, no vowel devoicing.**
 - **Word order:** OSV, made robust by particles.
 - **Prefixes:** tense zo- (past), ∅ (present/habitual), zi- (future); negation nyu-, always before tense (NEG-TENSE-VERB); plural ju-. Invented from the z/j/ny rows, which no root starts with. No aspect paradigms, no case affixes: case is 100% particles.
-- **Particles:** closed set of 10 (su obu tema de na bi kue anka e ya), each with exactly one function, at most one per noun. None are omissible in writing; omission only allowed in casual speech where context is unambiguous.
+- **Particles:** closed set of 10 (su obu tema de na bi kue anka e ya), each with exactly one function, at most one per noun. None are omissible in writing; casual speech may drop `su` and `obu` only, keeping OSV with the verb last (02-grammar §1.5). Order is otherwise free while particles mark the roles (§1.2).
 - **Existence/copula:** one verb, *esuta*.
 - **Adjectives:** follow the noun; an open class (the 60-root cap from the first draft was dropped on 2026-12-13; Blue never set it); ADJ + *verude* "become".
 - **Numerals:** shared Indo-European shapes (un du tiri fia fifu se sete oto nove deka; sento 100, kiro 1000), placed before the noun.

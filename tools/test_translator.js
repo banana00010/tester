@@ -44,6 +44,20 @@ const R2EN = [
   ['Kato su nyuguroto.', 'The cat is not big.'],
   ['Kato su nyuzonate.', 'The cat was not wet.'],
   ['Herupu obu mi su nodi.', 'I need help.'],
+  // flexible order (grammar §1.2): the verb is the word with no particle
+  ['Mi su apo obu eda.', 'I eat an apple.'],
+  ['Mi su eda apo obu.', 'I eat an apple.'],
+  ['Eda mi su apo obu.', 'I eat an apple.'],
+  // casual speech without su/obu (grammar §1.5): bare nouns read in OSV order
+  ['Apo mi eda.', 'I eat an apple.'],
+  ['Vata kato dirinka.', 'The cat drinks water.'],
+  ['Kato doma.', 'The cat sleeps.'],
+  ['Kafe tu dirinka kue?', 'Do you drink coffee?'],
+  ['Fisu kato zoeda.', 'The cat ate a fish.'],
+  ['Kato suvato fisu zoeda.', 'The fish ate a black cat.'],
+  ['Mi su apo eda.', 'I eat an apple.'],
+  ['Apo obu eda.', 'Eat an apple.'],
+  ['Mi tema, kafe dirinka.', 'I drink coffee.'],
 ];
 let fail = 0;
 // every grammar word the engine knows must be in the dictionary (data/lexicon/)

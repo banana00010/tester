@@ -1,13 +1,13 @@
 # 02 — Ringa Grammar (v2)
 
-> Everything is a particle or a prefix. Nothing conjugates. Nothing declines. One speech level. 10 particles, 4 prefixes, 1 word order. Grammar words come from widely known international words; the four prefixes are invented on purpose so they lean on no language at all. None is Japanese.
+> Everything is a particle or a prefix. Nothing conjugates. Nothing declines. One speech level. 10 particles, 4 prefixes, 1 default word order. Grammar words come from widely known international words; the four prefixes are invented on purpose so they lean on no language at all. None is Japanese.
 
 ---
 
 ## 0. The whole grammar on one line
 
 > **(ju-NOUN) OBJ obu SBJ su [nyu-zo-/nyu-zi-]VERB.**
-> Plural prefix on nouns; Object first, Subject second, Verb last; particles `su` (subject), `obu` (object), `tema` (topic), `de` (of); tense and negation are verb prefixes; adjectives follow nouns; prepositions precede their noun.
+> Plural prefix on nouns; Object first, Subject second, Verb last by default (any order works while the particles are there); particles `su` (subject), `obu` (object), `tema` (topic), `de` (of); tense and negation are verb prefixes; adjectives follow nouns; prepositions precede their noun.
 
 ---
 
@@ -31,17 +31,25 @@ The object comes **first**:
 
 OSV is the rarest basic order in natural languages (~0% of Tomlin's 1980s sample; attested mainly in Amazonia: Apurinã, Warao, Xavante). Ringa makes it work the way topic-prominent languages do: **every noun is tagged with a particle**, so a hearer never loses track of who does what.
 
-### 1.2 Why OSV + particles is bulletproof
+### 1.2 Flexible order: the particles carry the roles
 
-Because `obu`, `su`, `tema` label every noun, **any word order is grammatical**; OSV is the neutral default. Reordering is for emphasis only:
+Because `obu`, `su`, `tema` label every noun, **the order of the marked nouns and the verb is free**. OSV is the neutral default, the order textbooks, the dictionary and the translator use. Every other order is just as grammatical; moving a phrase forward gives it a little weight, the way English can say *"This apple, I ate"*:
 
-| Sentence | Nuance |
-|---|---|
-| Apo obu mi su eda. | neutral |
-| Mi su apo obu eda. | "It is *I* who eats the apple" (subject focus) |
-| Eda — mi su — apo obu. | dramatic, story-telling (verb focus) |
+| Sentence | Order | Nuance |
+|---|---|---|
+| Apo obu mi su eda. | O-S-V | neutral default |
+| Mi su apo obu eda. | S-O-V | just as normal; leans a little on *mi* ("me, I eat an apple") |
+| Mi su eda apo obu. | S-V-O | fine; the object comes as an afterthought or for weight ("I eat… an apple") |
+| Eda mi su apo obu. | V-S-O | storytelling, dramatic ("Eat, I did, the apple") |
 
-Rule of thumb for learners: **just say OSV and you can never be wrong.**
+How the hearer finds the verb: **the verb is the one word with no particle after it.** A verb used as a noun (§3.2) always takes a particle, so it can never be mistaken for the verb. No extra "verb marker" is needed.
+
+Two limits keep the freedom safe:
+
+- A noun phrase stays in one piece: the adjective, `de` phrase and particle travel with their noun (*kato suvato su*, never *kato su suvato*).
+- A preposition stays right before its noun (*in-hausu*, §7), `na` and `bi` stay right after theirs (*foruka bi*), and question words sit where their answer would (§10).
+
+Rule of thumb for learners: **just say OSV and you can never be wrong.** In casual speech without particles (§1.5), order matters again, and OSV is the only order to use.
 
 ### 1.3 Intransitives
 
@@ -58,6 +66,28 @@ No copula, no aru/iru-style split (Japanese needs two existence verbs; Ringa nee
 - **Identity by juxtaposition:** **Dito su kato.** — This is a cat.
 - **Quality by adjective:** **Kato su guroto.** — The cat is big. (Negate or put it in the past with the verb prefixes on the adjective: *Kato su nyuguroto.* "The cat is not big." See §5.1.)
 
+### 1.5 Casual speech: dropping su and obu
+
+Among friends, speakers often leave out **`su` and `obu`**, the same way English drops words in *"Want coffee?"* or *"Saw him yesterday."* This is a **register**, not a politeness level: Ringa still has one speech level, no polite verb forms, and the same words for everyone. Casual Ringa is simply looser, like spoken English compared to written English. In writing, in anything formal, and whenever you're unsure, keep the particles.
+
+| Full | Casual | Meaning |
+|---|---|---|
+| Apo obu mi su eda. | Apo mi eda. | I eat an apple. |
+| Vata obu kato su dirinka. | Vata kato dirinka. | The cat drinks water. |
+| Kato su doma. | Kato doma. | The cat sleeps. |
+| Kafe obu tu su dirinka kue? | Kafe tu dirinka kue? | Do you drink coffee? |
+
+**When dropping is safe.** Once the particles go, word order does their job, so:
+
+1. **Use OSV and put the verb last.** Two bare nouns before the verb are always *object, then subject*: *Fisu kato zoeda* = "The cat ate the fish", never "The fish ate the cat". Never move a bare noun after the verb.
+2. **Keep at least one particle when you change the order.** *Mi su apo eda* (one particle kept) is fine: *mi* is the subject, so the bare *apo* must be the object. *Mi apo eda* would mean "The apple eats me".
+3. **One bare noun before the verb is the subject** (*Kato doma*). *Apo eda* would be "The apple eats", so a lone object keeps `obu`: *Apo obu eda* "Eat the apple". Next to a `tema` noun, a bare noun simply takes the other role: *Mi tema, kafe dirinka.* "Me, I drink coffee." *Apo tema, mi eda.* "That apple, I'll eat it."
+4. **Keep `su` in descriptions.** *Kato su guroto* "The cat is big", but *kato guroto* is just "big cat".
+5. **Keep a particle on a verb used as a noun** (*herupu obu*), so it isn't read as the verb.
+6. **Only `su` and `obu` drop.** `tema`, `de`, `na`, `bi`, `kue`, `anka`, `e`, `ya` carry meaning that order can't recover, so they always stay. (In speech, a rising tone may stand in for `kue`; see 01 Phonology.)
+
+If a bare sentence could be read two ways in context, put the particle back.
+
 ---
 
 ## 2. Particles (the entire closed set)
@@ -73,7 +103,7 @@ No copula, no aru/iru-style split (Japanese needs two existence verbs; Ringa nee
 
 ### 2.2 to vs su vs obu — the only subtle part, made simple
 
-- `su` = grammatical subject. `obu` = grammatical object. Both required in full sentences.
+- `su` = grammatical subject. `obu` = grammatical object. Both are used in full sentences; casual speech may drop them under the rules of §1.5.
 - `tema` = topicalizes a noun, and **replaces** its role particle:
 
 > **Rule: use `tema` instead of `su`/`obu` when the noun is already known from context. The sentence still parses because position (O before S) tells you its role.**
@@ -303,7 +333,7 @@ Ringa is topic-prominent. The most natural speech pattern is:
 - 1 negation prefix: **nyu-** (also on a description: *Kato su nyuguroto*, §5.1)
 - 1 plural prefix: **ju-**
 - 1 politeness word: **po**
-- 1 order: **O-S-V**
+- 1 default order: **O-S-V** (free while particles mark the roles; casual speech without `su`/`obu` keeps OSV, §1.5)
 - 1 adjective rule: **NOUN + ADJ**
 - 1 preposition rule: **PREP + NOUN**
 - ~16 question/relative/connective words: **wi wara wato wen wa hu dato dan aba kauza aga mera masima samu purima**
