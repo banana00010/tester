@@ -35,6 +35,7 @@ const FUNC = {
   subu: { p: 'prep', g: 'under', m: 'under' },
   toran: { p: 'prep', g: 'through', m: 'through' },
   intera: { p: 'prep', g: 'between', m: 'between' },
+  fon: { p: 'prep', g: 'from', m: 'from' },
   dito: { p: 'dem', g: 'this', m: 'this' },
   dato: { p: 'dem', g: 'that', m: 'that' },
 };
@@ -46,7 +47,7 @@ const NUM_R = ['', 'un', 'du', 'tiri', 'fia', 'fifu', 'se', 'sete', 'oto', 'nove
 const byRinga = {};          // ringa word -> [entry]
 const byEnglish = {};        // english sense -> [{r, p, rank}]
 function senses(m) {
-  return m.replace(/\([^)]*\)/g, '').split(/[,;\/]| or /).map(s => s.trim().toLowerCase().replace(/^to /, ''))
+  return m.replace(/\([^)]*\)/g, '').split(/[,;\/]| or /).map(s => s.trim().toLowerCase().replace(/^(to|be) /, ''))
     .filter(Boolean);
 }
 for (const e of LEX) {
@@ -57,6 +58,9 @@ for (const e of LEX) {
   });
 }
 for (const [r, f] of Object.entries(FUNC)) if (!byRinga[r]) byRinga[r] = [{ r, p: f.p, m: f.m, e: '', s: 'Grammar words' }];
+// quantifiers (aro all, manige many ...): English word -> Ringa, placed before the noun like a number
+const DET_R = {};
+for (const e of LEX) if (e.p === 'det') senses(e.m).forEach(s => { s = s.replace(/^an? /, ''); if (!DET_R[s]) DET_R[s] = e.r; });
 // English words the dictionary spells differently, or that have one clear Ringa choice
 const EN_EXTRA = {
   mom: 'mama', mum: 'mama', dad: 'papa', kid: 'kindu', boyfriend: 'patonu', girlfriend: 'patonu',
@@ -182,7 +186,7 @@ const EN = {
   neg: new Set(['not', 'never']),
   prep: { in: 'in', at: 'in', inside: 'in', on: 'in', to: 'na', into: 'na', toward: 'na', towards: 'na', with: 'bi', by: 'bi',
     for: 'poru', against: 'kontora', without: 'minu', before: 'bifo', after: 'posu', above: 'supura', over: 'supura',
-    under: 'subu', below: 'subu', through: 'toran', between: 'intera', of: 'de', from: 'posu?' },
+    under: 'subu', below: 'subu', through: 'toran', between: 'intera', of: 'de', from: 'fon' },
   wh: { what: 'wato', which: 'wato', who: 'wi', whom: 'wi', where: 'wara', when: 'wen', why: 'wa', how: 'hu' },
   time: { now: 'nun', today: 'hoite', yesterday: 'gesuta', tomorrow: 'imogen', tonight: 'nota' },
   interj: { hello: 'hayo', hi: 'hayo', hey: 'hayo', bye: 'chao', goodbye: 'chao', thanks: 'gurashi', sorry: 'padon', pardon: 'padon',
@@ -324,6 +328,7 @@ function parseNP(toks, i, notes, unknown, allowVerbHead) {
     if (EN.pron[w] && !got) { np.pron = EN.pron[w]; got = true; j++; if (w === 'they' || w === 'them') notes.add('they → juonu (several people). For one person, use onu.'); break; }
     const n = numberOf(w);
     if (n && !got) { np.num = n; continue; }
+    if (DET_R[w] && !got && nounish(toks[j + 1])) { np.num = DET_R[w]; np.qplural = w !== 'other' && w !== 'another'; continue; }
     if (w === 'more' || w === 'most') { np.comp = w === 'more' ? 'mera' : 'masima'; continue; }
     const c = classify(w);
     const nextNounish = nounish(toks[j + 1]);
@@ -565,10 +570,9 @@ function clause(toks, isQ, notes, unknown) {
   } else if (st.pred) {
     let p = st.pred.raw || npRinga(st.pred);
     if (st.than) p += ' dan ' + npRinga(st.than);
-    if (st.neg) { out.push(p); notes.add('"Not" was left out: nyu- only goes on verbs, and the grammar does not yet say how to negate a description like "is not big". For "that is not so", Ringa uses Dito su difera.'); }
-    else out.push(p);
-    if (st.tense === 'zo') notes.add('Ringa has no "to be", so a description carries no tense. Add gesuta (yesterday) or another time word if the past matters.');
-    if (st.tense === 'zi') notes.add('A description carries no tense in Ringa. Use verude (become): ADJ verude, e.g. guroto ziverude = "will become big".');
+    // grammar §5.1: a description takes NEG-TENSE on its first word (Kato su nyuguroto)
+    if (prefix) { p = prefix + p; notes.add('A description takes the verb prefixes on its first word: nyu- not, zo- past, zi- future (Kato su nyuguroto = the cat is not big).'); }
+    out.push(p);
   } else if (st.helpers.length) {
     st.helpers[0] = prefix + st.helpers[0]; out.push(st.helpers.join(' '));
   }
@@ -756,7 +760,7 @@ function rClause(toks, isQ, notes, unknown) {
     const a = t.startsWith('«') ? { w: t, root: t, pre: [], entries: [], func: null, num: null } : analyze(t);
     if (a.loc) { st.locs.push([a]); continue; }
     if (pendingPrep && posOf(a) !== 'v') { chunk.push(a); continue; }
-    if (posOf(a) === 'v' && !(chunk.length && chunk[chunk.length - 1].root === 'de')) {
+    if (posOf(a) === 'v' && !(chunk.length && chunk[chunk.length - 1].root === 'de') && !['su', 'obu', 'tema', 'na', 'bi', 'de'].includes(words[i + 1])) {
       if (pendingPrep && chunk.length) { st.preps.push([pendingPrep, chunk]); chunk = []; pendingPrep = null; }
       if (chunk.length) { st.pre.push(chunk); chunk = []; }
       if (['kan', 'muse', 'vori', 'nodi', 'mage', 'hasa', 'ribu'].includes(a.root) && words[i + 1] && posOf(analyze(words[i + 1])) === 'v') st.helpers.push(a);
@@ -829,7 +833,12 @@ function rClause(toks, isQ, notes, unknown) {
     const predInfo = npEn(st.pred, 'pred');
     const predText = predInfo ? predInfo.text : '';
     if (!subjInfo && st.pred) { subjText = 'it'; }
-    const be = !subjInfo ? 'is' : person === '1s' ? 'am' : (person === '3s' ? 'is' : 'are');
+    // grammar §5.1: NEG-TENSE prefixes on the first word of the description
+    const pp = (st.pred && st.pred[0] && st.pred[0].pre) || [];
+    let be = !subjInfo ? 'is' : person === '1s' ? 'am' : (person === '3s' ? 'is' : 'are');
+    if (pp.includes('zo')) be = be === 'are' ? 'were' : 'was';
+    else if (pp.includes('zi')) be = 'will be';
+    if (pp.includes('nyu')) be = be === 'will be' ? 'will not be' : be + ' not';
     if (st.q && st.pred) clause = predInfo && /^(what|who|how)/.test(predText) ? `${predText} ${be} ${subjText}` : `${be} ${subjText} ${predText}`;
     else if (whWord && !st.pred) clause = `${whWord} ${be} ${subjText}`;
     else if (st.pred && !subjInfo && !st.q && !predInfo.adj) clause = predText.replace(/^an? /, '');
@@ -902,7 +911,7 @@ function npEn(words, role) {
     const a = npEn(words.slice(0, ei), role), b = npEn(words.slice(ei + 1), role);
     if (a && b) return { text: `${a.text} ${words[ei].root === 'e' ? 'and' : 'or'} ${b.text}`, person: '3p', plural: true };
   }
-  const nums = [], adjs = [], nouns = [], other = [];
+  const nums = [], adjs = [], nouns = [], other = [], qdet = [];
   let plural = false, dem = null, comp = '', pron = null;
   for (const a of words) {
     if (a.w && a.w.startsWith('«')) { (other.length ? other : nouns).push(a.w.replace(/[«»]/g, '')); continue; }
@@ -918,6 +927,7 @@ function npEn(words, role) {
     if (a.num !== null) { if (a.suf) adjs.push(ordinal(a.num)); else nums.push(a.num); continue; }
     if (a.pre.includes('ju')) plural = true;
     const p = posOf(a);
+    if (p === 'det') { qdet.push(a.entries.length ? senses(a.entries[0].m)[0] : a.w); if (a.root === 'aro' || a.root === 'manige' || a.root === 'venigu') plural = true; continue; }
     const g = a.entries.length ? (senses((a.entries.find(x => x.p !== 'gram') || a.entries[0]).m)[0]) : a.w;
     if (other.length) { other.push(PRON_EN[a.root] ? PRON_EN[a.root][1] : (p === 'n' ? 'the ' + g : g)); continue; }
     if (p === 'adj') adjs.push(comp ? (comp + ' ' + g) : g), comp = '';
@@ -942,6 +952,7 @@ function npEn(words, role) {
   let det = '';
   if (dem) det = plural ? (dem === 'this' ? 'these' : 'those') : dem;
   else if (n) det = n === 1 ? 'one' : (n <= 10 ? NUM_EN[n] : String(n));
+  else if (qdet.length) det = qdet[0];
   else if (!plural && !MASS.has(head) && !/^[A-Z]/.test(head) && head !== 'home') det = role === 'obj' || role === 'pred' ? 'a' : 'the';
   let text = [det, ...adjs, ...mods, head].filter(Boolean).join(' ');
   text = text.replace(/^a ([aeiou])/, 'an $1');
